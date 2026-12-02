@@ -1,5 +1,10 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import hidden from '../../content/hidden.json';
+import confirmedCosts from '../../content/costing/confirmed.json';
+
+/** Costs Adi has confirmed on /admin/costing. Only these show on the site. slug -> snapshot at confirm time. */
+export type ConfirmedCost = { for_two: number; per_serve: number; total: number; serves: number; confirmed_at: string };
+export const CONFIRMED = confirmedCosts as Record<string, ConfirmedCost>;
 
 export type Recipe = CollectionEntry<'recipes'>['data'];
 
@@ -22,7 +27,10 @@ export const isPublished = (r: Recipe) =>
 /** All published recipes, newest first. */
 export async function loadRecipes(): Promise<Recipe[]> {
   const entries = await getCollection('recipes');
-  return entries.map((e) => e.data).filter(isPublished).sort((a, b) => b.posted.localeCompare(a.posted));
+  return entries
+    .map((e) => ({ ...e.data, cost_for_two: CONFIRMED[e.data.slug]?.for_two ?? null }))
+    .filter(isPublished)
+    .sort((a, b) => b.posted.localeCompare(a.posted));
 }
 
 /** Discovery collections — the homepage sections and /collections/<id> pages. */

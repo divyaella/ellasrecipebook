@@ -1,0 +1,222 @@
+---
+// Internal costing review. Not linked anywhere, not in the sitemap, noindex.
+// Shows every published recipe with its ingredient-level costs from the Google Sheet
+// (synced into content/costing/review-data.json). A cost only appears on the public
+// recipe page after it is confirmed here (content/costing/confirmed.json).
+import Base from '../../layouts/Base.astro';
+import { loadRecipes, CONFIRMED } from '../../data/site';
+import review from '../../../content/costing/review-data.json';
+
+type Line = {
+  group: string | null; ingredient: string | null; amount: number | null; unit: string | null; needed: string | null;
+  status: string | null; cost: number | null; shown_as: string | null; written: string | null;
+  product: string | null; priced: string | null; pack: number | null; pack_unit: string | null; pack_price: number | null;
+};
+type Rev = {
+  title: string; serves: number | null; total: number | null; per_serve: number | null; for_two: number | null;
+  status: string; n_lines: number; costed: number; need_price: number; no_amount: number; lines: Line[];
+};
+const R = (review as { synced_at: string; recipes: Record<string, Rev> }).recipes;
+const all = (await loadRecipes()).sort((a, b) => a.title.localeCompare(b.title));
+
+const rupee = (n: number | null | undefined, d = 0) =>
+  n == null ? '' : '₹' + n.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+type State = 'live' | 'changed' | 'ready' | 'needs-work' | 'not-costed';
+const rows = all.map((r) => {
+  const rev = R[r.slug];
+  const conf = CONFIRMED[r.slug];
+  const sheetTwo = rev?.for_two != null ? Math.round(rev.for_two) : null;
+  let state: State;
+  if (conf) state = sheetTwo != null && sheetTwo !== conf.for_two ? 'changed' : 'live';
+  else if (!rev || !rev.for_two) state = 'not-costed';
+  else state = rev.status === 'Fully costed' ? 'ready' : 'needs-work';
+  const gaps = rev ? rev.lines.filter((l) => l.status !== 'OK' && l.needed !== 'No').length : 0;
+  return { r, rev, conf, sheetTwo, state, gaps };
+});
+const count = (s: State) => rows.filter((x) => x.state === s).length;
+const LABEL: Record<State, string> = {
+  live: 'Live on site',
+  changed: 'Price changed since confirmed',
+  ready: 'Ready to confirm',
+  'needs-work': 'Some lines not priced',
+  'not-costed': 'Not costed yet',
+};
+const SHEET = 'https://docs.google.com/spreadsheets/d/1nxLPJA8bDqIIet4ve654CwBmeKaIwAJ68pODDclderk/edit';
+---
+<Base title="Costing review" description="Internal costing review" noindex>
+  <main class="wrap adm">
+    <header class="adm-head">
+      <p class="kick">Internal · not linked from the site</p>
+      <h1>Recipe costing review</h1>
+      <p class="meta">Prices from the <a class="ul" href={SHEET} rel="noopener">costing sheet</a>, synced {review.synced_at}.
+        A cost shows on the website only after you confirm it here. Confirmed costs go live about a minute after you click.</p>
+      <div class="keyrow" id="keyrow">
+        <span id="apiState" class="meta">Checking the confirm button setup…</span>
+        <label class="meta">Admin key <input id="adminKey" type="password" autocomplete="off" placeholder="set once per browser" /></label>
+      </div>
+    </header>
+
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search a recipe or ingredient" aria-label="Search" />
+      <div class="chips" role="group" aria-label="Filter">
+        <button type="button" class="chip on" data-f="all">All <b>{rows.length}</b></button>
+        {(['ready', 'needs-work', 'changed', 'live', 'not-costed'] as State[]).map((s) => (
+          <button type="button" class={`chip s-${s}`} data-f={s}>{LABEL[s]} <b>{count(s)}</b></button>
+        ))}
+      </div>
+    </div>
+
+    <div class="list">
+      {rows.map(({ r, rev, conf, sheetTwo, state, gaps }) => (
+        <details class="rec" data-slug={r.slug} data-state={state}
+          data-search={(r.title + ' ' + (rev?.lines.map((l) => (l.ingredient ?? '') + ' ' + (l.written ?? '')).join(' ') ?? '')).toLowerCase()}>
+          <summary>
+            <span class="t">{r.title}</span>
+            <span class={`st s-${state}`}>{LABEL[state]}{state === 'needs-work' && gaps ? ` (${gaps})` : ''}</span>
+            <span class="nums">
+              {rev?.for_two != null && <span>{rupee(rev.per_serve)} <small>a serve</small> · {rupee(rev.for_two)} <small>for two</small></span>}
+              {conf && <span class="livev">On site: {rupee(conf.for_two)} for two</span>}
+            </span>
+          </summary>
+
+          {rev ? (
+            <div class="body">
+              <table>
+                <thead><tr><th>As written in the recipe</th><th>Priced as</th><th class="n">Amount</th><th>Price from</th><th class="n">Cost</th></tr></thead>
+                <tbody>
+                  {rev.lines.map((l) => (
+                    <tr class={l.status === 'OK' ? '' : 'gap'}>
+                      <td>{l.group && <small class="grp">{l.group} · </small>}{l.written}</td>
+                      <td>{l.ingredient ?? <em>not matched</em>}{l.status !== 'OK' && <small class="why">{l.status}</small>}</td>
+                      <td class="n">{l.amount != null ? `${l.amount} ${l.unit ?? ''}` : '—'}</td>
+                      <td class="src">
+                        {l.product ? <span>{l.product}</span> : l.pack_price != null ? <span>Own price</span> : null}
+                        {l.pack_price != null && <small>{rupee(l.pack_price)} for {l.pack} {l.pack_unit} · {l.priced}</small>}
+                      </td>
+                      <td class="n">{l.cost ? rupee(l.cost, 2) : '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+                <tfoot>
+                  <tr><td colspan="4">Total for the recipe{rev.serves ? ` (serves ${rev.serves})` : ''}</td><td class="n">{rupee(rev.total, 2)}</td></tr>
+                  <tr><td colspan="4">Per serve · for two (what the site shows)</td><td class="n">{rupee(rev.per_serve)} · <b>{rupee(rev.for_two)}</b></td></tr>
+                </tfoot>
+              </table>
+
+              {state === 'needs-work' && <p class="warn">{gaps} line{gaps === 1 ? '' : 's'} have no price or no amount, so this total is lower than the real cost. Fix them in the sheet's Review queue, or confirm anyway if they're minor.</p>}
+              {state === 'changed' && conf && <p class="warn">The site shows {rupee(conf.for_two)} for two (confirmed {conf.confirmed_at}). With today's prices it's {rupee(sheetTwo)}. Confirm again to update the site.</p>}
+
+              <div class="acts">
+                {state !== 'live' && <button type="button" class="btn act" data-act="confirm">Confirm {rupee(sheetTwo)} for two</button>}
+                {conf && <button type="button" class="btn-ghost act" data-act="remove">Remove cost from site</button>}
+                <a class="ul" href={`/recipes/${r.slug}`} target="_blank" rel="noopener">Open recipe page</a>
+                <span class="msg" aria-live="polite"></span>
+              </div>
+            </div>
+          ) : (
+            <div class="body"><p class="meta">This recipe isn't in the costing sheet yet, so there's nothing to confirm.</p></div>
+          )}
+        </details>
+      ))}
+    </div>
+  </main>
+
+  <style>
+    .adm { padding-top: 32px; padding-bottom: 80px; }
+    .adm-head h1 { font-size: 34px; margin: 6px 0 8px; }
+    .adm-head .meta { max-width: 760px; }
+    .ul { border-bottom: 1px solid var(--ink); }
+    .keyrow { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 14px; }
+    .keyrow input { margin-left: 6px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+    .tools { position: sticky; top: 0; z-index: 5; background: var(--cream); padding: 16px 0 12px; border-bottom: 1px solid var(--line); margin: 20px 0 12px; }
+    #q { width: 100%; max-width: 420px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+    .chip b { margin-left: 6px; }
+    .chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .rec { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; }
+    .rec summary { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 14px 16px; cursor: pointer; list-style: none; }
+    .rec summary::-webkit-details-marker { display: none; }
+    .rec .t { font-weight: 600; }
+    .rec .nums { grid-column: 1 / -1; font-size: 14px; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
+    .livev { color: #1f7a45; font-weight: 600; }
+    .st { font-size: 12px; font-weight: 600; letter-spacing: .04em; padding: 3px 10px; border-radius: 999px; white-space: nowrap; align-self: start; }
+    .s-live { background: #dff3e6; color: #1f7a45; }
+    .s-ready { background: var(--lavender); color: var(--berry-deep); }
+    .s-needs-work { background: var(--honey); color: #7a5a00; }
+    .s-changed { background: #f9dcdc; color: #8b1e1e; }
+    .s-not-costed { background: #ececec; color: #555; }
+    .chip.s-live, .chip.s-ready, .chip.s-needs-work, .chip.s-changed, .chip.s-not-costed { background: var(--paper); color: var(--ink); }
+    .chip.on.s-live, .chip.on.s-ready, .chip.on.s-needs-work, .chip.on.s-changed, .chip.on.s-not-costed { background: var(--ink); color: #fff; }
+    .body { padding: 0 16px 16px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    .n { text-align: right; white-space: nowrap; }
+    tr.gap td { background: #fff6dc; }
+    .why { display: block; color: #7a5a00; }
+    .grp { color: var(--muted); }
+    .src small { display: block; color: var(--muted); }
+    tfoot td { font-weight: 600; border-bottom: 0; }
+    .warn { margin-top: 12px; padding: 10px 12px; background: var(--honey); border-radius: 8px; font-size: 14px; }
+    .acts { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px; }
+    .acts .btn, .acts .btn-ghost { min-height: 40px; padding: 0 18px; font-size: 14px; }
+    .msg { font-size: 14px; color: var(--muted); }
+    @media (max-width: 700px) { th:nth-child(4), td:nth-child(4) { display: none; } }
+  </style>
+
+  <script is:inline>
+    (function () {
+      const KEY = 'erb-admin-key';
+      const keyIn = document.getElementById('adminKey');
+      const apiState = document.getElementById('apiState');
+      try { keyIn.value = localStorage.getItem(KEY) || ''; } catch (e) {}
+      keyIn.addEventListener('change', () => { try { localStorage.setItem(KEY, keyIn.value); } catch (e) {} });
+
+      fetch('/api/confirm').then((r) => r.ok ? r.json() : Promise.reject(r.status)).then((j) => {
+        apiState.textContent = j.ready ? 'Confirm buttons are set up.' : 'Confirm buttons need two settings in Vercel (ADMIN_KEY and GITHUB_TOKEN).';
+      }).catch(() => { apiState.textContent = 'Confirm buttons only work on the live site, not in a preview.'; });
+
+      // filters + search
+      let f = 'all';
+      const recs = [...document.querySelectorAll('.rec')];
+      const q = document.getElementById('q');
+      const apply = () => {
+        const s = q.value.trim().toLowerCase();
+        recs.forEach((d) => {
+          const ok = (f === 'all' || d.dataset.state === f) && (!s || d.dataset.search.includes(s));
+          d.style.display = ok ? '' : 'none';
+        });
+      };
+      document.querySelectorAll('.chip').forEach((c) => c.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach((x) => x.classList.remove('on'));
+        c.classList.add('on'); f = c.dataset.f; apply();
+      }));
+      q.addEventListener('input', apply);
+
+      // confirm / remove
+      document.querySelectorAll('.act').forEach((b) => b.addEventListener('click', async () => {
+        const d = b.closest('.rec');
+        const msg = d.querySelector('.msg');
+        const key = keyIn.value.trim();
+        if (!key) { msg.textContent = 'Enter the admin key at the top first.'; keyIn.focus(); return; }
+        d.querySelectorAll('.act').forEach((x) => (x.disabled = true));
+        msg.textContent = 'Saving…';
+        try {
+          const r = await fetch('/api/confirm', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ slug: d.dataset.slug, action: b.dataset.act, key }) });
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok) throw new Error(j.error || 'Error ' + r.status);
+          msg.textContent = b.dataset.act === 'confirm'
+            ? `Confirmed ₹${j.entry.for_two} for two. It will show on the recipe page in about a minute.`
+            : 'Removed. The recipe page will stop showing a cost in about a minute.';
+          d.querySelector('.st').textContent = b.dataset.act === 'confirm' ? 'Confirmed, going live' : 'Removed, updating';
+        } catch (e) {
+          msg.textContent = 'Not saved: ' + e.message;
+          d.querySelectorAll('.act').forEach((x) => (x.disabled = false));
+        }
+      }));
+    })();
+  </script>
+</Base>

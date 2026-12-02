@@ -5,5 +5,5 @@ export default defineConfig({
   site: 'https://www.ellasrecipebook.com',
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/admin') })],
 });

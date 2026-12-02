@@ -36,3 +36,14 @@ Photos: set `"image": "/images/<slug>.jpg"` and drop the file in `public/images/
 
 Vercel, static output. `astro.config.mjs` sets the canonical site URL (`https://www.ellasrecipebook.com`);
 the sitemap and robots.txt are generated from it. DNS at GoDaddy → Vercel.
+
+## Costing review (internal)
+
+- `/admin/costing` lists every published recipe with its ingredient-level costs. It isn't linked, is `noindex`,
+  and is kept out of the sitemap and robots.
+- The costs come from the Google Sheet "Ella's Recipe Book - ingredients and recipe lines". To refresh them,
+  export the Sheet as .xlsx and run `python3 -I scripts/costing/sync_review.py <export.xlsx>`, which rewrites
+  `content/costing/review-data.json`.
+- A recipe shows a cost on the site only once it is confirmed. The Confirm button calls `api/confirm.js`
+  (a Vercel function), which snapshots the cost into `content/costing/confirmed.json` and commits it to `main`;
+  Vercel then redeploys. It needs `ADMIN_KEY` and `GITHUB_TOKEN` set in Vercel's Environment Variables.
