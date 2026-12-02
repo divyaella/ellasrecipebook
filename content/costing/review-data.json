@@ -1,5 +1,5 @@
 {
-"synced_at": "02 Dec 2026, 17:11 IST",
+"synced_at": "02 Dec 2026, 17:15 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -12136,9 +12136,9 @@
 "creamy-garlic-mushroom-pasta": {
 "title": "Creamy Garlic Mushroom Pasta",
 "serves": 2.0,
-"total": 426.14,
-"per_serve": 213.0,
-"for_two": 426.0,
+"total": 533.14,
+"per_serve": 267.0,
+"for_two": 533.0,
 "status": "Fully costed",
 "n_lines": 11,
 "costed": 11,
@@ -12211,19 +12211,19 @@
 },
 {
 "group": null,
-"ingredient": "Peeled Tomatoes",
+"ingredient": "San Marzano Tomatoes (tinned)",
 "amount": 400.0,
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 262.0,
-"shown_as": "400 g Peeled Tomatoes",
+"cost": 369.0,
+"shown_as": "400 g San Marzano Tomatoes (tinned)",
 "written": "400g tinned San Marzano tomatoes",
-"product": "pastaZara Peeled Tomatoes in Tomato Juice · 400 g",
-"priced": "Blinkit, 2 Dec 2026",
+"product": null,
+"priced": "Urban Platter San Marzano DOP 400 g, Amazon, 2 Dec 2026",
 "pack": 400.0,
 "pack_unit": "g",
-"pack_price": 262.0
+"pack_price": 369.0
 },
 {
 "group": null,
@@ -12754,9 +12754,9 @@
 "creamy-mushroom-pasta": {
 "title": "Creamy Mushroom Pasta",
 "serves": 2.0,
-"total": 165.87,
-"per_serve": 83.0,
-"for_two": 166.0,
+"total": 180.12,
+"per_serve": 90.0,
+"for_two": 180.0,
 "status": "Fully costed",
 "n_lines": 11,
 "costed": 11,
@@ -12914,14 +12914,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 42.0,
+"cost": 56.25,
 "shown_as": "30 g Gouda Cheese, grated",
 "written": "30 grams grated gouda cheese",
 "product": null,
-"priced": "Meatigo (price not verified, Oct 2026 list)",
-"pack": 250.0,
+"priced": "Kodai Gouda Cheese 200 g, Ella's screenshot, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 350.0
+"pack_price": 375.0
 },
 {
 "group": null,
@@ -23680,9 +23680,9 @@
 "milagai-podi-aloo-tikki": {
 "title": "Milagai Podi Aloo Tikki",
 "serves": 7.0,
-"total": 53.04,
-"per_serve": 8.0,
-"for_two": 15.0,
+"total": 34.48,
+"per_serve": 5.0,
+"for_two": 10.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
@@ -23760,14 +23760,14 @@
 "unit": "tbsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 18.56,
+"cost": 0.0,
 "shown_as": "2.5 tbsp Kuzhambu / Rasam / Milagai Podi, adjust basis how strong and flavourful your podi is",
 "written": "2 - 3 tbsp malaga podi, adjust basis how strong and flavourful your podi is",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Homemade by Ella, not costed",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 90.0
+"pack_price": 0.0
 },
 {
 "group": null,
@@ -23838,9 +23838,9 @@
 "milagai-podi-baby-potato-fry": {
 "title": "Milagai Podi Baby Potato Fry",
 "serves": 3.0,
-"total": 40.59,
-"per_serve": 14.0,
-"for_two": 27.0,
+"total": 25.74,
+"per_serve": 9.0,
+"for_two": 17.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -23934,14 +23934,14 @@
 "unit": "tbsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 14.85,
+"cost": 0.0,
 "shown_as": "2 tbsp Kuzhambu / Rasam / Milagai Podi, use more depending on how much flavour you want :)",
 "written": "2 tbsp milagai podi, use more depending on how much flavour you want :)",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Homemade by Ella, not costed",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 90.0
+"pack_price": 0.0
 },
 {
 "group": null,
@@ -24582,9 +24582,9 @@
 "mushroom-spinach-omlette": {
 "title": "Mushroom & Spinach Omlette",
 "serves": 1.0,
-"total": 64.95,
-"per_serve": 65.0,
-"for_two": 130.0,
+"total": 69.7,
+"per_serve": 70.0,
+"for_two": 139.0,
 "status": "Fully costed",
 "n_lines": 6,
 "costed": 6,
@@ -24678,14 +24678,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 14.0,
+"cost": 18.75,
 "shown_as": "10 g Gouda Cheese",
 "written": "10 grams gouda OR any cheese you like",
 "product": null,
-"priced": "Meatigo (price not verified, Oct 2026 list)",
-"pack": 250.0,
+"priced": "Kodai Gouda Cheese 200 g, Ella's screenshot, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 350.0
+"pack_price": 375.0
 }
 ]
 },
@@ -28314,9 +28314,9 @@
 "one-pot-south-indian-khichdi": {
 "title": "One Pot South Indian Khichdi",
 "serves": 3.0,
-"total": 287.49,
-"per_serve": 96.0,
-"for_two": 192.0,
+"total": 254.82,
+"per_serve": 85.0,
+"for_two": 170.0,
 "status": "Fully costed",
 "n_lines": 15,
 "costed": 15,
@@ -28458,14 +28458,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 35.1,
+"cost": 17.28,
 "shown_as": "9 Shallots",
 "written": "8-10 shallots OR 1 onion, sliced",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Freshbury Baby Onion (Peeled) 250 g, Ella's screenshot, 2 Dec 2026",
 "pack": 250.0,
 "pack_unit": "g",
-"pack_price": 65.0
+"pack_price": 32.0
 },
 {
 "group": null,
@@ -28506,14 +28506,14 @@
 "unit": "tbsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 14.85,
+"cost": 0.0,
 "shown_as": "2 tbsp Kuzhambu / Rasam / Milagai Podi",
 "written": "2 tbsp rasam podi OR sambar podi :)",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Homemade by Ella, not costed",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 90.0
+"pack_price": 0.0
 },
 {
 "group": null,
@@ -33096,9 +33096,9 @@
 "stuffed-chicken-with-garlicky-mushrooms-spinach": {
 "title": "Stuffed Chicken with Garlicky Mushrooms & Spinach",
 "serves": 3.0,
-"total": 522.43,
-"per_serve": 174.0,
-"for_two": 348.0,
+"total": 536.68,
+"per_serve": 179.0,
+"for_two": 358.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -33240,14 +33240,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 42.0,
+"cost": 56.25,
 "shown_as": "30 g Gouda Cheese",
 "written": "30 grams gouda cheese",
 "product": null,
-"priced": "Meatigo (price not verified, Oct 2026 list)",
-"pack": 250.0,
+"priced": "Kodai Gouda Cheese 200 g, Ella's screenshot, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 350.0
+"pack_price": 375.0
 },
 {
 "group": null,
@@ -33888,9 +33888,9 @@
 "thai-chicken-meatballs-with-red-curry-coconut-sauce": {
 "title": "Thai Chicken Meatballs with Red Curry Coconut Sauce",
 "serves": 3.0,
-"total": 643.3,
-"per_serve": 214.0,
-"for_two": 429.0,
+"total": 608.02,
+"per_serve": 203.0,
+"for_two": 405.0,
 "status": "Fully costed",
 "n_lines": 18,
 "costed": 18,
@@ -34016,14 +34016,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 53.1,
+"cost": 17.82,
 "shown_as": "0.25 cup Panko Breadcrumbs, can be omitted to reduce carbs but you wont get the meatball shape properly",
 "written": "1/4 cup panko breadcrumbs for binding, can be omitted to reduce carbs but you wont get the meatball shape properly",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Abbie's Panko Breadcrumbs 200 g, Ella's screenshot, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 295.0
+"pack_price": 99.0
 },
 {
 "group": "For the Thai Meatballs",
@@ -35076,9 +35076,9 @@
 "vatha-kuzhambu": {
 "title": "Vatha Kuzhambu",
 "serves": 4.0,
-"total": 72.39,
-"per_serve": 18.0,
-"for_two": 36.0,
+"total": 44.34,
+"per_serve": 11.0,
+"for_two": 22.0,
 "status": "Fully costed",
 "n_lines": 11,
 "costed": 11,
@@ -35172,14 +35172,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 26.0,
+"cost": 12.8,
 "shown_as": "100 g Shallots, sliced",
 "written": "100 grams shallots or 2 sliced onions",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Freshbury Baby Onion (Peeled) 250 g, Ella's screenshot, 2 Dec 2026",
 "pack": 250.0,
 "pack_unit": "g",
-"pack_price": 65.0
+"pack_price": 32.0
 },
 {
 "group": null,
@@ -35204,14 +35204,14 @@
 "unit": "tbsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 14.85,
+"cost": 0.0,
 "shown_as": "2 tbsp Kuzhambu / Rasam / Milagai Podi",
 "written": "2 tbsp kuzhambu podi",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Homemade by Ella, not costed",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 90.0
+"pack_price": 0.0
 },
 {
 "group": null,
@@ -36677,10 +36677,10 @@
 },
 "15-minute-pink-sauce-pasta": {
 "title": "15-Minute Pink Sauce Pasta",
-"serves": 1.0,
+"serves": 2.0,
 "total": 230.22,
-"per_serve": 230.0,
-"for_two": 460.0,
+"per_serve": 115.0,
+"for_two": 230.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
