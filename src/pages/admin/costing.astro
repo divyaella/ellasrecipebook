@@ -32,6 +32,7 @@ const rows = all.map((r) => {
   else if (!rev || !rev.for_two) state = 'not-costed';
   else state = rev.status === 'Fully costed' ? 'ready' : 'needs-work';
   const gaps = rev ? rev.lines.filter((l) => l.status !== 'OK' && l.needed !== 'No').length : 0;
+  const shown = rev ? rev.lines.filter((l) => l.needed !== 'No') : [];
   return { r, rev, conf, sheetTwo, state, gaps };
 });
 const count = (s: State) => rows.filter((x) => x.state === s).length;
@@ -83,11 +84,11 @@ const SHEET = 'https://docs.google.com/spreadsheets/d/1nxLPJA8bDqIIet4ve654CwBme
           {rev ? (
             <div class="body">
               <table>
-                <thead><tr><th>As written in the recipe</th><th>Priced as</th><th class="n">Amount</th><th>Price from</th><th class="n">Cost</th></tr></thead>
+                <thead><tr><th>Ingredient line</th><th>Priced as</th><th class="n">Amount</th><th>Price from</th><th class="n">Cost</th></tr></thead>
                 <tbody>
-                  {rev.lines.map((l) => (
+                  {rev.lines.filter((l) => l.needed !== 'No').map((l) => (
                     <tr class={l.status === 'OK' ? '' : 'gap'}>
-                      <td>{l.group && <small class="grp">{l.group} · </small>}{l.written}</td>
+                      <td>{l.group && <small class="grp">{l.group} · </small>}{l.shown_as || l.written}{l.written && l.shown_as && l.written.includes('+') && <small class="src" style="display:block">Recipe line: {l.written}</small>}</td>
                       <td>{l.ingredient ?? <em>not matched</em>}{l.status !== 'OK' && <small class="why">{l.status}</small>}</td>
                       <td class="n">{l.amount != null ? `${l.amount} ${l.unit ?? ''}` : '—'}</td>
                       <td class="src">
