@@ -1,5 +1,5 @@
 {
-"synced_at": "02 Dec 2026, 16:43 IST",
+"synced_at": "02 Dec 2026, 17:09 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -1160,9 +1160,9 @@
 "airfryer-chilli-chicken": {
 "title": "Airfryer Chilli Chicken",
 "serves": 3.0,
-"total": 492.43,
-"per_serve": 164.0,
-"for_two": 328.0,
+"total": 485.43,
+"per_serve": 162.0,
+"for_two": 324.0,
 "status": "Fully costed",
 "n_lines": 23,
 "costed": 23,
@@ -1368,14 +1368,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 55.0,
+"cost": 48.0,
 "shown_as": "1 Bell Pepper Red, i used a mix of green, yellow and red, cubed",
 "written": "1 bell pepper, cubed ( i used a mix of green, yellow and red )",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Freshbury Red Bell Pepper 125 g (1 pepper), Blinkit, 2 Dec 2026",
 "pack": 1.0,
 "pack_unit": "pc",
-"pack_price": 55.0
+"pack_price": 48.0
 },
 {
 "group": "sauce",
@@ -2790,9 +2790,9 @@
 "asian-style-oats": {
 "title": "Asian Style Oats",
 "serves": 1.0,
-"total": 43.22,
-"per_serve": 43.0,
-"for_two": 86.0,
+"total": 50.74,
+"per_serve": 51.0,
+"for_two": 101.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
@@ -2918,14 +2918,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 1.8,
+"cost": 9.32,
 "shown_as": "1.5 cup Vegetable Stock (cube / powder)",
 "written": "1 1/2 cups vegetable OR chicken stock is best, but if you dont have any, normal water will work",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -2948,9 +2948,9 @@
 "avocado-egg-toast": {
 "title": "Avocado Egg Toast",
 "serves": 2.0,
-"total": 137.62,
-"per_serve": 69.0,
-"for_two": 138.0,
+"total": 82.62,
+"per_serve": 41.0,
+"for_two": 83.0,
 "status": "Fully costed",
 "n_lines": 4,
 "costed": 4,
@@ -2980,14 +2980,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 99.5,
+"cost": 44.5,
 "shown_as": "0.5 Avocado",
 "written": "1/2 avacado",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Freshbury Avocado Hass 150 g (1 fruit), Blinkit, 2 Dec 2026",
 "pack": 1.0,
 "pack_unit": "pc",
-"pack_price": 199.0
+"pack_price": 89.0
 },
 {
 "group": null,
@@ -3152,9 +3152,9 @@
 "basil-chicken-mince-pad-krapow": {
 "title": "Basil Chicken Mince | Pad Krapow",
 "serves": 3.0,
-"total": 422.02,
+"total": 422.33,
 "per_serve": 141.0,
-"for_two": 281.0,
+"for_two": 282.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -3344,14 +3344,14 @@
 "unit": "tbsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 0.08,
+"cost": 0.39,
 "shown_as": "1 tbsp Vegetable Stock (cube / powder)",
 "written": "1 tbsp vegetable stock powder ( use 1/4 cup water if you dont have)",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -3706,9 +3706,9 @@
 "better-than-mcd-peri-peri-chicken-burger": {
 "title": "Better Than McD Peri Peri Chicken Burger",
 "serves": 2.0,
-"total": 511.98,
-"per_serve": 256.0,
-"for_two": 512.0,
+"total": 536.94,
+"per_serve": 268.0,
+"for_two": 537.0,
 "status": "Fully costed",
 "n_lines": 15,
 "costed": 15,
@@ -3770,14 +3770,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 35.62,
+"cost": 26.53,
 "shown_as": "0.5 cup Cornflakes",
 "written": "bowl two: 1/2 cup cornflakes + 1 - 2 tbsp peri peri seasoning",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Kellogg's Original Corn Flakes 475 g, Blinkit, 2 Dec 2026",
 "pack": 475.0,
 "pack_unit": "g",
-"pack_price": 235.0
+"pack_price": 175.0
 },
 {
 "group": null,
@@ -3882,14 +3882,14 @@
 "unit": "tsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 2.35,
+"cost": 36.4,
 "shown_as": "2 tsp Whole Grain / English Mustard",
 "written": "2 tsp english mustard or to your taste",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 300.0,
+"priced": "Maille Wholegrain Mustard 210 g, Ella's screenshot, 2 Dec 2026",
+"pack": 210.0,
 "pack_unit": "g",
-"pack_price": 64.0
+"pack_price": 695.0
 },
 {
 "group": null,
@@ -3934,7 +3934,7 @@
 "shown_as": "2 Burger Buns, i will share a recipe for these soon :)",
 "written": "2 burger buns, i will share a recipe for these soon :)",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Harvest Gold Burger Bun 300 g (assumed 4 buns), Blinkit, 2 Dec 2026",
 "pack": 4.0,
 "pack_unit": "pc",
 "pack_price": 55.0
@@ -3976,9 +3976,9 @@
 "bokchoy-soup": {
 "title": "Bokchoy Soup",
 "serves": 3.0,
-"total": 209.17,
-"per_serve": 70.0,
-"for_two": 139.0,
+"total": 226.73,
+"per_serve": 76.0,
+"for_two": 151.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -4056,14 +4056,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 4.2,
+"cost": 21.76,
 "shown_as": "3.5 cup Vegetable Stock (cube / powder)",
 "written": "3 1/2 cups vegetable stock OR 1 stock cube + water",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -4734,9 +4734,9 @@
 "brioche-hot-dog-buns": {
 "title": "Brioche Hot Dog Buns",
 "serves": 3.0,
-"total": 105.91,
-"per_serve": 35.0,
-"for_two": 71.0,
+"total": 108.85,
+"per_serve": 36.0,
+"for_two": 73.0,
 "status": "Fully costed",
 "n_lines": 7,
 "costed": 7,
@@ -4782,14 +4782,14 @@
 "unit": "tsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 3.75,
+"cost": 6.69,
 "shown_as": "1 tsp Active Dry Yeast",
 "written": "1 tsp active dry yeast",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Urban Platter Bakers Active Dry Yeast 100 g, BigBasket, 2 Dec 2026",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 125.0
+"pack_price": 223.0
 },
 {
 "group": null,
@@ -4860,7 +4860,7 @@
 "brown-butter-chocolate-chip-cookies": {
 "title": "Brown Butter Chocolate Chip Cookies",
 "serves": 10.0,
-"total": 509.41,
+"total": 510.16,
 "per_serve": 51.0,
 "for_two": 102.0,
 "status": "Fully costed",
@@ -4908,14 +4908,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 11.5,
+"cost": 12.25,
 "shown_as": "50 g Caster Sugar",
 "written": "50 g caster sugar",
 "product": null,
-"priced": "29 Jul 2026",
-"pack": 500.0,
+"priced": "Urban Platter Professional Caster Sugar 1 kg, urbanplatter.com, 2 Dec 2026",
+"pack": 1000.0,
 "pack_unit": "g",
-"pack_price": 115.0
+"pack_price": 245.0
 },
 {
 "group": null,
@@ -5590,9 +5590,9 @@
 "cabbage-subzi": {
 "title": "Cabbage Subzi",
 "serves": 4.0,
-"total": 61.73,
-"per_serve": 15.0,
-"for_two": 31.0,
+"total": 39.73,
+"per_serve": 10.0,
+"for_two": 20.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -5606,14 +5606,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 39.0,
+"cost": 17.0,
 "shown_as": "1 Cabbage, thinly sliced",
 "written": "one cabbage, thinly sliced",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Cabbage 400 g (1 head), Blinkit, 2 Dec 2026",
 "pack": 1.0,
 "pack_unit": "pc",
-"pack_price": 39.0
+"pack_price": 17.0
 },
 {
 "group": null,
@@ -6636,9 +6636,9 @@
 "chicken-bolognese-with-fettuccine": {
 "title": "Chicken Bolognese with Fettuccine",
 "serves": 3.0,
-"total": 495.93,
-"per_serve": 165.0,
-"for_two": 331.0,
+"total": 499.69,
+"per_serve": 167.0,
+"for_two": 333.0,
 "status": "Fully costed",
 "n_lines": 18,
 "costed": 18,
@@ -6812,14 +6812,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 0.9,
+"cost": 4.66,
 "shown_as": "0.75 cup Vegetable Stock (cube / powder), or ½ cup water",
 "written": "¾ cup vegetable stock (or ½ cup water)",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -7288,9 +7288,9 @@
 "chicken-caesar-pasta-salad": {
 "title": "Chicken Caesar Pasta Salad",
 "serves": 2.0,
-"total": 966.57,
-"per_serve": 483.0,
-"for_two": 967.0,
+"total": 952.93,
+"per_serve": 476.0,
+"for_two": 953.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -7496,14 +7496,14 @@
 "unit": "tbsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 17.7,
+"cost": 4.06,
 "shown_as": "1 tbsp White Wine Vinegar",
 "written": "the best replacement for WC sauce if you dont have it / dont want to use it - 1 tablespoon ketchup + 1 tablespoon white wine vinegar + ½ tablespoon soy sauce + 1 dash hot sauce (optional)",
 "product": null,
-"priced": "29 Jul 2026",
-"pack": 250.0,
+"priced": "MasterChow Chilli Vinegar 170 ml (Ella's swap), Blinkit, 2 Dec 2026",
+"pack": 170.0,
 "pack_unit": "ml",
-"pack_price": 295.0
+"pack_price": 46.0
 },
 {
 "group": null,
@@ -7780,7 +7780,7 @@
 "chicken-curry": {
 "title": "Chicken Curry",
 "serves": 3.0,
-"total": 300.0,
+"total": 299.76,
 "per_serve": 100.0,
 "for_two": 200.0,
 "status": "Fully costed",
@@ -7956,14 +7956,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 0.36,
+"cost": 0.12,
 "shown_as": "1 Bay Leaves",
 "written": "1 bay leaf",
 "product": null,
-"priced": "29 Jul 2026",
-"pack": 25.0,
+"priced": "Zoff Premium Indian Bay Leaf 50 g, Blinkit, 2 Dec 2026",
+"pack": 50.0,
 "pack_unit": "g",
-"pack_price": 45.0
+"pack_price": 30.0
 },
 {
 "group": "chicken marinade",
@@ -9294,7 +9294,7 @@
 "shown_as": "1 tbsp Maggi Hot & Sweet Sauce",
 "written": "1 tbsp maggi hot and sweet sauce OR 1 tsp tobassco",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Maggi Hot & Sweet Tomato Chilli Sauce 200 g, Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "ml",
 "pack_price": 80.0
@@ -9572,9 +9572,9 @@
 "chilli-cheese-hot-dog": {
 "title": "Chilli Cheese Hot Dog",
 "serves": 4.0,
-"total": 562.99,
-"per_serve": 141.0,
-"for_two": 281.0,
+"total": 802.99,
+"per_serve": 201.0,
+"for_two": 401.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -9588,14 +9588,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 55.0,
+"cost": 295.0,
 "shown_as": "4 Hot Dog Buns",
 "written": "4 hot dog buns",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Miche Artisan Bakery Hot Dog Buns 400 g (4 pcs), Ella's screenshot, 2 Dec 2026",
 "pack": 4.0,
 "pack_unit": "pc",
-"pack_price": 55.0
+"pack_price": 295.0
 },
 {
 "group": "For The Hot Dog",
@@ -10320,7 +10320,7 @@
 "shown_as": "3.5 Burger Buns",
 "written": "3 - 4 burger buns OR a full head of lettuce for the wraps",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Harvest Gold Burger Bun 300 g (assumed 4 buns), Blinkit, 2 Dec 2026",
 "pack": 4.0,
 "pack_unit": "pc",
 "pack_price": 55.0
@@ -10646,9 +10646,9 @@
 "chocolate-souffle": {
 "title": "Chocolate Soufflé",
 "serves": 3.0,
-"total": 195.71,
-"per_serve": 65.0,
-"for_two": 130.0,
+"total": 191.21,
+"per_serve": 64.0,
+"for_two": 127.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -10790,14 +10790,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 12.5,
+"cost": 8.0,
 "shown_as": "5 g Cream of Tartar, skip if you do not have",
 "written": "pinch of cream of tartare, skip if you do not have",
 "product": null,
-"priced": "29 Jul 2026",
-"pack": 100.0,
+"priced": "Urban Platter Cream of Tartar 200 g, urbanplatter.com, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 250.0
+"pack_price": 320.0
 },
 {
 "group": null,
@@ -12754,9 +12754,9 @@
 "creamy-mushroom-pasta": {
 "title": "Creamy Mushroom Pasta",
 "serves": 2.0,
-"total": 163.36,
-"per_serve": 82.0,
-"for_two": 163.0,
+"total": 165.87,
+"per_serve": 83.0,
+"for_two": 166.0,
 "status": "Fully costed",
 "n_lines": 11,
 "costed": 11,
@@ -12866,14 +12866,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 0.6,
+"cost": 3.11,
 "shown_as": "0.5 cup Vegetable Stock (cube / powder)",
 "written": "1/2 cup vegetable stock",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -14470,8 +14470,8 @@
 "per_serve": 199.0,
 "for_two": 399.0,
 "status": "Fully costed",
-"n_lines": 23,
-"costed": 23,
+"n_lines": 21,
+"costed": 21,
 "need_price": 0,
 "no_amount": 0,
 "lines": [
@@ -14480,7 +14480,7 @@
 "ingredient": "Hakka Noodles",
 "amount": 150.0,
 "unit": "g",
-"needed": "Yes",
+"needed": "No",
 "status": "OK",
 "cost": 27.0,
 "shown_as": "150 g Hakka Noodles",
@@ -14640,7 +14640,7 @@
 "ingredient": "Dan Dan Sauce",
 "amount": 2.0,
 "unit": "tbsp",
-"needed": "Yes",
+"needed": "No",
 "status": "OK",
 "cost": 18.14,
 "shown_as": "2 tbsp Dan Dan Sauce",
@@ -15830,7 +15830,7 @@
 "double-chocolate-cookies": {
 "title": "Double Chocolate Cookies",
 "serves": 10.0,
-"total": 440.2,
+"total": 440.95,
 "per_serve": 44.0,
 "for_two": 88.0,
 "status": "Fully costed",
@@ -15878,14 +15878,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 11.5,
+"cost": 12.25,
 "shown_as": "50 g Caster Sugar",
 "written": "50 grams caster sugar",
 "product": null,
-"priced": "29 Jul 2026",
-"pack": 500.0,
+"priced": "Urban Platter Professional Caster Sugar 1 kg, urbanplatter.com, 2 Dec 2026",
+"pack": 1000.0,
 "pack_unit": "g",
-"pack_price": 115.0
+"pack_price": 245.0
 },
 {
 "group": null,
@@ -17000,9 +17000,9 @@
 "french-onion-chicken": {
 "title": "French Onion Chicken",
 "serves": 3.0,
-"total": 441.48,
-"per_serve": 147.0,
-"for_two": 294.0,
+"total": 449.0,
+"per_serve": 150.0,
+"for_two": 299.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -17096,14 +17096,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 1.8,
+"cost": 9.32,
 "shown_as": "1.5 cup Vegetable Stock (cube / powder)",
 "written": "1 1/2 cup chicken stock or vegetable stock is good too",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": "seasoning",
@@ -17142,9 +17142,9 @@
 "fudge-brownies": {
 "title": "Fudge Brownies",
 "serves": 9.0,
-"total": 522.88,
+"total": 525.28,
 "per_serve": 58.0,
-"for_two": 116.0,
+"for_two": 117.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -17206,14 +17206,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 36.8,
+"cost": 39.2,
 "shown_as": "160 g Caster Sugar",
 "written": "160 grams caster sugar",
 "product": null,
-"priced": "29 Jul 2026",
-"pack": 500.0,
+"priced": "Urban Platter Professional Caster Sugar 1 kg, urbanplatter.com, 2 Dec 2026",
+"pack": 1000.0,
 "pack_unit": "g",
-"pack_price": 115.0
+"pack_price": 245.0
 },
 {
 "group": null,
@@ -18252,7 +18252,7 @@
 "healthy-chicken-stroganoff": {
 "title": "Healthy Chicken Stroganoff",
 "serves": 3.0,
-"total": 629.49,
+"total": 629.99,
 "per_serve": 210.0,
 "for_two": 420.0,
 "status": "Fully costed",
@@ -18316,14 +18316,14 @@
 "unit": "tsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 10.5,
+"cost": 5.98,
 "shown_as": "1 tsp Garlic Infused Olive Oil",
 "written": "1 tsp garlic oil OR 1 tsp oil with 2 tsp minced garlic",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Priced as EVOO (Del Monte 250 ml), Blinkit, 2 Dec 2026",
 "pack": 250.0,
 "pack_unit": "ml",
-"pack_price": 525.0
+"pack_price": 299.0
 },
 {
 "group": null,
@@ -18396,14 +18396,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 1.2,
+"cost": 6.22,
 "shown_as": "1 cup Vegetable Stock (cube / powder)",
 "written": "1 cups vegetable OR chicken stock, use water if you dont have",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -18458,9 +18458,9 @@
 "healthy-creamy-chicken-kheema-pav-high-protein": {
 "title": "Healthy Creamy Chicken Kheema Pav | High Protein",
 "serves": 3.0,
-"total": 510.91,
-"per_serve": 170.0,
-"for_two": 341.0,
+"total": 507.57,
+"per_serve": 169.0,
+"for_two": 338.0,
 "status": "Fully costed",
 "n_lines": 22,
 "costed": 22,
@@ -18634,14 +18634,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 16.67,
+"cost": 13.33,
 "shown_as": "2 Pav",
 "written": "Whole wheat pav",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Britannia Pav 250 g (assumed 6 pav), Blinkit, 2 Dec 2026",
 "pack": 6.0,
 "pack_unit": "pc",
-"pack_price": 50.0
+"pack_price": 40.0
 },
 {
 "group": "Whole Spices",
@@ -18924,7 +18924,7 @@
 "shown_as": "1 tbsp Maggi Hot & Sweet Sauce",
 "written": "secret ingredient : 1 tbsp maggi hot and sweet sauce",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Maggi Hot & Sweet Tomato Chilli Sauce 200 g, Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "ml",
 "pack_price": 80.0
@@ -19154,9 +19154,9 @@
 "hot-chocolate-oatmeal": {
 "title": "Hot Chocolate Oatmeal",
 "serves": 1.0,
-"total": 104.72,
-"per_serve": 105.0,
-"for_two": 209.0,
+"total": 126.97,
+"per_serve": 127.0,
+"for_two": 254.0,
 "status": "Fully costed",
 "n_lines": 12,
 "costed": 12,
@@ -19314,14 +19314,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 36.25,
+"cost": 58.5,
 "shown_as": "50 g Strawberries",
 "written": "strawberries",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 145.0
+"pack_price": 234.0
 },
 {
 "group": null,
@@ -19896,9 +19896,9 @@
 "ingredients": {
 "title": "Ingredients",
 "serves": 3.0,
-"total": 323.35,
-"per_serve": 108.0,
-"for_two": 216.0,
+"total": 316.69,
+"per_serve": 106.0,
+"for_two": 211.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -20024,14 +20024,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 33.33,
+"cost": 26.67,
 "shown_as": "4 Pav",
 "written": "4 soft pav",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Britannia Pav 250 g (assumed 6 pav), Blinkit, 2 Dec 2026",
 "pack": 6.0,
 "pack_unit": "pc",
-"pack_price": 50.0
+"pack_price": 40.0
 },
 {
 "group": null,
@@ -21942,9 +21942,9 @@
 "lazy-girl-pasta-salad": {
 "title": "Lazy Girl Pasta Salad",
 "serves": 3.0,
-"total": 340.46,
-"per_serve": 113.0,
-"for_two": 227.0,
+"total": 357.49,
+"per_serve": 119.0,
+"for_two": 238.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -22038,14 +22038,14 @@
 "unit": "tsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 1.17,
+"cost": 18.2,
 "shown_as": "1 tsp Whole Grain / English Mustard, small",
 "written": "1 small tsp whole grain mustard",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 300.0,
+"priced": "Maille Wholegrain Mustard 210 g, Ella's screenshot, 2 Dec 2026",
+"pack": 210.0,
 "pack_unit": "g",
-"pack_price": 64.0
+"pack_price": 695.0
 },
 {
 "group": null,
@@ -25424,9 +25424,9 @@
 "no-oil-chicken-shawarma-salad": {
 "title": "No Oil Chicken Shawarma Salad",
 "serves": 3.0,
-"total": 481.14,
-"per_serve": 160.0,
-"for_two": 321.0,
+"total": 475.59,
+"per_serve": 159.0,
+"for_two": 317.0,
 "status": "Fully costed",
 "n_lines": 20,
 "costed": 20,
@@ -25536,14 +25536,14 @@
 "unit": "tsp",
 "needed": "Yes",
 "status": "OK",
-"cost": 4.47,
+"cost": 3.27,
 "shown_as": "0.5 tsp Sumac",
 "written": "1/2 tsp sumac",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Urban Platter Sumac Powder 100 g, BigBasket, 2 Dec 2026",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 325.0
+"pack_price": 238.0
 },
 {
 "group": "marinade",
@@ -25648,14 +25648,14 @@
 "unit": "pinch",
 "needed": "Yes",
 "status": "OK",
-"cost": 16.25,
+"cost": 11.9,
 "shown_as": "1 pinch Sumac",
 "written": "pinch of sumac",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Urban Platter Sumac Powder 100 g, BigBasket, 2 Dec 2026",
 "pack": 100.0,
 "pack_unit": "g",
-"pack_price": 325.0
+"pack_price": 238.0
 },
 {
 "group": "marinade",
@@ -26696,9 +26696,9 @@
 "no-oil-paneer-tikka-sliders": {
 "title": "No Oil Paneer Tikka Sliders",
 "serves": 2.0,
-"total": 185.74,
-"per_serve": 93.0,
-"for_two": 186.0,
+"total": 179.08,
+"per_serve": 90.0,
+"for_two": 179.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -26968,14 +26968,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 33.33,
+"cost": 26.67,
 "shown_as": "4 Pav",
 "written": "Pav or slider buns",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Britannia Pav 250 g (assumed 6 pav), Blinkit, 2 Dec 2026",
 "pack": 6.0,
 "pack_unit": "pc",
-"pack_price": 50.0
+"pack_price": 40.0
 }
 ]
 },
@@ -27552,9 +27552,9 @@
 "one-pan-chicken-lasagna": {
 "title": "One Pan Chicken Lasagna",
 "serves": 3.0,
-"total": 540.79,
-"per_serve": 180.0,
-"for_two": 361.0,
+"total": 548.31,
+"per_serve": 183.0,
+"for_two": 366.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -27696,14 +27696,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 1.8,
+"cost": 9.32,
 "shown_as": "1.5 cup Vegetable Stock (cube / powder)",
 "written": "1 1/2 cup vegetable stock",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
@@ -29962,9 +29962,9 @@
 "paneer-tikka-salad": {
 "title": "Paneer Tikka Salad",
 "serves": 1.0,
-"total": 187.23,
-"per_serve": 187.0,
-"for_two": 374.0,
+"total": 180.23,
+"per_serve": 180.0,
+"for_two": 360.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -30154,14 +30154,14 @@
 "unit": "pc",
 "needed": "Yes",
 "status": "OK",
-"cost": 55.0,
+"cost": 48.0,
 "shown_as": "1 Bell Pepper Red, optional, sliced",
 "written": "Red bell pepper, optional, sliced",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Freshbury Red Bell Pepper 125 g (1 pepper), Blinkit, 2 Dec 2026",
 "pack": 1.0,
 "pack_unit": "pc",
-"pack_price": 55.0
+"pack_price": 48.0
 },
 {
 "group": "Salad",
@@ -32812,9 +32812,9 @@
 "strawberry-chia-pudding": {
 "title": "Strawberry Chia Pudding",
 "serves": 2.0,
-"total": 188.71,
-"per_serve": 94.0,
-"for_two": 189.0,
+"total": 277.71,
+"per_serve": 139.0,
+"for_two": 278.0,
 "status": "Fully costed",
 "n_lines": 5,
 "costed": 5,
@@ -32892,14 +32892,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 145.0,
+"cost": 234.0,
 "shown_as": "200 g Strawberries",
 "written": "200 grams strawberries",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 145.0
+"pack_price": 234.0
 }
 ]
 },
@@ -34222,9 +34222,9 @@
 "thai-inspired-ginger-carrot-soup": {
 "title": "Thai Inspired Ginger Carrot Soup",
 "serves": 2.0,
-"total": 75.13,
-"per_serve": 38.0,
-"for_two": 75.0,
+"total": 82.65,
+"per_serve": 41.0,
+"for_two": 83.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -34334,14 +34334,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 1.8,
+"cost": 9.32,
 "shown_as": "1.5 cup Vegetable Stock (cube / powder)",
 "written": "1 1/2 vegetable stock OR water works fine OR use one cup of water for pressure cooking and 1/4-1/2 cup coconut milk for a richer flavour",
 "product": null,
-"priced": "22 Oct 2026",
-"pack": 80.0,
+"priced": "Urban Platter Vegetable Bouillon & Broth Powder 200 g, BigBasket, 2 Dec 2026",
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 20.0
+"pack_price": 259.0
 },
 {
 "group": null,
