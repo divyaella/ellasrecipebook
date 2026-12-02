@@ -1,5 +1,5 @@
 {
-"synced_at": "02 Dec 2026, 17:15 IST",
+"synced_at": "02 Dec 2026, 17:17 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -494,9 +494,9 @@
 "air-fryer-chicken-parmesan": {
 "title": "Air Fryer Chicken Parmesan",
 "serves": 2.0,
-"total": 884.38,
-"per_serve": 442.0,
-"for_two": 884.0,
+"total": 768.88,
+"per_serve": 384.0,
+"for_two": 769.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -670,14 +670,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 130.35,
+"cost": 14.85,
 "shown_as": "0.5 cup Marinara Sauce",
 "written": "1/2 cup marinara sauce",
 "product": null,
-"priced": "29 Jul 2026",
+"priced": "Homemade: ~700 g Blinkit tomatoes (₹29) + garlic, oil, herbs (~₹15) makes ~400 g sauce, estimate 2 Dec 2026",
 "pack": 400.0,
 "pack_unit": "g",
-"pack_price": 395.0
+"pack_price": 45.0
 },
 {
 "group": null,
@@ -17000,9 +17000,9 @@
 "french-onion-chicken": {
 "title": "French Onion Chicken",
 "serves": 3.0,
-"total": 449.0,
-"per_serve": 150.0,
-"for_two": 299.0,
+"total": 499.92,
+"per_serve": 167.0,
+"for_two": 333.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -17128,14 +17128,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 34.83,
+"cost": 85.75,
 "shown_as": "35 g Gruyère",
 "written": "35 grams gruyère",
 "product": null,
-"priced": "22 Oct 2026",
+"priced": "Kodai Cheese Gruyere 200 g, Ella's screenshot, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 199.0
+"pack_price": 490.0
 }
 ]
 },
