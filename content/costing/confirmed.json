@@ -1,10 +1,1418 @@
 {
- "chettinad-pepper-chicken-15-minute": {
-  "for_two": 263,
-  "per_serve": 132,
-  "total": 395,
-  "serves": 3,
-  "confirmed_at": "2 Dec 2026",
-  "prices_synced": "02 Dec 2026, 17:55 IST"
- }
+  "chettinad-pepper-chicken-15-minute": {
+    "for_two": 263,
+    "per_serve": 132,
+    "total": 395,
+    "serves": 3,
+    "confirmed_at": "2 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-steak-in-creamy-mushroom-sauce": {
+    "for_two": 339,
+    "per_serve": 170,
+    "total": 509,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "nextlevel-chocolate-protein-pancakes": {
+    "for_two": 70,
+    "per_serve": 35,
+    "total": 139,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "kerala-prawns-15-minute": {
+    "for_two": 358,
+    "per_serve": 179,
+    "total": 537,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "2-minute-protein-lava-cake": {
+    "for_two": 266,
+    "per_serve": 133,
+    "total": 133,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "air-fryer-chicken-parmesan": {
+    "for_two": 769,
+    "per_serve": 384,
+    "total": 769,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "air-fryer-chicken-65": {
+    "for_two": 449,
+    "per_serve": 224,
+    "total": 449,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "air-fried-crispy-chicken-with-lime-leaf-lemongrass-stir-fry-sauce": {
+    "for_two": 251,
+    "per_serve": 125,
+    "total": 376,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "airfryer-chilli-chicken": {
+    "for_two": 324,
+    "per_serve": 162,
+    "total": 485,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "aloo-capsicum-subzi": {
+    "for_two": 25,
+    "per_serve": 12,
+    "total": 37,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "aloo-paratha-sunday": {
+    "for_two": 25,
+    "per_serve": 12,
+    "total": 49,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "anda-bhurji": {
+    "for_two": 91,
+    "per_serve": 46,
+    "total": 91,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "apple-cinnamon-chia-pudding": {
+    "for_two": 186,
+    "per_serve": 93,
+    "total": 186,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "apple-pie-breakfast-quinoa": {
+    "for_two": 182,
+    "per_serve": 91,
+    "total": 182,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "asian-fried-eggs": {
+    "for_two": 173,
+    "per_serve": 86,
+    "total": 86,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "asian-inspired-fried-eggs": {
+    "for_two": 173,
+    "per_serve": 86,
+    "total": 86,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "asian-inspired-smashed-eggs": {
+    "for_two": 95,
+    "per_serve": 47,
+    "total": 47,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "asian-style-oats": {
+    "for_two": 101,
+    "per_serve": 51,
+    "total": 51,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "avocado-egg-toast": {
+    "for_two": 83,
+    "per_serve": 41,
+    "total": 83,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "basic-masala-omelette": {
+    "for_two": 81,
+    "per_serve": 41,
+    "total": 81,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "basil-chicken-mince-pad-krapow": {
+    "for_two": 282,
+    "per_serve": 141,
+    "total": 422,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "beetroot-subzi": {
+    "for_two": 54,
+    "per_serve": 27,
+    "total": 81,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "best-ever-scrambled-eggs": {
+    "for_two": 103,
+    "per_serve": 52,
+    "total": 52,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "better-than-mcd-peri-peri-chicken-burger": {
+    "for_two": 537,
+    "per_serve": 268,
+    "total": 537,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "bokchoy-soup": {
+    "for_two": 151,
+    "per_serve": 76,
+    "total": 227,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "bounty-overnight-oats": {
+    "for_two": 278,
+    "per_serve": 139,
+    "total": 139,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "breakfast-banana-split": {
+    "for_two": 135,
+    "per_serve": 68,
+    "total": 68,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "breakfast-egg-salad-burritos": {
+    "for_two": 156,
+    "per_serve": 78,
+    "total": 156,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "breakfast-goals-iced-americano-x-anda-bhurji-with-mini-pav": {
+    "for_two": 71,
+    "per_serve": 35,
+    "total": 106,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "brioche-hot-dog-buns": {
+    "for_two": 73,
+    "per_serve": 36,
+    "total": 109,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "brown-butter-chocolate-chip-cookies": {
+    "for_two": 102,
+    "per_serve": 51,
+    "total": 510,
+    "serves": 10,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "brownie-cookie": {
+    "for_two": 202,
+    "per_serve": 101,
+    "total": 303,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "butter-chicken": {
+    "for_two": 325,
+    "per_serve": 162,
+    "total": 487,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "cabbage-subzi": {
+    "for_two": 20,
+    "per_serve": 10,
+    "total": 40,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "cajun-chicken-pita-pocket-with-a-cucumber-salad-coriander-dressing": {
+    "for_two": 416,
+    "per_serve": 208,
+    "total": 624,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "carrot-cake-overnight-oats": {
+    "for_two": 288,
+    "per_serve": 144,
+    "total": 144,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "cheddar-jalapeno-meatballs": {
+    "for_two": 348,
+    "per_serve": 174,
+    "total": 348,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "cherry-tomato-spinach-scrambled-eggs": {
+    "for_two": 166,
+    "per_serve": 83,
+    "total": 83,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-bolognese-with-fettuccine": {
+    "for_two": 333,
+    "per_serve": 167,
+    "total": 500,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-caesar-pasta-salad": {
+    "for_two": 953,
+    "per_serve": 476,
+    "total": 953,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-chapli-kebab": {
+    "for_two": 166,
+    "per_serve": 83,
+    "total": 332,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-curry": {
+    "for_two": 200,
+    "per_serve": 100,
+    "total": 300,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-dan-dan-noodles": {
+    "for_two": 290,
+    "per_serve": 145,
+    "total": 435,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-kheema-pulao": {
+    "for_two": 229,
+    "per_serve": 115,
+    "total": 344,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-sausage-maggi": {
+    "for_two": 322,
+    "per_serve": 161,
+    "total": 322,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chickpea-tuna": {
+    "for_two": 96,
+    "per_serve": 48,
+    "total": 96,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-cheese-balsamic-onion-grilled-sandwich": {
+    "for_two": 186,
+    "per_serve": 93,
+    "total": 93,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-cheese-fried-eggs": {
+    "for_two": 104,
+    "per_serve": 52,
+    "total": 52,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-cheese-hot-dog": {
+    "for_two": 401,
+    "per_serve": 201,
+    "total": 803,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-cheese-omlette": {
+    "for_two": 119,
+    "per_serve": 59,
+    "total": 59,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-cheese-paniyaram": {
+    "for_two": 61,
+    "per_serve": 31,
+    "total": 31,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-oil-anda-bhurji": {
+    "for_two": 108,
+    "per_serve": 54,
+    "total": 54,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-oil-lettuce-wrap-burger": {
+    "for_two": 256,
+    "per_serve": 128,
+    "total": 385,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chilli-oil-mushroom-nooodles": {
+    "for_two": 178,
+    "per_serve": 89,
+    "total": 178,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chocolate-protein-pancakes": {
+    "for_two": 68,
+    "per_serve": 34,
+    "total": 136,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chocolate-souffle": {
+    "for_two": 127,
+    "per_serve": 64,
+    "total": 191,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chole-masala": {
+    "for_two": 81,
+    "per_serve": 41,
+    "total": 163,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "classic-chicken-caesar-salad": {
+    "for_two": 604,
+    "per_serve": 302,
+    "total": 905,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "classic-chilli-cheese-toast": {
+    "for_two": 53,
+    "per_serve": 27,
+    "total": 53,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "continental-meatballs": {
+    "for_two": 249,
+    "per_serve": 125,
+    "total": 374,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "cozy-chicken-lasagna": {
+    "for_two": 278,
+    "per_serve": 139,
+    "total": 416,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-15-minute-pasta": {
+    "for_two": 182,
+    "per_serve": 91,
+    "total": 272,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-garlic-mushroom-pasta": {
+    "for_two": 533,
+    "per_serve": 267,
+    "total": 533,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-mushroom-spinach-frittata": {
+    "for_two": 136,
+    "per_serve": 68,
+    "total": 136,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-mushroom-eggs": {
+    "for_two": 163,
+    "per_serve": 81,
+    "total": 163,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-mushroom-pasta": {
+    "for_two": 180,
+    "per_serve": 90,
+    "total": 180,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-spinach-eggs": {
+    "for_two": 156,
+    "per_serve": 78,
+    "total": 78,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dahi-bhindi": {
+    "for_two": 62,
+    "per_serve": 31,
+    "total": 92,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dahi-tadka-toastie": {
+    "for_two": 117,
+    "per_serve": 58,
+    "total": 117,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dahi-wale-aloo": {
+    "for_two": 58,
+    "per_serve": 29,
+    "total": 87,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dal-bhorta": {
+    "for_two": 22,
+    "per_serve": 11,
+    "total": 54,
+    "serves": 5,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dal-makhani": {
+    "for_two": 52,
+    "per_serve": 26,
+    "total": 129,
+    "serves": 5,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dan-dan-noodles": {
+    "for_two": 369,
+    "per_serve": 184,
+    "total": 553,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "dark-chocolate-chia-pudding-high-protein": {
+    "for_two": 196,
+    "per_serve": 98,
+    "total": 196,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "desi-animal-fries": {
+    "for_two": 84,
+    "per_serve": 42,
+    "total": 126,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "desi-mushroom-kheema-spread": {
+    "for_two": 85,
+    "per_serve": 42,
+    "total": 212,
+    "serves": 5,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "desi-tomato-soup-with-grilled-cheese": {
+    "for_two": 63,
+    "per_serve": 31,
+    "total": 63,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "desi-turkish-eggs": {
+    "for_two": 218,
+    "per_serve": 109,
+    "total": 109,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "double-chocolate-cookies": {
+    "for_two": 88,
+    "per_serve": 44,
+    "total": 441,
+    "serves": 10,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "easy-chicken-red-thai-curry-meal-box": {
+    "for_two": 417,
+    "per_serve": 209,
+    "total": 626,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "egg-fried-rice": {
+    "for_two": 148,
+    "per_serve": 74,
+    "total": 148,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "egg-salad-sandwich": {
+    "for_two": 253,
+    "per_serve": 126,
+    "total": 126,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "egg-salad-toastie": {
+    "for_two": 332,
+    "per_serve": 166,
+    "total": 166,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "eggs-kejriwal": {
+    "for_two": 99,
+    "per_serve": 49,
+    "total": 99,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "five-chilli-oil-rice-noodles-vegetable-stir-fry": {
+    "for_two": 93,
+    "per_serve": 46,
+    "total": 139,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "french-onion-chicken": {
+    "for_two": 333,
+    "per_serve": 167,
+    "total": 500,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "fudge-brownies": {
+    "for_two": 117,
+    "per_serve": 58,
+    "total": 525,
+    "serves": 9,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "gooey-gochujang-eggs": {
+    "for_two": 135,
+    "per_serve": 67,
+    "total": 67,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "guilt-free-caesar-salad": {
+    "for_two": 755,
+    "per_serve": 377,
+    "total": 755,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "gujarati-kadhi": {
+    "for_two": 198,
+    "per_serve": 99,
+    "total": 298,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "healthier-chicken-ghee-roast-simplified": {
+    "for_two": 255,
+    "per_serve": 127,
+    "total": 382,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "healthy-chicken-stroganoff": {
+    "for_two": 420,
+    "per_serve": 210,
+    "total": 630,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "healthy-creamy-chicken-kheema-pav-high-protein": {
+    "for_two": 338,
+    "per_serve": 169,
+    "total": 508,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "healthy-tuna-salad": {
+    "for_two": 62,
+    "per_serve": 31,
+    "total": 93,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "high-protein-chilli-garlic-paneer-mushrooms": {
+    "for_two": 281,
+    "per_serve": 140,
+    "total": 281,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "hot-chocolate-oatmeal": {
+    "for_two": 254,
+    "per_serve": 127,
+    "total": 127,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "hot-honey-chilli-crisp-eggs": {
+    "for_two": 111,
+    "per_serve": 56,
+    "total": 56,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "hot-oatmeal-bowl": {
+    "for_two": 96,
+    "per_serve": 48,
+    "total": 48,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "iced-latte-smoked-cj-fried-egg": {
+    "for_two": 171,
+    "per_serve": 85,
+    "total": 85,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "iced-vietnamese-coconut-coffee-ca-phe-cot-dua": {
+    "for_two": 82,
+    "per_serve": 41,
+    "total": 82,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "cheesy-meatball-sliders": {
+    "for_two": 211,
+    "per_serve": 106,
+    "total": 317,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "jhol-momos": {
+    "for_two": 301,
+    "per_serve": 151,
+    "total": 301,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "kerala-egg-curry": {
+    "for_two": 193,
+    "per_serve": 97,
+    "total": 290,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "kerala-prawn-curry": {
+    "for_two": 350,
+    "per_serve": 175,
+    "total": 526,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "kerala-inspired-coconut-curry-leaf-prawns": {
+    "for_two": 339,
+    "per_serve": 169,
+    "total": 339,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "korean-braised-potato": {
+    "for_two": 61,
+    "per_serve": 30,
+    "total": 91,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "korean-fried-egg-rice": {
+    "for_two": 153,
+    "per_serve": 77,
+    "total": 77,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "korean-rice-noodles": {
+    "for_two": 333,
+    "per_serve": 166,
+    "total": 499,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "lazy-girl-chicken-curry": {
+    "for_two": 149,
+    "per_serve": 75,
+    "total": 299,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "lazy-girl-pasta-salad": {
+    "for_two": 238,
+    "per_serve": 119,
+    "total": 357,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "leftover-pasta": {
+    "for_two": 307,
+    "per_serve": 153,
+    "total": 153,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "lemon-coriander-rice": {
+    "for_two": 43,
+    "per_serve": 21,
+    "total": 64,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "loaded-instant-ramen": {
+    "for_two": 131,
+    "per_serve": 65,
+    "total": 65,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "low-and-slow-cheesy-scrambled-eggs": {
+    "for_two": 103,
+    "per_serve": 52,
+    "total": 52,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "maggi-noodle-soup-with-frozen-momos": {
+    "for_two": 255,
+    "per_serve": 128,
+    "total": 128,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mango-chia-seed-pudding": {
+    "for_two": 378,
+    "per_serve": 189,
+    "total": 378,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mango-colada-chia-pudding": {
+    "for_two": 182,
+    "per_serve": 91,
+    "total": 182,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "masala-egg-bites": {
+    "for_two": 102,
+    "per_serve": 51,
+    "total": 51,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "matar-paneer": {
+    "for_two": 98,
+    "per_serve": 49,
+    "total": 195,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mexican-style-beans-paneer": {
+    "for_two": 124,
+    "per_serve": 62,
+    "total": 187,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mizeria-polish-cucumber-salad": {
+    "for_two": 112,
+    "per_serve": 56,
+    "total": 56,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mor-kuzhambu": {
+    "for_two": 189,
+    "per_serve": 95,
+    "total": 284,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mushroom-cheese-chilli-omlette": {
+    "for_two": 121,
+    "per_serve": 61,
+    "total": 61,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "mushroom-spinach-omlette": {
+    "for_two": 139,
+    "per_serve": 70,
+    "total": 70,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-chicken-curry": {
+    "for_two": 342,
+    "per_serve": 171,
+    "total": 513,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-chicken-lettuce-cups": {
+    "for_two": 468,
+    "per_serve": 234,
+    "total": 468,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-chicken-shawarma-salad": {
+    "for_two": 317,
+    "per_serve": 159,
+    "total": 476,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-crispy-scallion-chicken": {
+    "for_two": 371,
+    "per_serve": 186,
+    "total": 371,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-orange-chicken": {
+    "for_two": 304,
+    "per_serve": 152,
+    "total": 456,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-paneer-tikka-quinoa-salad": {
+    "for_two": 170,
+    "per_serve": 85,
+    "total": 255,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-paneer-tikka-sliders": {
+    "for_two": 179,
+    "per_serve": 90,
+    "total": 179,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-oil-chicken-65": {
+    "for_two": 284,
+    "per_serve": 142,
+    "total": 425,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "not-kfc-chicken-popcorn": {
+    "for_two": 259,
+    "per_serve": 130,
+    "total": 389,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "nutella-french-toast": {
+    "for_two": 163,
+    "per_serve": 82,
+    "total": 163,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "one-pan-chicken-lasagna": {
+    "for_two": 366,
+    "per_serve": 183,
+    "total": 548,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "one-pot-mac-cheese": {
+    "for_two": 103,
+    "per_serve": 51,
+    "total": 257,
+    "serves": 5,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "one-pot-masala-khichdi": {
+    "for_two": 172,
+    "per_serve": 86,
+    "total": 258,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "one-pot-south-indian-khichdi": {
+    "for_two": 170,
+    "per_serve": 85,
+    "total": 255,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "onion-chilli-cheese-omlette": {
+    "for_two": 79,
+    "per_serve": 39,
+    "total": 39,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "palak-khichdi": {
+    "for_two": 273,
+    "per_serve": 136,
+    "total": 273,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "paneer-bhurji": {
+    "for_two": 76,
+    "per_serve": 38,
+    "total": 114,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "paneer-paratha": {
+    "for_two": 54,
+    "per_serve": 27,
+    "total": 108,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "paneer-roll": {
+    "for_two": 89,
+    "per_serve": 45,
+    "total": 179,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "paneer-stir-fry": {
+    "for_two": 130,
+    "per_serve": 65,
+    "total": 130,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "paneer-tikka-open-toastie": {
+    "for_two": 116,
+    "per_serve": 58,
+    "total": 232,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "paneer-tikka-salad": {
+    "for_two": 360,
+    "per_serve": 180,
+    "total": 180,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "pasta-bolognese": {
+    "for_two": 244,
+    "per_serve": 122,
+    "total": 488,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "pesto-fried-eggs": {
+    "for_two": 154,
+    "per_serve": 77,
+    "total": 77,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "pina-colada-chia-pudding": {
+    "for_two": 147,
+    "per_serve": 74,
+    "total": 147,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "punjabi-kadhi-without-pakodas": {
+    "for_two": 226,
+    "per_serve": 113,
+    "total": 339,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "quick-easy-pasta": {
+    "for_two": 307,
+    "per_serve": 153,
+    "total": 153,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "quinoa-chickpea-salad": {
+    "for_two": 48,
+    "per_serve": 24,
+    "total": 120,
+    "serves": 5,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "salted-caramel-blended-oats": {
+    "for_two": 289,
+    "per_serve": 145,
+    "total": 145,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "sausage-ramen-hotpot": {
+    "for_two": 285,
+    "per_serve": 142,
+    "total": 142,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "spaghetti-meatballs": {
+    "for_two": 195,
+    "per_serve": 97,
+    "total": 389,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "spaghetti-bolognese": {
+    "for_two": 321,
+    "per_serve": 160,
+    "total": 481,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "spinach-feta-omlette": {
+    "for_two": 95,
+    "per_serve": 48,
+    "total": 48,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "spinach-parmesan-soup": {
+    "for_two": 249,
+    "per_serve": 125,
+    "total": 125,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "spinach-cherry-tomato-scrambled-eggs": {
+    "for_two": 197,
+    "per_serve": 98,
+    "total": 98,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "sticky-asian-meatballs": {
+    "for_two": 267,
+    "per_serve": 134,
+    "total": 401,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "strawberry-chia-pudding": {
+    "for_two": 278,
+    "per_serve": 139,
+    "total": 278,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "stuffed-bhindi": {
+    "for_two": 241,
+    "per_serve": 120,
+    "total": 241,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "stuffed-chicken-with-garlicky-mushrooms-spinach": {
+    "for_two": 358,
+    "per_serve": 179,
+    "total": 537,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "sugar-free-hot-chocolate": {
+    "for_two": 187,
+    "per_serve": 93,
+    "total": 187,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "sweet-sour-paneer": {
+    "for_two": 248,
+    "per_serve": 124,
+    "total": 248,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "tamatar-ki-subzi": {
+    "for_two": 30,
+    "per_serve": 15,
+    "total": 46,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "thai-chicken-meatballs-with-red-curry-coconut-sauce": {
+    "for_two": 405,
+    "per_serve": 203,
+    "total": 608,
+    "serves": 3,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "thai-inspired-ginger-carrot-soup": {
+    "for_two": 83,
+    "per_serve": 41,
+    "total": 83,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "thakkali-chutney-with-idli": {
+    "for_two": 25,
+    "per_serve": 12,
+    "total": 50,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "tomato-chutney": {
+    "for_two": 25,
+    "per_serve": 12,
+    "total": 50,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "tomato-soup": {
+    "for_two": 72,
+    "per_serve": 36,
+    "total": 72,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "turkish-eggs-with-chilli-butter": {
+    "for_two": 348,
+    "per_serve": 174,
+    "total": 174,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "vatha-kuzhambu": {
+    "for_two": 22,
+    "per_serve": 11,
+    "total": 44,
+    "serves": 4,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "vegan-mocha-delight-frappe": {
+    "for_two": 104,
+    "per_serve": 52,
+    "total": 52,
+    "serves": 1,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "creamy-paneer-masala-without-cream": {
+    "for_two": 222,
+    "per_serve": 111,
+    "total": 222,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "masala-baked-beans-on-toast": {
+    "for_two": 99,
+    "per_serve": 50,
+    "total": 297,
+    "serves": 6,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "15-minute-pink-sauce-pasta": {
+    "for_two": 230,
+    "per_serve": 115,
+    "total": 230,
+    "serves": 2,
+    "confirmed_at": "9 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  }
 }
