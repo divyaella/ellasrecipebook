@@ -1,0 +1,170 @@
+---
+// Internal tagging page. Not linked anywhere, not in the sitemap, noindex.
+// Tick the tags each recipe should have, then Save. Saved tags go to content/tag-overrides.json
+// and replace the tags parsed from Instagram for that recipe.
+import Base from '../../layouts/Base.astro';
+import { loadRecipes, ALL_TAGS, TAG_OVERRIDES } from '../../data/site';
+
+const all = (await loadRecipes()).sort((a, b) => a.title.localeCompare(b.title));
+const label = (t: string) => t.replace(/-/g, ' ');
+const hand = Object.keys(TAG_OVERRIDES).length;
+---
+<Base title="Tagging" description="Internal tagging" noindex>
+  <main class="wrap adm">
+    <header class="adm-head">
+      <p class="kick">Internal · not linked from the site</p>
+      <h1>Recipe tags</h1>
+      <p class="meta">Tags decide which pages a recipe appears on: <b>breakfast</b>, <b>dessert</b> and <b>salad</b> are the Browse categories (a recipe with none of the three is a Main), the rest feed the collections and filters.
+        Tick or untick, then press <b>Save changes</b>. Everything saves in one go and goes live about a minute later. A dot marks recipes you've tagged by hand.</p>
+      <div class="keyrow">
+        <span id="apiState" class="meta">Checking the save button setup…</span>
+        <label class="meta">Admin key <input id="adminKey" type="password" autocomplete="off" placeholder="set once per browser" /></label>
+      </div>
+    </header>
+
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search a recipe" aria-label="Search" />
+      <div class="chips" role="group" aria-label="Show recipes tagged">
+        <button type="button" class="chip on" data-f="all">All <b>{all.length}</b></button>
+        <button type="button" class="chip" data-f="none-cat">Main (no breakfast, dessert or salad) <b>{all.filter((r) => !['breakfast', 'dessert', 'salad'].some((t) => r.tags.includes(t))).length}</b></button>
+        {['breakfast', 'dessert', 'salad', 'chicken', 'paneer', 'eggs', 'pasta', 'noodles'].map((t) => (
+          <button type="button" class="chip" data-f={t}>{label(t)} <b>{all.filter((r) => r.tags.includes(t)).length}</b></button>
+        ))}
+        <button type="button" class="chip" data-f="edited">Edited, not saved <b id="nEdited">0</b></button>
+      </div>
+    </div>
+
+    <div class="list">
+      {all.map((r) => (
+        <div class="rec" data-slug={r.slug} data-search={r.title.toLowerCase()} data-orig={JSON.stringify(r.tags)} data-hand={r.slug in TAG_OVERRIDES ? '1' : '0'}>
+          <div class="top">
+            <a class="t" href={`/recipes/${r.slug}`} target="_blank" rel="noopener">{r.title}</a>
+            <span class="dot" title="Tagged by hand" hidden={!(r.slug in TAG_OVERRIDES)}>●</span>
+            <button type="button" class="undo" hidden>Undo</button>
+          </div>
+          <div class="tagrow">
+            {ALL_TAGS.map((t) => (
+              <label class={`tg tg-${t}`}><input type="checkbox" value={t} checked={r.tags.includes(t)} /><span>{label(t)}</span></label>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="savebar" id="savebar" hidden>
+      <span id="saveMsg">0 recipes changed</span>
+      <button type="button" class="btn" id="save">Save changes</button>
+    </div>
+  </main>
+
+  <style>
+    .adm { padding-top: 32px; padding-bottom: 120px; }
+    .adm-head h1 { font-size: 34px; margin: 6px 0 8px; }
+    .adm-head .meta { max-width: 780px; }
+    .keyrow { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 14px; }
+    .keyrow input { margin-left: 6px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+    .tools { position: sticky; top: 0; z-index: 5; background: var(--cream); padding: 16px 0 12px; border-bottom: 1px solid var(--line); margin: 20px 0 12px; }
+    #q { width: 100%; max-width: 420px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+    .chip b { margin-left: 6px; }
+    .chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .rec { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; padding: 12px 16px; }
+    .rec.edited { border-color: var(--berry-deep); box-shadow: inset 3px 0 0 var(--berry-deep); }
+    .top { display: flex; align-items: center; gap: 10px; }
+    .t { font-weight: 600; border-bottom: 1px solid transparent; }
+    .t:hover { border-bottom-color: var(--ink); }
+    .dot { color: var(--berry-deep); font-size: 10px; }
+    .undo { margin-left: auto; font-size: 13px; border: 0; background: none; color: var(--berry-deep); cursor: pointer; text-decoration: underline; }
+    .tagrow { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tg input { position: absolute; opacity: 0; pointer-events: none; }
+    .tg span { display: inline-block; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; cursor: pointer; background: var(--cream); color: var(--muted); user-select: none; }
+    .tg input:checked + span { background: var(--lavender); color: var(--berry-deep); border-color: var(--berry-deep); font-weight: 600; }
+    .tg-breakfast input:checked + span, .tg-dessert input:checked + span, .tg-salad input:checked + span { background: var(--honey); color: #7a5a00; border-color: #c79a1a; }
+    .tg input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
+    .savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: flex; gap: 16px; align-items: center; justify-content: center; padding: 14px 16px; background: var(--paper); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(0,0,0,.06); }
+    .savebar .btn { min-height: 40px; padding: 0 22px; font-size: 14px; }
+    [hidden] { display: none !important; }
+  </style>
+
+  <script is:inline>
+    (function () {
+      const KEY = 'erb-admin-key';
+      const keyIn = document.getElementById('adminKey');
+      const apiState = document.getElementById('apiState');
+      try { keyIn.value = localStorage.getItem(KEY) || ''; } catch (e) {}
+      keyIn.addEventListener('change', () => { try { localStorage.setItem(KEY, keyIn.value); } catch (e) {} });
+      fetch('/api/tags').then((r) => r.ok ? r.json() : Promise.reject(r.status)).then((j) => {
+        apiState.textContent = j.ready ? 'Save is set up.' : 'Save needs two settings in Vercel (ADMIN_KEY and GITHUB_TOKEN).';
+      }).catch(() => { apiState.textContent = 'Save only works on the live site, not in a preview.'; });
+
+      const recs = [...document.querySelectorAll('.rec')];
+      const bar = document.getElementById('savebar');
+      const saveMsg = document.getElementById('saveMsg');
+      const nEdited = document.getElementById('nEdited');
+      const saveBtn = document.getElementById('save');
+      const q = document.getElementById('q');
+      let f = 'all';
+
+      const current = (d) => [...d.querySelectorAll('input:checked')].map((i) => i.value).sort();
+      const orig = (d) => JSON.parse(d.dataset.orig).slice().sort();
+      const isEdited = (d) => JSON.stringify(current(d)) !== JSON.stringify(orig(d));
+
+      const apply = () => {
+        const s = q.value.trim().toLowerCase();
+        recs.forEach((d) => {
+          const cur = current(d);
+          let ok = true;
+          if (f === 'edited') ok = d.classList.contains('edited');
+          else if (f === 'none-cat') ok = !['breakfast', 'dessert', 'salad'].some((t) => cur.includes(t));
+          else if (f !== 'all') ok = cur.includes(f);
+          if (s && !d.dataset.search.includes(s)) ok = false;
+          d.style.display = ok ? '' : 'none';
+        });
+      };
+      const refresh = () => {
+        let n = 0;
+        recs.forEach((d) => { const e = isEdited(d); d.classList.toggle('edited', e); d.querySelector('.undo').hidden = !e; if (e) n++; });
+        nEdited.textContent = n;
+        bar.hidden = n === 0;
+        saveMsg.textContent = n + ' recipe' + (n === 1 ? '' : 's') + ' changed';
+      };
+
+      recs.forEach((d) => {
+        d.addEventListener('change', () => { refresh(); if (f === 'edited') apply(); });
+        d.querySelector('.undo').addEventListener('click', () => {
+          const o = JSON.parse(d.dataset.orig);
+          d.querySelectorAll('input').forEach((i) => (i.checked = o.includes(i.value)));
+          refresh(); apply();
+        });
+      });
+      document.querySelectorAll('.chip').forEach((c) => c.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach((x) => x.classList.remove('on'));
+        c.classList.add('on'); f = c.dataset.f; apply();
+      }));
+      q.addEventListener('input', apply);
+      window.addEventListener('beforeunload', (e) => { if (!bar.hidden) { e.preventDefault(); e.returnValue = ''; } });
+
+      saveBtn.addEventListener('click', async () => {
+        const key = keyIn.value.trim();
+        if (!key) { saveMsg.textContent = 'Enter the admin key at the top first.'; keyIn.focus(); return; }
+        const changes = {};
+        recs.filter(isEdited).forEach((d) => (changes[d.dataset.slug] = current(d)));
+        saveBtn.disabled = true; saveMsg.textContent = 'Saving…';
+        try {
+          const r = await fetch('/api/tags', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ changes, key }) });
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok) throw new Error(j.error || 'Error ' + r.status);
+          recs.filter(isEdited).forEach((d) => { d.dataset.orig = JSON.stringify(current(d)); d.querySelector('.dot').hidden = false; });
+          refresh();
+          bar.hidden = false;
+          saveMsg.textContent = 'Saved ' + j.saved + '. The site updates in about a minute.';
+          setTimeout(() => { if (!recs.some(isEdited)) bar.hidden = true; }, 6000);
+        } catch (e) {
+          saveMsg.textContent = 'Not saved: ' + e.message;
+        }
+        saveBtn.disabled = false;
+      });
+    })();
+  </script>
+</Base>

@@ -1,12 +1,18 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import hidden from '../../content/hidden.json';
 import confirmedCosts from '../../content/costing/confirmed.json';
+import tagOverrides from '../../content/tag-overrides.json';
 
 /** Costs Adi has confirmed on /admin/costing. Only these show on the site. slug -> snapshot at confirm time. */
 export type ConfirmedCost = { for_two: number; per_serve: number; total: number; serves: number; confirmed_at: string };
 export const CONFIRMED = confirmedCosts as Record<string, ConfirmedCost>;
 
 export type Recipe = CollectionEntry<'recipes'>['data'];
+
+/** Tags set by hand on /admin/tags. slug -> the full tag list for that recipe; replaces the parsed tags. */
+export const TAG_OVERRIDES = tagOverrides as Record<string, string[]>;
+/** Every tag the site uses, in the order shown on the tagging page. */
+export const ALL_TAGS = ['breakfast', 'dessert', 'salad', 'vegetarian', 'eggetarian', 'eggs', 'chicken', 'prawns', 'fish', 'paneer', 'pasta', 'noodles', 'high-protein', 'under-500-kcal', 'under-20-min', 'meal-prep', 'zero-oil'];
 
 export const SITE = {
   name: "Ella's Recipe Book",
@@ -28,7 +34,7 @@ export const isPublished = (r: Recipe) =>
 export async function loadRecipes(): Promise<Recipe[]> {
   const entries = await getCollection('recipes');
   return entries
-    .map((e) => ({ ...e.data, cost_for_two: CONFIRMED[e.data.slug]?.for_two ?? null }))
+    .map((e) => ({ ...e.data, tags: TAG_OVERRIDES[e.data.slug] ?? e.data.tags, cost_for_two: CONFIRMED[e.data.slug]?.for_two ?? null }))
     .filter(isPublished)
     .sort((a, b) => b.posted.localeCompare(a.posted));
 }
