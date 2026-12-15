@@ -8,8 +8,12 @@ import { photoFor } from '../../data/images';
 type Story = {
   slug: string; recipe: string; title: string; seoTitle: string; description: string; published: string;
   serves: number; macros: { kcal: number; protein: number; carbs: number; fat: number }; macroNote?: string;
+  time?: string; kicker?: string;
+  cost?: { for_two: number; per_serve: number; total: number; serves: number; note?: string };
   sections: { heading: string; paragraphs: string[] }[];
-  goesIn: [string, string][]; ingredients: string[]; method: string[]; tips: [string, string][];
+  goesIn?: [string, string][];
+  more?: { heading: string; paragraphs?: string[]; bullets?: string[] }[];
+  ingredients: string[]; method: (string | [string, string])[]; tips: [string, string][];
 };
 export async function getStaticPaths() {
   const mods = import.meta.glob<{ default: Story }>('../../../content/stories/*.json', { eager: true });
@@ -17,7 +21,7 @@ export async function getStaticPaths() {
   return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { s: m.default, r: all.find((x) => x.slug === m.default.recipe)! } }));
 }
 const { s, r } = Astro.props;
-const cost = CONFIRMED[s.recipe];
+const cost = s.cost ?? CONFIRMED[s.recipe];
 const src = photoFor(s.recipe);
 const og = src ? await getImage({ src, width: 1200, height: 630, fit: 'cover', position: 'center', format: 'jpeg', quality: 80 }) : null;
 const pageUrl = `${SITE.url}/stories/${s.slug}`;
@@ -36,6 +40,7 @@ const ld = {
           <p class="kick">Story + recipe</p>
           <h1>{s.title}</h1>
           <dl class="facts">
+            {s.time && <div><dt>Time</dt><dd>{s.time}</dd></div>}
             <div><dt>Serves</dt><dd>{s.serves}</dd></div>
             {cost && <div><dt>Cost</dt><dd>₹{cost.for_two} <small>for two</small></dd></div>}
             <div><dt>Calories</dt><dd>{s.macros.kcal} <small>kcal</small></dd></div>
@@ -57,12 +62,21 @@ const ld = {
             {sec.paragraphs.map((p) => <p set:html={p} />)}
           </section>
         ))}
-        <section>
-          <h2>My version: what goes in and why</h2>
-          <dl class="goes">
-            {s.goesIn.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
-          </dl>
-        </section>
+        {s.goesIn && (
+          <section>
+            <h2>My version: what goes in and why</h2>
+            <dl class="goes">
+              {s.goesIn.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+            </dl>
+          </section>
+        )}
+        {(s.more ?? []).map((sec) => (
+          <section>
+            <h2>{sec.heading}</h2>
+            {(sec.paragraphs ?? []).map((p) => <p set:html={p} />)}
+            {sec.bullets && <ul class="blist">{sec.bullets.map((b) => <li set:html={b} />)}</ul>}
+          </section>
+        ))}
       </div>
 
       <div class="body" id="recipe">
@@ -73,7 +87,7 @@ const ld = {
             <div class="cost">
               <h3>What it costs</h3>
               <p><span class="price">₹{cost.for_two}</span> <small>for two</small></p>
-              <p class="cnote">About ₹{cost.per_serve} a serve, or ₹{cost.total} for the whole pan of {cost.serves}. Costed ingredient by ingredient at Gurgaon prices.</p>
+              <p class="cnote">{s.cost?.note ?? `About ₹${cost.per_serve} a serve, or ₹${cost.total} for the whole pan of ${cost.serves}. Costed ingredient by ingredient at Gurgaon prices.`}</p>
             </div>
           )}
           <div class="macros">
@@ -84,7 +98,7 @@ const ld = {
         </aside>
         <div class="method">
           <h2>Method</h2>
-          <ol>{s.method.map((step) => <li>{step}</li>)}</ol>
+          <ol>{s.method.map((step) => <li>{typeof step === 'string' ? step : <span><strong>{step[0]}</strong> {step[1]}</span>}</li>)}</ol>
           <div class="tips">
             <h3>Tips and swaps</h3>
             <ul>{s.tips.map(([k, v]) => <li><strong>{k}</strong> {v}</li>)}</ul>
@@ -115,6 +129,8 @@ const ld = {
   .prose section { display: flex; flex-direction: column; gap: 18px; }
   .prose h2, .ing h2, .method h2 { font-family: var(--hand); font-weight: 700; font-size: 44px; line-height: .95; }
   .prose p { font-size: 18px; line-height: 1.7; }
+  .blist { padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 17px; line-height: 1.6; }
+  .prose :global(a) { color: var(--berry); border-bottom: 1px solid currentColor; }
   .goes { margin: 0; display: flex; flex-direction: column; }
   .goes div { padding: 16px 0; border-bottom: 1px dotted var(--line); }
   .goes div:last-child { border-bottom: 0; }

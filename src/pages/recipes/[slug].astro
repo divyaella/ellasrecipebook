@@ -12,6 +12,8 @@ export async function getStaticPaths() {
   return all.map((r) => ({ params: { slug: r.slug }, props: { r, all } }));
 }
 const { r, all } = Astro.props;
+const storyMods = import.meta.glob<{ default: { slug: string; recipe: string } }>('../../../content/stories/*.json', { eager: true });
+const story = Object.values(storyMods).map((m) => m.default).find((x) => x.recipe === r.slug);
 
 const macros = fmtMacros(r);
 const inCollections = COLLECTIONS.filter((c) => c.id !== 'popular' && c.filter(r));
@@ -131,6 +133,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
           {r.series && <p class="kick">{r.series}{r.episode ? ` · No. ${r.episode}` : ''}</p>}
           <h1>{r.title}</h1>
           {r.intro && <p class="lede">{r.intro}</p>}
+          {story && <p class="story-link no-print"><a href={`/stories/${story.slug}`}>Read the story and the detailed recipe →</a></p>}
           <dl class="facts">
             {r.time_minutes && <div><dt>Time</dt><dd>{r.time_minutes} min</dd></div>}
             {r.serves && <div><dt>Serves</dt><dd>{r.serves}</dd></div>}
@@ -225,6 +228,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
   .head { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start; padding-bottom: 48px; border-bottom: 1px solid var(--ink); margin-bottom: 48px; }
   .head-txt { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
   .head h1 { font-weight: 500; font-size: clamp(36px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.015em; }
+  .story-link a { color: var(--berry); font-weight: 600; border-bottom: 1px solid currentColor; }
   .lede { font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 56ch; }
   .facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 4px 0 0; }
   .facts div { display: flex; flex-direction: column; gap: 2px; }
