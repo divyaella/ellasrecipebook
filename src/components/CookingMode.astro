@@ -1,0 +1,187 @@
+---
+// Cooking mode: a full-screen, one-step-at-a-time view of a recipe for use at the stove.
+// Big text, ingredient checklist, timers picked out of the step text, screen kept awake.
+// Opened from the "Cooking mode" buttons on the recipe page (or by visiting the page with #cook).
+interface Props {
+  title: string;
+  groups: { name: string | null; note?: string; items: string[] }[];
+  steps: string[];
+  tips: string[];
+}
+const { title, groups, steps, tips } = Astro.props;
+const data = JSON.stringify({ title, groups, steps, tips });
+---
+<div id="cm" class="cm no-print" role="dialog" aria-modal="true" aria-label={`Cooking mode: ${title}`} hidden>
+  <script type="application/json" id="cm-data" set:html={data} />
+  <header class="cm-top">
+    <button type="button" class="cm-x" id="cm-close" aria-label="Close cooking mode">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+    <div class="cm-head">
+      <p class="cm-title">{title}</p>
+      <p class="cm-count" id="cm-count" aria-live="polite"></p>
+    </div>
+    <button type="button" class="cm-ing" id="cm-ing">Ingredients</button>
+  </header>
+  <div class="cm-bar" aria-hidden="true"><span id="cm-prog"></span></div>
+
+  <main class="cm-stage" id="cm-stage" tabindex="-1"></main>
+
+  <div class="cm-timers" id="cm-timers" aria-live="polite"></div>
+
+  <footer class="cm-nav">
+    <button type="button" class="cm-btn cm-prev" id="cm-prev">Back</button>
+    <button type="button" class="cm-btn cm-next" id="cm-next">Start cooking</button>
+  </footer>
+  <p class="cm-wake" id="cm-wake" hidden>Screen stays on while you cook.</p>
+</div>
+
+<style is:global>
+  .cm[hidden] { display: none; }
+  .cm { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; background: var(--cream); color: var(--ink); height: 100dvh; }
+  .cm-top { display: flex; align-items: center; gap: 12px; padding: 12px 16px; padding-top: max(12px, env(safe-area-inset-top)); }
+  .cm-x { width: 44px; height: 44px; flex: 0 0 auto; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); display: grid; place-items: center; cursor: pointer; }
+  .cm-head { flex: 1; min-width: 0; }
+  .cm-title { margin: 0; font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cm-count { margin: 2px 0 0; font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .cm-ing { flex: 0 0 auto; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+  .cm-bar { height: 4px; background: var(--line); }
+  .cm-bar span { display: block; height: 100%; width: 0; background: var(--berry); transition: width .25s ease; }
+  .cm-stage { flex: 1; overflow-y: auto; padding: 28px 24px 16px; max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; outline: none; }
+  .cm-step-n { font-family: var(--hand); font-weight: 700; font-size: 64px; line-height: 1; color: var(--berry); margin: 0 0 8px; }
+  .cm-step { font-size: clamp(24px, 5.4vw, 34px); line-height: 1.4; margin: 0; font-family: var(--serif); }
+  .cm-set { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .cm-set button { min-height: 48px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--berry); color: #fff; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer; }
+  .cm-h { font-family: var(--hand); font-weight: 700; font-size: 44px; line-height: 1; margin: 0 0 12px; }
+  .cm-group h3 { margin: 22px 0 4px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .cm-group .cm-note { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+  .cm-group ul, .cm-tips ul { list-style: none; margin: 0; padding: 0; }
+  .cm-group li label { display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 20px; line-height: 1.35; cursor: pointer; }
+  .cm-group input { width: 24px; height: 24px; flex: 0 0 auto; accent-color: var(--berry); }
+  .cm-group input:checked + span { text-decoration: line-through; color: var(--muted); }
+  .cm-tips li { font-size: 20px; line-height: 1.5; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .cm-done p { font-size: 20px; color: var(--muted); }
+  .cm-timers { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px; max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+  .cm-timers:empty { display: none; }
+  .cm-t { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 16px; border-radius: 999px; background: var(--lavender); color: var(--berry-deep); font-weight: 600; font-size: 16px; }
+  .cm-t b { font-variant-numeric: tabular-nums; font-size: 20px; }
+  .cm-t button { width: 32px; height: 32px; border: 0; border-radius: 999px; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 16px; line-height: 1; }
+  .cm-t.ring { background: var(--berry); color: #fff; animation: cmpulse 1s infinite; }
+  @keyframes cmpulse { 50% { opacity: .65; } }
+  .cm-nav { display: flex; gap: 12px; padding: 12px 16px; padding-bottom: max(14px, env(safe-area-inset-bottom)); max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+  .cm-btn { min-height: 60px; border-radius: 999px; font: inherit; font-size: 18px; font-weight: 600; cursor: pointer; border: 1px solid var(--ink); }
+  .cm-prev { flex: 1; background: transparent; color: var(--ink); }
+  .cm-next { flex: 2; background: var(--ink); color: #fff; }
+  .cm-prev[disabled] { opacity: .35; cursor: default; }
+  .cm-wake { margin: 0; padding: 0 16px 8px; text-align: center; font-size: 12px; color: var(--muted); }
+  body.cm-open { overflow: hidden; }
+  .cm-open-btn svg { flex: 0 0 auto; }
+  @media (prefers-reduced-motion: reduce) { .cm-bar span { transition: none; } .cm-t.ring { animation: none; } }
+  @media print { .cm { display: none !important; } }
+</style>
+
+<script>
+  type G = { name: string | null; note?: string; items: string[] };
+  const root = document.getElementById('cm') as HTMLElement | null;
+  if (root) {
+    const D = JSON.parse(document.getElementById('cm-data')!.textContent || '{}') as { title: string; groups: G[]; steps: string[]; tips: string[] };
+    const $ = (id: string) => document.getElementById(id) as HTMLElement;
+    const stage = $('cm-stage'), prog = $('cm-prog'), count = $('cm-count'), prev = $('cm-prev') as HTMLButtonElement, next = $('cm-next'), timersEl = $('cm-timers'), wakeNote = $('cm-wake');
+    // slide 0 = ingredients, 1..N = steps, N+1 = done
+    const N = D.steps.length, LAST = N + 1;
+    let i = 0, opener: HTMLElement | null = null, wake: any = null;
+    const checked = new Set<string>();
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+
+    // ----- timers -----
+    type T = { id: number; label: string; end: number; el: HTMLElement; ringing: boolean };
+    const timers: T[] = []; let tid = 0, tick: number | undefined, audio: AudioContext | null = null;
+    const fmt = (s: number) => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(x).padStart(2, '0'); };
+    const beep = () => { try { audio = audio || new (window.AudioContext || (window as any).webkitAudioContext)(); for (let k = 0; k < 3; k++) { const o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = 880; o.connect(g); g.connect(audio.destination); const t0 = audio.currentTime + k * 0.35; g.gain.setValueAtTime(0.25, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.25); o.start(t0); o.stop(t0 + 0.28); } } catch {} try { navigator.vibrate?.([300, 120, 300, 120, 300]); } catch {} };
+    const render = () => {
+      const now = Date.now();
+      timers.forEach((t) => {
+        const left = (t.end - now) / 1000;
+        const b = t.el.querySelector('b')!;
+        if (left <= 0) { if (!t.ringing) { t.ringing = true; t.el.classList.add('ring'); b.textContent = 'Done!'; beep(); } } else b.textContent = fmt(left);
+      });
+    };
+    const startTimer = (label: string, mins: number) => {
+      try { audio = audio || new (window.AudioContext || (window as any).webkitAudioContext)(); audio.resume?.(); } catch {}   // unlock audio on this tap
+      const el = document.createElement('div'); el.className = 'cm-t';
+      el.innerHTML = `<span>${esc(label)}</span><b></b><button type="button" aria-label="Stop timer">✕</button>`;
+      const t: T = { id: ++tid, label, end: Date.now() + mins * 60000, el, ringing: false };
+      el.querySelector('button')!.addEventListener('click', () => { timers.splice(timers.indexOf(t), 1); el.remove(); if (!timers.length) { clearInterval(tick); tick = undefined; } });
+      timers.push(t); timersEl.appendChild(el); render();
+      if (!tick) tick = window.setInterval(render, 500);
+    };
+    const findTimes = (s: string) => {
+      const out: { label: string; mins: number }[] = [];
+      const re = /(\d+(?:\.\d+)?)(?:\s*(?:–|-|to)\s*(\d+(?:\.\d+)?))?\s*(hours?|hrs?|minutes?|mins?|seconds?|secs?)\b/gi;
+      let m; while ((m = re.exec(s))) {
+        const a = parseFloat(m[1]), unit = m[3].toLowerCase();
+        const mult = unit.startsWith('h') ? 60 : unit.startsWith('s') ? 1 / 60 : 1;
+        const mins = a * mult; if (mins <= 0 || mins > 240) continue;
+        out.push({ label: m[2] ? `${m[1]}–${m[2]} ${m[3]}` : `${m[1]} ${m[3]}`, mins });
+      }
+      return out.slice(0, 3);
+    };
+
+    // ----- slides -----
+    const show = () => {
+      let html = '';
+      if (i === 0) {
+        html = `<h2 class="cm-h">Ingredients</h2>` + D.groups.map((g, gi) => `<div class="cm-group">${g.name ? `<h3>${esc(g.name)}</h3>` : ''}${g.note ? `<p class="cm-note">${esc(g.note)}</p>` : ''}<ul>${g.items.map((it, ii) => { const k = gi + '-' + ii; return `<li><label><input type="checkbox" data-k="${k}" ${checked.has(k) ? 'checked' : ''}><span>${esc(it)}</span></label></li>`; }).join('')}</ul></div>`).join('');
+      } else if (i <= N) {
+        const s = D.steps[i - 1];
+        html = `<p class="cm-step-n">${i}</p><p class="cm-step">${esc(s)}</p>`;
+        const ts = findTimes(s);
+        if (ts.length) html += `<div class="cm-set">${ts.map((t, k) => `<button type="button" data-t="${k}">Set ${esc(t.label)} timer</button>`).join('')}</div>`;
+      } else {
+        html = `<div class="cm-done"><h2 class="cm-h">All done. Enjoy!</h2>${D.tips.length ? `<div class="cm-tips"><h3 class="cm-note" style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 4px">Ella's notes</h3><ul>${D.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : '<p>Tag @ellasrecipebook_ if you make it.</p>'}</div>`;
+      }
+      stage.innerHTML = html; stage.scrollTop = 0;
+      stage.querySelectorAll<HTMLInputElement>('input[data-k]').forEach((c) => c.addEventListener('change', () => { c.checked ? checked.add(c.dataset.k!) : checked.delete(c.dataset.k!); }));
+      if (i >= 1 && i <= N) { const ts = findTimes(D.steps[i - 1]); stage.querySelectorAll<HTMLButtonElement>('button[data-t]').forEach((b) => b.addEventListener('click', () => { const t = ts[+b.dataset.t!]; startTimer(t.label, t.mins); b.textContent = 'Timer started ✓'; })); }
+      count.textContent = i === 0 ? 'Before you start' : i <= N ? `Step ${i} of ${N}` : 'Finished';
+      prog.style.width = (i / LAST) * 100 + '%';
+      prev.disabled = i === 0;
+      next.textContent = i === 0 ? 'Start cooking' : i < N ? 'Next step' : i === N ? 'Finish' : 'Close';
+    };
+    const go = (n: number) => { i = Math.min(LAST, Math.max(0, n)); show(); };
+
+    // ----- open / close -----
+    const lockScreen = async () => {
+      try { wake = await (navigator as any).wakeLock?.request('screen'); wakeNote.hidden = !wake; } catch { wakeNote.hidden = true; }
+    };
+    const open = (from?: HTMLElement) => {
+      opener = from || (document.activeElement as HTMLElement); root.hidden = false; document.body.classList.add('cm-open');
+      go(0); stage.focus(); lockScreen();
+    };
+    const close = () => {
+      root.hidden = true; document.body.classList.remove('cm-open'); wake?.release?.(); wake = null; opener?.focus?.();
+      if (location.hash === '#cook') history.replaceState(null, '', location.pathname + location.search);
+    };
+    document.addEventListener('visibilitychange', () => { if (!root.hidden && document.visibilityState === 'visible') lockScreen(); });
+    document.querySelectorAll<HTMLElement>('[data-cooking-mode]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); open(b); }));
+    $('cm-close').addEventListener('click', close);
+    $('cm-ing').addEventListener('click', () => go(0));
+    prev.addEventListener('click', () => go(i - 1));
+    next.addEventListener('click', () => (i === LAST ? close() : go(i + 1)));
+    document.addEventListener('keydown', (e) => {
+      if (root.hidden) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowRight' || e.key === ' ' && (e.target as HTMLElement).tagName !== 'INPUT' && (e.target as HTMLElement).tagName !== 'BUTTON') { e.preventDefault(); i === LAST ? close() : go(i + 1); }
+      else if (e.key === 'ArrowLeft') go(i - 1);
+      else if (e.key === 'Tab') { // keep focus inside the dialog
+        const f = [...root.querySelectorAll<HTMLElement>('button:not([disabled]), input, [tabindex="-1"]')].filter((x) => x.offsetParent !== null);
+        if (!f.length) return; const first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    let sx = 0, sy = 0;
+    stage.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    stage.addEventListener('touchend', (e) => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) { dx < 0 ? (i === LAST ? close() : go(i + 1)) : go(i - 1); } }, { passive: true });
+    if (location.hash === '#cook') open();
+  }
+</script>

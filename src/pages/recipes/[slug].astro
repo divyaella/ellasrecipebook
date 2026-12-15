@@ -1,5 +1,6 @@
 ---
 import { getImage } from 'astro:assets';
+import CookingMode from '../../components/CookingMode.astro';
 import Base from '../../layouts/Base.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import Photo from '../../components/Photo.astro';
@@ -144,6 +145,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
           <div class="actions no-print">
             <a href="#ingredients" class="btn">Jump to the recipe
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M6 13l6 6 6-6"></path></svg></a>
+            <button type="button" class="btn-ghost" data-cooking-mode>Cooking mode</button>
             <button type="button" class="btn-ghost" onclick="window.print()">Print</button>
             <a href={r.source_url} class="link-ul" rel="noopener">Open on Instagram</a>
           </div>
@@ -164,6 +166,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
         {r.tips.length > 0 && <a href="#notes">Ella's notes</a>}
         {macros.length > 0 && <a href="#nutrition">Nutrition</a>}
         <a href="#reel-link">Reel</a>
+        <button type="button" class="jump-cook" data-cooking-mode>Cooking mode</button>
       </nav>
 
       <div class="body">
@@ -219,6 +222,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
       </div>
     </section>
   )}
+  <CookingMode title={r.title} groups={r.ingredients} steps={r.method} tips={r.tips} />
 </Base>
 
 <style>
@@ -252,6 +256,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
   .jump::-webkit-scrollbar { display: none; }
   .jump a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; }
   .jump a:hover { background: var(--butter); }
+  .jump-cook { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid var(--berry); border-radius: 999px; background: var(--berry); color: #fff; font: inherit; font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; margin-left: auto; }
   #ingredients, #method, #nutrition, #notes, #reel-link { scroll-margin-top: 76px; }
   html { scroll-behavior: smooth; }
   .body { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; }
