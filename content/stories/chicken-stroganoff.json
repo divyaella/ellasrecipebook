@@ -6,7 +6,12 @@
   "description": "Creamy chicken stroganoff made with Greek yogurt instead of cream. About 305 calories and 42g protein a serve, one pan. Plus where stroganoff really comes from.",
   "published": "2026-12-15",
   "serves": 3,
-  "macros": { "kcal": 305, "protein": 42, "carbs": 14, "fat": 8 },
+  "macros": {
+    "kcal": 305,
+    "protein": 42,
+    "carbs": 14,
+    "fat": 8
+  },
   "macroNote": "Before pasta. With 45g of regular pasta it is about 465 calories and 48g protein.",
   "sections": [
     {
@@ -25,12 +30,30 @@
     }
   ],
   "goesIn": [
-    ["Chicken breast", "It is lean, it cooks in minutes, and 450g feeds three to four people depending on how hungry the group is :)"],
-    ["Greek yogurt", "The old recipes finish with sour cream. Greek yogurt gives the same tang and the same creamy sauce, with a lot more protein. There is one rule: turn off the heat before the yogurt goes in."],
-    ["Dijon mustard", "Mustard has been in stroganoff since that first 1871 recipe, so this one stays. No Dijon at home? Use regular mustard and double it. I use wholegrain as well from time to time, as it just gives a lovely pop."],
-    ["Worcestershire sauce", "Two tablespoons. It gives the sauce that deep, savoury taste that makes people ask what you put in it."],
-    ["Mushrooms and onions", "They go into the pan after the chicken comes out, so they pick up all the brown bits. Cover the mushrooms and let their water do the deglazing."],
-    ["Pasta or rice", "Any pasta works. Steamed rice works just as well."]
+    [
+      "Chicken breast",
+      "It is lean, it cooks in minutes, and 450g feeds three to four people depending on how hungry the group is :)"
+    ],
+    [
+      "Greek yogurt",
+      "The old recipes finish with sour cream. Greek yogurt gives the same tang and the same creamy sauce, with a lot more protein. There is one rule: turn off the heat before the yogurt goes in."
+    ],
+    [
+      "Dijon mustard",
+      "Mustard has been in stroganoff since that first 1871 recipe, so this one stays. No Dijon at home? Use regular mustard and double it. I use wholegrain as well from time to time, as it just gives a lovely pop."
+    ],
+    [
+      "Worcestershire sauce",
+      "Two tablespoons. It gives the sauce that deep, savoury taste that makes people ask what you put in it."
+    ],
+    [
+      "Mushrooms and onions",
+      "They go into the pan after the chicken comes out, so they pick up all the brown bits. Cover the mushrooms and let their water do the deglazing."
+    ],
+    [
+      "Pasta or rice",
+      "Any pasta works. Steamed rice works just as well."
+    ]
   ],
   "ingredients": [
     "450g chicken breast, cut into pieces, any size you like",
@@ -56,12 +79,34 @@
     "Once combined, put it back on low heat for 2 to 3 minutes and serve fresh."
   ],
   "tips": [
-    ["Heat off before the yogurt.", "Yogurt splits when it hits a hot, bubbling pan. Stir it in off the heat, then warm it gently on low. This is important: if it's too hot, the curd will split and not form the perfect sauce."],
-    ["Best on the same day.", "The yogurt has more chances of curdling if you overheat it in the microwave the next day. I store mine in the fridge for a day regularly, but just be careful please."],
-    ["Want more protein?", "Use a high-protein or quinoa pasta."],
-    ["Using a good non-stick pan?", "You can skip the oil."],
-    ["Cheese?", "A light sprinkle of parmesan or cheddar tastes great, but the sauce is creamy enough without it."],
-    ["No stock?", "Water works."],
-    ["Not a pasta day?", "Serve it over steamed rice."]
-  ]
+    [
+      "Heat off before the yogurt.",
+      "Yogurt splits when it hits a hot, bubbling pan. Stir it in off the heat, then warm it gently on low. This is important: if it's too hot, the curd will split and not form the perfect sauce."
+    ],
+    [
+      "Best on the same day.",
+      "The yogurt has more chances of curdling if you overheat it in the microwave the next day. I store mine in the fridge for a day regularly, but just be careful please."
+    ],
+    [
+      "Want more protein?",
+      "Use a high-protein or quinoa pasta."
+    ],
+    [
+      "Using a good non-stick pan?",
+      "You can skip the oil."
+    ],
+    [
+      "Cheese?",
+      "A light sprinkle of parmesan or cheddar tastes great, but the sauce is creamy enough without it."
+    ],
+    [
+      "No stock?",
+      "Water works."
+    ],
+    [
+      "Not a pasta day?",
+      "Serve it over steamed rice."
+    ]
+  ],
+  "hero": "chicken-stroganoff-hero"
 }
