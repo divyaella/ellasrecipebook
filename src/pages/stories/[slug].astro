@@ -1,5 +1,6 @@
 ---
-import { getImage } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
 import { SITE, CONFIRMED, loadRecipes } from '../../data/site';
@@ -8,9 +9,10 @@ import { photoFor } from '../../data/images';
 type Story = {
   slug: string; recipe: string; title: string; seoTitle: string; description: string; published: string;
   serves: number; macros: { kcal: number; protein: number; carbs: number; fat: number }; macroNote?: string;
+  hero?: string;
   time?: string; times?: [string, string][]; lede?: string; kicker?: string;
   cost?: { for_two: number; per_serve: number; total: number; serves: number; note?: string };
-  sections: { heading: string; paragraphs: string[]; pull?: string; pullAfter?: number }[];
+  sections: { heading: string; paragraphs: string[]; pull?: string; pullAfter?: number; gallery?: { intro?: string; images: [string, string][] } }[];
   goesIn?: [string, string][];
   more?: { heading: string; paragraphs?: string[]; bullets?: string[]; steps?: string[]; after?: string }[];
   ingredients: string[]; method: (string | [string, string])[]; tips: [string, string][];
@@ -21,8 +23,11 @@ export async function getStaticPaths() {
   return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { s: m.default, r: all.find((x) => x.slug === m.default.recipe)! } }));
 }
 const { s, r } = Astro.props;
+const storyImgs = import.meta.glob<{ default: ImageMetadata }>('../../images/stories/*.jpg', { eager: true });
+const simg = (name: string) => storyImgs[`../../images/stories/${name}.jpg`]?.default;
+const hero = s.hero ? simg(s.hero) : undefined;
 const cost = s.cost ?? CONFIRMED[s.recipe];
-const src = photoFor(s.recipe);
+const src = hero ?? photoFor(s.recipe);
 const og = src ? await getImage({ src, width: 1200, height: 630, fit: 'cover', position: 'center', format: 'jpeg', quality: 80 }) : null;
 const pageUrl = `${SITE.url}/stories/${s.slug}`;
 const ld = {
@@ -54,7 +59,13 @@ const ld = {
             <a href={r.source_url} class="link-ul" rel="noopener">Watch the reel</a>
           </div>
         </div>
-        <div class="hero-img"><Photo recipe={r} aspect="16/10" width={860} sizes="(max-width: 900px) 100vw, 860px" priority /></div>
+        <div class="hero-img">
+          {hero ? (
+            <div class="photo custom"><Image src={hero} alt={s.title} width={860} widths={[430, 860, hero.width]} sizes="(max-width: 900px) 100vw, 860px" format="webp" quality={82} loading="eager" fetchpriority="high" /></div>
+          ) : (
+            <Photo recipe={r} aspect="16/10" width={860} sizes="(max-width: 900px) 100vw, 860px" priority />
+          )}
+        </div>
       </header>
 
       <div class="prose">
@@ -67,6 +78,14 @@ const ld = {
                 {sec.pull && i + 1 === (sec.pullAfter ?? 1) && <p class="pull">{sec.pull}</p>}
               </>
             ))}
+            {sec.gallery && (
+              <figure class="gallery">
+                <div class="gal">
+                  {sec.gallery.images.map(([name, alt]) => <Image src={simg(name)!} alt={alt} width={352} widths={[352, 704]} sizes="(max-width: 600px) 50vw, 352px" format="webp" quality={80} loading="lazy" />)}
+                </div>
+                {sec.gallery.intro && <figcaption>{sec.gallery.intro}</figcaption>}
+              </figure>
+            )}
           </section>
         ))}
         {s.goesIn && (
@@ -141,6 +160,13 @@ const ld = {
   .prose section > h2 { text-align: center; font-size: 52px; }
   .prose p { font-size: 20px; line-height: 1.8; }
   .prose section:first-child > p:first-of-type::first-letter { font-family: var(--serif); float: left; font-size: 84px; line-height: .8; padding: 8px 12px 0 0; color: var(--berry); font-weight: 600; }
+  .hero-img .custom { aspect-ratio: 3 / 2; overflow: hidden; }
+  .hero-img .custom :global(img) { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .gallery { margin: 12px 0 0; }
+  .gal { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .gal :global(img) { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  .gallery figcaption { font-family: var(--hand); font-weight: 700; font-size: 28px; line-height: 1.1; color: var(--berry); text-align: center; padding-top: 16px; }
+  @media (max-width: 600px) { .gal { gap: 10px; } .gallery figcaption { font-size: 24px; } }
   .prose p.pull { font-family: var(--hand); font-weight: 700; font-size: 40px; line-height: 1.15; color: var(--berry); text-align: center; padding: 16px 0; }
   @media (max-width: 600px) { .prose section > h2 { font-size: 40px; } .prose p { font-size: 18px; line-height: 1.7; } .prose p.pull { font-size: 32px; } .prose { gap: 48px; } }
   .blist { padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 17px; line-height: 1.6; }

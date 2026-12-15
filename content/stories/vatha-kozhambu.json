@@ -30,7 +30,28 @@
         "When my mother-in-law is in town, she makes it for me here too. But now that I know how to make it myself, she makes me new things instead. So I'm very blessed."
       ],
       "pull": "My biggest culinary win is that I married into a Tamil family and they love me. So they feed me.",
-      "pullAfter": 2
+      "pullAfter": 2,
+      "gallery": {
+        "intro": "A few of the plates my mother-in-law has fed me over the years.",
+        "images": [
+          [
+            "vatha-mil-appalam",
+            "Kozhambu rice with appalam and fried sides"
+          ],
+          [
+            "vatha-mil-roast",
+            "Vatha kozhambu on rice with a roast on the side"
+          ],
+          [
+            "vatha-mil-table",
+            "The lunch table at my in-laws' home"
+          ],
+          [
+            "vatha-mil-idli",
+            "Rice with kozhambu, a vegetable poriyal and idli with podi"
+          ]
+        ]
+      }
     },
     {
       "heading": "All I knew was sambar",
@@ -184,5 +205,6 @@
       "30 min"
     ]
   ],
-  "lede": "Fair warning: this one is tangy AF, so less is more. Lots of hot rice, just a ladle or two of kozhambu."
+  "lede": "Fair warning: this one is tangy AF, so less is more. Lots of hot rice, just a ladle or two of kozhambu.",
+  "hero": "vatha-kozhambu-hero"
 }
