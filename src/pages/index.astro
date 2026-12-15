@@ -18,7 +18,7 @@ const pick = (key: string, n: number, pool: typeof all) => {
 const featured = bySlug[picks.featured as string] ?? all.filter((r) => r.posted >= '2026-01-01').sort((a, b) => b.likes - a.likes)[0] ?? all[0];
 const popular = pick('popular', 5, byId.popular);
 const quick = pick('quick', 4, byId['ready-in-20']);
-const budget = byId['under-500'].slice(0, 6);
+const budget = pick('budget', 6, byId['under-500']);
 const protein = pick('protein', 4, byId['high-protein']);
 const light = pick('light', 4, byId['under-500-kcal'].filter((r) => !protein.includes(r)));
 const prep = pick('prep', 5, byId['meal-prep']);

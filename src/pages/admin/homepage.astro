@@ -1,0 +1,147 @@
+---
+// Internal homepage editor. Not linked anywhere, not in the sitemap, noindex.
+// Choose which recipes show in each home page section, in order, then Save.
+// Saved picks go to content/homepage.json. Empty slots fill automatically from the matching collection.
+import Base from '../../layouts/Base.astro';
+import homepage from '../../../content/homepage.json';
+import { loadRecipes } from '../../data/site';
+
+const all = (await loadRecipes()).sort((a, b) => b.likes - a.likes);
+const recipes = all.map((r) => ({ s: r.slug, t: r.title, l: r.likes, c: r.cost_for_two ?? null }));
+const H = homepage as Record<string, string | string[]>;
+const SECTIONS = [
+  { id: 'featured', name: 'Featured', n: 1, note: 'The big recipe at the top of the home page.' },
+  { id: 'popular', name: 'Popular on Instagram', n: 5, note: 'Recipes people will recognise from the Reels.' },
+  { id: 'quick', name: 'Ready in 20 minutes', n: 4, note: 'Quick everyday recipes.' },
+  { id: 'budget', name: 'Feed 2 for under ₹500', n: 6, note: 'Only recipes with a confirmed cost under ₹500 fill this automatically.' },
+  { id: 'protein', name: 'By the numbers: high protein', n: 4, note: '' },
+  { id: 'light', name: 'By the numbers: under 500 kcal', n: 4, note: '' },
+  { id: 'prep', name: 'Sunday meal prep', n: 5, note: '' },
+];
+const initial = Object.fromEntries(SECTIONS.map((s) => [s.id, s.id === 'featured' ? (H.featured ? [H.featured] : []) : ((H[s.id] as string[]) ?? [])]));
+const data = JSON.stringify({ recipes, sections: SECTIONS, initial });
+---
+<Base title="Homepage" description="Internal homepage editor" noindex>
+  <main class="wrap adm">
+    <header class="adm-head">
+      <p class="kick">Internal · not linked from the site</p>
+      <h1>Home page recipes</h1>
+      <p class="meta">Pick the recipes for each section, in the order you want. If a section has fewer picks than it has slots, the rest fill in automatically with the most-liked matching recipes. Press <b>Save changes</b> when you're done; the home page updates about a minute later.</p>
+      <div class="keyrow">
+        <span id="apiState" class="meta">Checking the save button setup…</span>
+        <label class="meta">Admin key <input id="adminKey" type="password" autocomplete="off" placeholder="set once per browser" /></label>
+      </div>
+    </header>
+    <script type="application/json" id="hp-data" set:html={data} />
+    <div id="secs"></div>
+    <div class="savebar" id="savebar" hidden>
+      <span id="saveMsg">Unsaved changes</span>
+      <button type="button" class="btn" id="save">Save changes</button>
+    </div>
+  </main>
+
+  <style is:global>
+    .adm { padding-top: 32px; padding-bottom: 120px; }
+    .adm-head h1 { font-size: 34px; margin: 6px 0 8px; }
+    .adm-head .meta { max-width: 780px; }
+    .keyrow { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 14px; }
+    .keyrow input { margin-left: 6px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+    .hs { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; margin: 16px 0; padding: 16px 18px; }
+    .hs h2 { margin: 0; font-size: 20px; }
+    .hs .sub { margin: 4px 0 12px; color: var(--muted); font-size: 14px; }
+    .hs ol { list-style: none; margin: 0; padding: 0; }
+    .hs li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); min-height: 44px; }
+    .hs li .no { width: 22px; color: var(--muted); font-size: 13px; text-align: right; flex: 0 0 auto; }
+    .hs li .nm { flex: 1; min-width: 0; font-weight: 600; }
+    .hs li .nm small { display: block; font-weight: 400; color: var(--muted); }
+    .hs li button { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 8px; background: var(--cream); color: var(--ink); cursor: pointer; font-size: 15px; }
+    .hs li button[disabled] { opacity: .3; cursor: default; }
+    .hs .auto { color: var(--muted); font-size: 14px; padding: 10px 0 2px; }
+    .hs .add { position: relative; margin-top: 10px; }
+    .hs .add input { width: 100%; max-width: 420px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--cream); font: inherit; }
+    .hs .res { position: absolute; z-index: 6; left: 0; top: 100%; width: min(520px, 100%); max-height: 300px; overflow-y: auto; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.12); margin-top: 4px; }
+    .hs .res button { display: flex; justify-content: space-between; gap: 12px; width: 100%; padding: 10px 14px; text-align: left; border: 0; background: none; font: inherit; cursor: pointer; border-bottom: 1px solid var(--line); }
+    .hs .res button:hover { background: var(--butter); }
+    .hs .res small { color: var(--muted); white-space: nowrap; }
+    .savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: flex; gap: 16px; align-items: center; justify-content: center; padding: 14px 16px; background: var(--paper); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(0,0,0,.06); }
+    .savebar .btn { min-height: 40px; padding: 0 22px; font-size: 14px; }
+    [hidden] { display: none !important; }
+  </style>
+
+  <script>
+    const D = JSON.parse(document.getElementById('hp-data')!.textContent || '{}') as {
+      recipes: { s: string; t: string; l: number; c: number | null }[];
+      sections: { id: string; name: string; n: number; note: string }[];
+      initial: Record<string, string[]>;
+    };
+    const by = Object.fromEntries(D.recipes.map((r) => [r.s, r]));
+    const state: Record<string, string[]> = JSON.parse(JSON.stringify(D.initial));
+    // drop picks that are no longer published
+    for (const k in state) state[k] = state[k].filter((s) => by[s]);
+    const saved = JSON.stringify(state);
+    const host = document.getElementById('secs')!;
+    const bar = document.getElementById('savebar')!, msg = document.getElementById('saveMsg')!, saveBtn = document.getElementById('save') as HTMLButtonElement;
+    const keyIn = document.getElementById('adminKey') as HTMLInputElement, apiState = document.getElementById('apiState')!;
+    let savedNow = saved;
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    try { keyIn.value = localStorage.getItem('erb-admin-key') || ''; } catch {}
+    keyIn.addEventListener('change', () => { try { localStorage.setItem('erb-admin-key', keyIn.value); } catch {} });
+    fetch('/api/homepage').then((r) => (r.ok ? r.json() : Promise.reject())).then((j) => { apiState.textContent = j.ready ? 'Save is set up.' : 'Save needs two settings in Vercel (ADMIN_KEY and GITHUB_TOKEN).'; }).catch(() => { apiState.textContent = 'Save only works on the live site, not in a preview.'; });
+
+    const dirty = () => { const d = JSON.stringify(state) !== savedNow; bar.hidden = !d && !msg.dataset.keep; if (d) { msg.textContent = 'Unsaved changes'; delete msg.dataset.keep; } };
+    const draw = () => {
+      host.innerHTML = D.sections.map((sec) => {
+        const list = state[sec.id];
+        const rows = list.map((s, i) => `<li data-i="${i}"><span class="no">${i + 1}</span><span class="nm">${esc(by[s].t)}<small>${by[s].l} likes${by[s].c ? ' · ₹' + by[s].c + ' for two' : ''}</small></span>
+          <button type="button" data-a="up" ${i === 0 ? 'disabled' : ''} aria-label="Move up">↑</button><button type="button" data-a="down" ${i === list.length - 1 ? 'disabled' : ''} aria-label="Move down">↓</button><button type="button" data-a="rm" aria-label="Remove">✕</button></li>`).join('');
+        const free = sec.n - list.length;
+        const auto = free > 0 ? `<p class="auto">${free} more ${free === 1 ? 'slot fills' : 'slots fill'} automatically.</p>` : list.length > sec.n ? `<p class="auto">Only the first ${sec.n} show; the rest are spares.</p>` : '';
+        return `<section class="hs" data-sec="${sec.id}"><h2>${esc(sec.name)} <small style="font-weight:400;color:var(--muted)">· ${sec.n} slot${sec.n === 1 ? '' : 's'}</small></h2>${sec.note ? `<p class="sub">${esc(sec.note)}</p>` : ''}<ol>${rows}</ol>${auto}
+          <div class="add"><input type="search" placeholder="${sec.id === 'featured' ? 'Choose a recipe' : 'Add a recipe'}" aria-label="Add a recipe to ${esc(sec.name)}" autocomplete="off"><div class="res" hidden></div></div></section>`;
+      }).join('');
+    };
+    host.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      const sec = t.closest('.hs') as HTMLElement | null; if (!sec) return;
+      const id = sec.dataset.sec!, list = state[id];
+      const b = t.closest('button') as HTMLButtonElement | null; if (!b) return;
+      if (b.dataset.pick) {
+        if (id === 'featured') state.featured = [b.dataset.pick]; else if (!list.includes(b.dataset.pick)) list.push(b.dataset.pick);
+        draw(); dirty(); return;
+      }
+      const li = b.closest('li'); if (!li) return;
+      const i = +li.dataset.i!;
+      if (b.dataset.a === 'rm') list.splice(i, 1);
+      else if (b.dataset.a === 'up' && i > 0) [list[i - 1], list[i]] = [list[i], list[i - 1]];
+      else if (b.dataset.a === 'down' && i < list.length - 1) [list[i + 1], list[i]] = [list[i], list[i + 1]];
+      draw(); dirty();
+    });
+    host.addEventListener('input', (e) => {
+      const inp = e.target as HTMLInputElement; if (!inp.matches('.add input')) return;
+      const sec = inp.closest('.hs') as HTMLElement, res = sec.querySelector('.res') as HTMLElement, id = sec.dataset.sec!;
+      const q = inp.value.trim().toLowerCase();
+      if (!q) { res.hidden = true; return; }
+      const hits = D.recipes.filter((r) => r.t.toLowerCase().includes(q) && !state[id].includes(r.s)).slice(0, 8);
+      res.innerHTML = hits.map((r) => `<button type="button" data-pick="${r.s}"><span>${esc(r.t)}</span><small>${r.l} likes</small></button>`).join('') || '<button type="button" disabled>No match</button>';
+      res.hidden = false;
+    });
+    document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('.add')) host.querySelectorAll<HTMLElement>('.res').forEach((r) => (r.hidden = true)); });
+    saveBtn.addEventListener('click', async () => {
+      const key = keyIn.value.trim();
+      if (!key) { msg.textContent = 'Enter the admin key at the top first.'; keyIn.focus(); return; }
+      saveBtn.disabled = true; msg.textContent = 'Saving…';
+      const picks: Record<string, unknown> = { featured: state.featured[0] ?? '' };
+      for (const sec of D.sections) if (sec.id !== 'featured') picks[sec.id] = state[sec.id];
+      try {
+        const r = await fetch('/api/homepage', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ picks, key }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || 'Error ' + r.status);
+        savedNow = JSON.stringify(state); msg.dataset.keep = '1'; msg.textContent = 'Saved. The home page updates in about a minute.';
+        setTimeout(() => { if (JSON.stringify(state) === savedNow) { bar.hidden = true; delete msg.dataset.keep; } }, 6000);
+      } catch (e) { msg.textContent = 'Not saved: ' + (e as Error).message; }
+      saveBtn.disabled = false;
+    });
+    window.addEventListener('beforeunload', (e) => { if (JSON.stringify(state) !== savedNow) { e.preventDefault(); e.returnValue = ''; } });
+    draw();
+  </script>
+</Base>
