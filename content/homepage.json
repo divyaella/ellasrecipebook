@@ -4,21 +4,20 @@
   "popular": [
     "creamy-mushroom-spinach-frittata",
     "healthier-chicken-ghee-roast-simplified",
-    "no-oil-chicken-curry",
-    "creamy-mushroom-eggs",
-    "paneer-tikka-salad"
+    "chicken-steak-in-creamy-mushroom-sauce",
+    "no-oil-paneer-tikka-sliders",
+    "airfryer-chilli-chicken"
   ],
   "quick": [
-    "creamy-spinach-eggs",
-    "korean-fried-egg-rice",
-    "eggs-kejriwal",
-    "chilli-cheese-omlette"
+    "chettinad-pepper-chicken-15-minute",
+    "kerala-prawns-15-minute",
+    "15-minute-pink-sauce-pasta"
   ],
   "protein": [
     "butter-chicken",
     "chicken-caesar-pasta-salad",
     "airfryer-chilli-chicken",
-    "chocolate-protein-pancakes"
+    "no-oil-chicken-65"
   ],
   "light": [
     "one-pot-masala-khichdi",
@@ -26,12 +25,12 @@
     "asian-style-oats",
     "one-pot-south-indian-khichdi"
   ],
-  "prep": [
-    "palak-khichdi",
-    "dal-makhani",
-    "stuffed-chicken-with-garlicky-mushrooms-spinach",
-    "egg-salad-sandwich",
-    "dark-chocolate-chia-pudding-high-protein"
-  ],
-  "budget": []
+  "prep": [],
+  "budget": [
+    "chicken-shepherds-pie",
+    "no-mayo-bakery-style-chicken-sandwich",
+    "one-pot-paneer-chilli-noodles",
+    "butter-chicken-meatballs",
+    "creamy-paneer-masala-without-cream"
+  ]
 }
