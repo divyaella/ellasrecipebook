@@ -1414,5 +1414,45 @@
     "serves": 2,
     "confirmed_at": "9 Dec 2026",
     "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "chicken-shepherds-pie": {
+    "for_two": 235,
+    "per_serve": 118,
+    "total": 470,
+    "serves": 4,
+    "confirmed_at": "15 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "viral-london-strawberries-and-chocolate": {
+    "for_two": 353,
+    "per_serve": 176,
+    "total": 353,
+    "serves": 2,
+    "confirmed_at": "15 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "one-pot-paneer-chilli-noodles": {
+    "for_two": 260,
+    "per_serve": 130,
+    "total": 519,
+    "serves": 4,
+    "confirmed_at": "15 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "no-mayo-bakery-style-chicken-sandwich": {
+    "for_two": 224,
+    "per_serve": 112,
+    "total": 449,
+    "serves": 4,
+    "confirmed_at": "15 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
+  },
+  "butter-chicken-meatballs": {
+    "for_two": 269,
+    "per_serve": 135,
+    "total": 404,
+    "serves": 3,
+    "confirmed_at": "15 Dec 2026",
+    "prices_synced": "02 Dec 2026, 17:55 IST"
   }
 }
