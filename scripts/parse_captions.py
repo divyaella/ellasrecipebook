@@ -232,7 +232,8 @@ def tags(rec, caption):
     if re.search(r"\b(fish|salmon|tuna)\b", ing): t.add("fish")
     if not (t & {"prawns", "chicken", "fish"}) and not re.search(r"\b(mutton|lamb|beef|pork|bacon|sausage|frankfurter)\b", ing):
         t.add("vegetarian" if "eggs" not in t else "eggetarian")
-    if re.search(r"\b(oats|chia|yogurt|yoghurt|smoothie|pancake|toast|breakfast|bhurji|omelet|frittata|granola|muffin)\b", c) or re.search(r"\b(eggs?)\b", rec["title"].lower()):
+    # title-based: caption-wide keywords like "yogurt" (marinades) or "toast" tagged dinners as breakfast
+    if re.search(r"(oat|chia|smoothie|pancake|toast|breakfast|bhurji|omelet|omlette|frittata|granola|muffin|\begg|paratha|dosa|idli|upma|poha|porridge|waffle|crepe|cheela|chilla|shakshuka|kejriwal)", rec["title"].lower()) or re.search(r"breakfast", rec.get("intro") or "", re.I):
         t.add("breakfast")
     if re.search(r"\b(dessert|cookie|brownie|blondie|cake|cheesecake|truffle|tiramisu|biscoff|mousse|pudding|fudge)\b", rec["title"].lower()): t.add("dessert")
     if re.search(r"\b(salad)\b", rec["title"].lower()): t.add("salad")
