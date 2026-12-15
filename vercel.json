@@ -47,6 +47,16 @@
       "source": "/recipes/ingredients",
       "destination": "/recipes/cheesy-meatball-sliders",
       "permanent": true
+    },
+    {
+      "source": "/stories/vatha-kozhambu",
+      "destination": "/recipes/vatha-kuzhambu",
+      "permanent": true
+    },
+    {
+      "source": "/stories/chicken-stroganoff",
+      "destination": "/recipes/healthy-chicken-stroganoff",
+      "permanent": true
     }
   ]
 }

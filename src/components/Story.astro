@@ -1,12 +1,13 @@
 ---
 import { getImage, Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import Base from '../../layouts/Base.astro';
-import Photo from '../../components/Photo.astro';
-import { SITE, CONFIRMED, loadRecipes } from '../../data/site';
-import { photoFor } from '../../data/images';
+import Base from '../layouts/Base.astro';
+import Photo from './Photo.astro';
+import { SITE, CONFIRMED, type Recipe } from '../data/site';
+import { photoFor } from '../data/images';
 
-type Story = {
+export type Story = {
+  totalTime?: string;
   slug: string; recipe: string; title: string; seoTitle: string; description: string; published: string;
   serves: number; macros: { kcal: number; protein: number; carbs: number; fat: number }; macroNote?: string;
   hero?: string;
@@ -17,27 +18,31 @@ type Story = {
   more?: { heading: string; paragraphs?: string[]; bullets?: string[]; steps?: string[]; after?: string }[];
   ingredients: string[]; method: (string | [string, string])[]; tips: [string, string][];
 };
-export async function getStaticPaths() {
-  const mods = import.meta.glob<{ default: Story }>('../../../content/stories/*.json', { eager: true });
-  const all = await loadRecipes();
-  return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { s: m.default, r: all.find((x) => x.slug === m.default.recipe)! } }));
-}
+interface Props { s: Story; r: Recipe }
 const { s, r } = Astro.props;
-const storyImgs = import.meta.glob<{ default: ImageMetadata }>('../../images/stories/*.jpg', { eager: true });
-const simg = (name: string) => storyImgs[`../../images/stories/${name}.jpg`]?.default;
+const storyImgs = import.meta.glob<{ default: ImageMetadata }>('../images/stories/*.jpg', { eager: true });
+const simg = (name: string) => storyImgs[`../images/stories/${name}.jpg`]?.default;
 const hero = s.hero ? simg(s.hero) : undefined;
 const cost = s.cost ?? CONFIRMED[s.recipe];
 const src = hero ?? photoFor(s.recipe);
 const og = src ? await getImage({ src, width: 1200, height: 630, fit: 'cover', position: 'center', format: 'jpeg', quality: 80 }) : null;
-const pageUrl = `${SITE.url}/stories/${s.slug}`;
+const pageUrl = `${SITE.url}/recipes/${s.recipe}`;
+const abs = (p: string) => new URL(p, SITE.url).toString();
 const ld = {
-  '@context': 'https://schema.org', '@type': 'Article', headline: s.title, description: s.description, url: pageUrl, mainEntityOfPage: pageUrl,
-  datePublished: s.published, author: { '@type': 'Person', name: SITE.author, url: `${SITE.url}/about` },
+  '@context': 'https://schema.org', '@type': 'Recipe', '@id': `${pageUrl}#recipe`, mainEntityOfPage: pageUrl, url: pageUrl,
+  name: r.title, headline: s.title, description: s.description, datePublished: r.posted, dateModified: s.published,
+  author: { '@type': 'Person', name: SITE.author, url: `${SITE.url}/about`, sameAs: [SITE.instagram] },
   publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
-  ...(og ? { image: new URL(og.src, SITE.url).toString() } : {}),
+  ...(og ? { image: [abs(og.src)] } : {}),
+  ...(s.totalTime ? { totalTime: s.totalTime } : {}),
+  recipeYield: `${s.serves} servings`,
+  recipeIngredient: s.ingredients,
+  recipeInstructions: s.method.map((step, i) => ({ '@type': 'HowToStep', position: i + 1, ...(typeof step === 'string' ? { text: step } : { name: step[0], text: `${step[0]} ${step[1]}` }) })),
+  nutrition: { '@type': 'NutritionInformation', servingSize: '1 serving', calories: `${s.macros.kcal} calories`, proteinContent: `${s.macros.protein} g`, carbohydrateContent: `${s.macros.carbs} g`, fatContent: `${s.macros.fat} g` },
+  sameAs: r.source_url,
 };
 ---
-<Base title={s.seoTitle} description={s.description} ogType="article" jsonLd={ld} image={og ? new URL(og.src, SITE.url).toString() : undefined} imageAlt={s.title}>
+<Base title={s.seoTitle} description={s.description} ogType="article" jsonLd={ld} image={og ? abs(og.src) : undefined} imageAlt={s.title}>
   <article class="story">
     <div class="wrap">
       <header class="head">
@@ -132,7 +137,6 @@ const ld = {
             <ul>{s.tips.map(([k, v]) => <li><strong>{k}</strong> {v}</li>)}</ul>
           </div>
           <p class="signoff">You're welcome.</p>
-          <p class="posted"><a href={`/recipes/${s.recipe}`}>Open the quick recipe card →</a></p>
         </div>
       </div>
     </div>
