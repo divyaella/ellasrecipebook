@@ -15,9 +15,6 @@ const SECTIONS = [
   { id: 'quick', name: 'Ready in 20 minutes', n: 4, note: 'Quick everyday recipes.' },
   { id: 'breakfast', name: 'Breakfast must-haves', n: 4, note: 'Shown after Ready in 20 minutes. Empty slots fill with the most-liked breakfast recipes.' },
   { id: 'budget', name: 'Feed 2 for under ₹500', n: 6, note: 'Only recipes with a confirmed cost under ₹500 fill this automatically.' },
-  { id: 'protein', name: 'By the numbers: high protein', n: 4, note: '' },
-  { id: 'light', name: 'By the numbers: under 500 kcal', n: 4, note: '' },
-  { id: 'prep', name: 'Sunday meal prep', n: 5, note: '' },
 ];
 const initial = Object.fromEntries(SECTIONS.map((s) => [s.id, s.id === 'featured' ? (H.featured ? [H.featured] : []) : ((H[s.id] as string[]) ?? [])]));
 const data = JSON.stringify({ recipes, sections: SECTIONS, initial });

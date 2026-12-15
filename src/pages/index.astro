@@ -8,6 +8,8 @@ import { SITE, COLLECTIONS, CATEGORIES, loadRecipes, meta, fmtCost } from '../da
 const all = await loadRecipes();
 const byId = Object.fromEntries(COLLECTIONS.map((c) => [c.id, all.filter(c.filter).sort(c.sort ?? (() => 0))]));
 
+// Sections switched off for now (set to true to bring them back; picks are kept in content/homepage.json).
+const SHOW = { numbers: false, prep: false };
 const picks = homepage as Record<string, string | string[]>;
 const bySlug = Object.fromEntries(all.map((r) => [r.slug, r]));
 // Hand-picked slugs first (content/homepage.json), topped up from the collection if any are missing or unpublished.
@@ -130,6 +132,7 @@ const homeDescription = `${all.length} healthy Indian home-cooking recipes with 
   </section>
   )}
 
+  {SHOW.numbers && (
   <section class="sec" id="numbers">
     <div class="wrap">
       <div class="sec-head">
@@ -151,8 +154,9 @@ const homeDescription = `${all.length} healthy Indian home-cooking recipes with 
       </div>
     </div>
   </section>
+  )}
 
-  {prep.length >= 3 && (
+  {SHOW.prep && prep.length >= 3 && (
   <section class="prep" id="prep">
     <div class="wrap">
       <div class="prep-txt">
