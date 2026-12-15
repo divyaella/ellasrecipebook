@@ -1,0 +1,146 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import { SITE, CONFIRMED, loadRecipes } from '../../data/site';
+import { photoFor } from '../../data/images';
+
+type Story = {
+  slug: string; recipe: string; title: string; seoTitle: string; description: string; published: string;
+  serves: number; macros: { kcal: number; protein: number; carbs: number; fat: number }; macroNote?: string;
+  sections: { heading: string; paragraphs: string[] }[];
+  goesIn: [string, string][]; ingredients: string[]; method: string[]; tips: [string, string][];
+};
+export async function getStaticPaths() {
+  const mods = import.meta.glob<{ default: Story }>('../../../content/stories/*.json', { eager: true });
+  const all = await loadRecipes();
+  return Object.values(mods).map((m) => ({ params: { slug: m.default.slug }, props: { s: m.default, r: all.find((x) => x.slug === m.default.recipe)! } }));
+}
+const { s, r } = Astro.props;
+const cost = CONFIRMED[s.recipe];
+const src = photoFor(s.recipe);
+const og = src ? await getImage({ src, width: 1200, height: 630, fit: 'cover', position: 'center', format: 'jpeg', quality: 80 }) : null;
+const pageUrl = `${SITE.url}/stories/${s.slug}`;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: s.title, description: s.description, url: pageUrl, mainEntityOfPage: pageUrl,
+  datePublished: s.published, author: { '@type': 'Person', name: SITE.author, url: `${SITE.url}/about` },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  ...(og ? { image: new URL(og.src, SITE.url).toString() } : {}),
+};
+---
+<Base title={s.seoTitle} description={s.description} ogType="article" jsonLd={ld} image={og ? new URL(og.src, SITE.url).toString() : undefined} imageAlt={s.title}>
+  <article class="story">
+    <div class="wrap">
+      <header class="head">
+        <div class="head-txt">
+          <p class="kick">Story + recipe</p>
+          <h1>{s.title}</h1>
+          <dl class="facts">
+            <div><dt>Serves</dt><dd>{s.serves}</dd></div>
+            {cost && <div><dt>Cost</dt><dd>₹{cost.for_two} <small>for two</small></dd></div>}
+            <div><dt>Calories</dt><dd>{s.macros.kcal} <small>kcal</small></dd></div>
+            <div><dt>Protein</dt><dd>{s.macros.protein}g</dd></div>
+          </dl>
+          <div class="actions no-print">
+            <a href="#recipe" class="btn">Jump to the recipe
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M6 13l6 6 6-6"></path></svg></a>
+            <a href={r.source_url} class="link-ul" rel="noopener">Watch the reel</a>
+          </div>
+        </div>
+        <div class="hero-img"><Photo recipe={r} aspect="4/5" width={480} sizes="(max-width: 600px) 100vw, 480px" priority /></div>
+      </header>
+
+      <div class="prose">
+        {s.sections.map((sec) => (
+          <section>
+            <h2>{sec.heading}</h2>
+            {sec.paragraphs.map((p) => <p set:html={p} />)}
+          </section>
+        ))}
+        <section>
+          <h2>My version: what goes in and why</h2>
+          <dl class="goes">
+            {s.goesIn.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+          </dl>
+        </section>
+      </div>
+
+      <div class="body" id="recipe">
+        <aside class="ing">
+          <h2>Ingredients</h2>
+          <ul>{s.ingredients.map((it) => <li><label><input type="checkbox" class="no-print" /><span>{it}</span></label></li>)}</ul>
+          {cost && (
+            <div class="cost">
+              <h3>What it costs</h3>
+              <p><span class="price">₹{cost.for_two}</span> <small>for two</small></p>
+              <p class="cnote">About ₹{cost.per_serve} a serve, or ₹{cost.total} for the whole pan of {cost.serves}. Costed ingredient by ingredient at Gurgaon prices.</p>
+            </div>
+          )}
+          <div class="macros">
+            <h3>Per serving</h3>
+            <ul><li>{s.macros.kcal} kcal</li><li>{s.macros.protein}g protein</li><li>{s.macros.carbs}g carbs</li><li>{s.macros.fat}g fat</li></ul>
+            {s.macroNote && <p class="cnote">{s.macroNote}</p>}
+          </div>
+        </aside>
+        <div class="method">
+          <h2>Method</h2>
+          <ol>{s.method.map((step) => <li>{step}</li>)}</ol>
+          <div class="tips">
+            <h3>Tips and swaps</h3>
+            <ul>{s.tips.map(([k, v]) => <li><strong>{k}</strong> {v}</li>)}</ul>
+          </div>
+          <p class="signoff">You're welcome.</p>
+          <p class="posted"><a href={`/recipes/${s.recipe}`}>Open the quick recipe card →</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .story .wrap { padding-top: 40px; padding-bottom: 88px; }
+  .head { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--ink); margin-bottom: 56px; }
+  .head-txt { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+  .head h1 { font-weight: 500; font-size: clamp(36px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.015em; }
+  .facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 4px 0 0; }
+  .facts div { display: flex; flex-direction: column; gap: 2px; }
+  .facts dt { font-weight: 600; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .facts dd { margin: 0; font-family: var(--hand); font-weight: 700; font-size: 32px; line-height: 1; color: var(--berry); }
+  .facts dd small { font-family: var(--serif); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+  .hero-img { flex: 1 1 360px; min-width: 0; max-width: 480px; }
+  @media (max-width: 600px) { .hero-img { max-width: none; order: -1; } .hero-img :global(.photo) { aspect-ratio: 4 / 3 !important; } .head { padding-bottom: 32px; margin-bottom: 40px; } }
+
+  .prose { max-width: 68ch; margin: 0 auto 72px; display: flex; flex-direction: column; gap: 48px; }
+  .prose section { display: flex; flex-direction: column; gap: 18px; }
+  .prose h2, .ing h2, .method h2 { font-family: var(--hand); font-weight: 700; font-size: 44px; line-height: .95; }
+  .prose p { font-size: 18px; line-height: 1.7; }
+  .goes { margin: 0; display: flex; flex-direction: column; }
+  .goes div { padding: 16px 0; border-bottom: 1px dotted var(--line); }
+  .goes div:last-child { border-bottom: 0; }
+  .goes dt { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--berry); margin-bottom: 6px; }
+  .goes dd { margin: 0; font-size: 17px; line-height: 1.6; }
+
+  .body { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; padding-top: 56px; border-top: 1px solid var(--ink); scroll-margin-top: 16px; }
+  .ing { flex: 1 1 300px; max-width: 400px; min-width: 0; background: var(--paper); border: 1px solid var(--line); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+  @media (max-width: 800px) { .ing { max-width: none; } }
+  .ing h3, .tips h3 { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--berry); margin-bottom: 8px; }
+  .ing > ul { list-style: none; padding: 0; display: flex; flex-direction: column; }
+  .ing li label { display: flex; gap: 12px; align-items: flex-start; padding: 9px 0; border-bottom: 1px dotted var(--line); cursor: pointer; font-size: 16px; line-height: 1.45; }
+  .ing li:last-child label { border-bottom: 0; }
+  .ing input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--berry); flex: 0 0 auto; }
+  .ing input:checked + span { color: var(--muted); text-decoration: line-through; }
+  .cost { background: var(--honey); padding: 18px 20px; }
+  .cost small { font-weight: 600; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .cnote { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 8px; }
+  .macros { border-top: 1px solid var(--ink); padding-top: 16px; }
+  .macros ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; }
+  .method { flex: 2 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .method ol { padding-left: 0; list-style: none; counter-reset: step; display: flex; flex-direction: column; gap: 20px; }
+  .method ol li { counter-increment: step; display: flex; gap: 18px; font-size: 17px; line-height: 1.6; max-width: 66ch; }
+  .method ol li::before { content: counter(step); font-family: var(--hand); font-weight: 700; font-size: 34px; line-height: 1; color: var(--berry); min-width: 28px; flex: 0 0 auto; margin-top: 2px; }
+  .tips { background: var(--honey); padding: 22px 24px; max-width: 66ch; }
+  .tips ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; }
+  .signoff { font-family: var(--hand); font-weight: 700; font-size: 36px; line-height: 1; color: var(--berry); }
+  .posted { font-size: 14px; } .posted a { color: var(--berry); }
+</style>
