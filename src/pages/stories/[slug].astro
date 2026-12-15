@@ -8,7 +8,7 @@ import { photoFor } from '../../data/images';
 type Story = {
   slug: string; recipe: string; title: string; seoTitle: string; description: string; published: string;
   serves: number; macros: { kcal: number; protein: number; carbs: number; fat: number }; macroNote?: string;
-  time?: string; kicker?: string;
+  time?: string; times?: [string, string][]; lede?: string; kicker?: string;
   cost?: { for_two: number; per_serve: number; total: number; serves: number; note?: string };
   sections: { heading: string; paragraphs: string[] }[];
   goesIn?: [string, string][];
@@ -39,8 +39,10 @@ const ld = {
         <div class="head-txt">
           <p class="kick">Story + recipe</p>
           <h1>{s.title}</h1>
+          {s.lede && <p class="lede">{s.lede}</p>}
           <dl class="facts">
             {s.time && <div><dt>Time</dt><dd>{s.time}</dd></div>}
+            {(s.times ?? []).map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
             <div><dt>Serves</dt><dd>{s.serves}</dd></div>
             {cost && <div><dt>Cost</dt><dd>₹{cost.for_two} <small>for two</small></dd></div>}
             <div><dt>Calories</dt><dd>{s.macros.kcal} <small>kcal</small></dd></div>
@@ -118,6 +120,7 @@ const ld = {
   .head { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--ink); margin-bottom: 56px; }
   .head-txt { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
   .head h1 { font-weight: 500; font-size: clamp(36px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.015em; }
+  .lede { font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 56ch; }
   .facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 4px 0 0; }
   .facts div { display: flex; flex-direction: column; gap: 2px; }
   .facts dt { font-weight: 600; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }

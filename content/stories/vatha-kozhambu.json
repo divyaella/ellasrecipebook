@@ -1,12 +1,11 @@
 {
   "slug": "vatha-kozhambu",
   "recipe": "vatha-kuzhambu",
-  "title": "Vatha Kozhambu, the Way My Mother-in-Law Taught Me",
+  "title": "Vatha Kozhambu: A Tangy, Spicy Tamarind Gravy",
   "seoTitle": "Vatha Kozhambu (Vatha Kuzhambu) Recipe, Step by Step",
-  "description": "A tangy, spicy tamarind gravy from Tamil Nadu, made the way my mother-in-law taught me. Detailed steps, what to serve it with, and about ₹20 a serve.",
+  "description": "Vatha kozhambu is a tangy, spicy tamarind gravy from Tamil Nadu. Detailed steps, what to serve it with, and about ₹20 a serve.",
   "published": "2026-12-15",
   "serves": 4,
-  "time": "70 min",
   "macros": {
     "kcal": 150,
     "protein": 4,
@@ -42,7 +41,8 @@
     {
       "heading": "So what is vatha kozhambu?",
       "paragraphs": [
-        "Vatha kozhambu (you'll also see it spelled vatha kuzhambu or vathal kulambu) is a tamarind gravy from Tamil Nadu. There is no dal cooked into it and no coconut. It is built on tamarind water, sesame oil and kuzhambu podi, and simmered until it turns dark, thick and glossy. The \"vatha\" comes from vathal, the sun-dried berries and vegetables like sundakkai that traditionally go in. Mine has no sundakkai. I use garlic and shallots, because that's what I had in my pantry and that's how my mother-in-law showed me. It's tangy, spicy and a little sweet, and a little goes a long way."
+        "Vatha kozhambu (you'll also see it spelled vatha kuzhambu or vathal kulambu) is a tamarind gravy from Tamil Nadu. There is no dal cooked into it and no coconut. It is built on tamarind water, sesame oil and kuzhambu podi, and simmered until it turns dark, thick and glossy. The \"vatha\" comes from vathal, the sun-dried berries and vegetables like sundakkai that traditionally go in. I don't use them. They aren't easy to find where I live, I never have them at home, and honestly I can do without them. I use garlic and shallots instead.",
+        "A note on the taste: it's tangy AF, spicy and a little sweet. Less is more. You don't pour it over your plate like a dal. You take a lot of rice and a little kozhambu."
       ]
     }
   ],
@@ -153,7 +153,7 @@
   ],
   "tips": [
     [
-      "A little goes a long way.",
+      "Less is more.",
       "It's very tangy, so serve it with a big portion of rice and just a ladle or two of the gravy, not like a dal."
     ],
     [
@@ -166,11 +166,22 @@
     ],
     [
       "Not the most traditional version.",
-      "The classic uses sundakkai, and there are more detailed recipes with a lot more steps. This is the one my mother-in-law showed me, and I make it on repeat."
+      "The classic uses sundakkai. I don't keep it at home and it isn't easy to get where I live, so I make it without and don't miss it."
     ],
     [
       "How does your family make it?",
       "Tell me and I'll try it out."
     ]
-  ]
+  ],
+  "times": [
+    [
+      "Soak",
+      "30 min"
+    ],
+    [
+      "Cook",
+      "30 min"
+    ]
+  ],
+  "lede": "Fair warning: this one is tangy AF, so less is more. Lots of hot rice, just a ladle or two of kozhambu."
 }
