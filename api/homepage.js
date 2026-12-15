@@ -8,7 +8,7 @@
 const REPO = 'divyaella/ellasrecipebook';
 const BRANCH = 'main';
 const FILE = 'content/homepage.json';
-const LISTS = ['popular', 'quick', 'budget', 'protein', 'light', 'prep'];
+const LISTS = ['popular', 'quick', 'breakfast', 'budget', 'protein', 'light', 'prep'];
 const SLUG = /^[a-z0-9-]{1,120}$/;
 
 const gh = (path, init = {}) =>
