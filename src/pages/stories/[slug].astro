@@ -12,7 +12,7 @@ type Story = {
   cost?: { for_two: number; per_serve: number; total: number; serves: number; note?: string };
   sections: { heading: string; paragraphs: string[] }[];
   goesIn?: [string, string][];
-  more?: { heading: string; paragraphs?: string[]; bullets?: string[] }[];
+  more?: { heading: string; paragraphs?: string[]; bullets?: string[]; steps?: string[]; after?: string }[];
   ingredients: string[]; method: (string | [string, string])[]; tips: [string, string][];
 };
 export async function getStaticPaths() {
@@ -75,6 +75,8 @@ const ld = {
             <h2>{sec.heading}</h2>
             {(sec.paragraphs ?? []).map((p) => <p set:html={p} />)}
             {sec.bullets && <ul class="blist">{sec.bullets.map((b) => <li set:html={b} />)}</ul>}
+            {sec.steps && <ol class="blist">{sec.steps.map((b) => <li>{b}</li>)}</ol>}
+            {sec.after && <p class="after">{sec.after}</p>}
           </section>
         ))}
       </div>
@@ -131,6 +133,7 @@ const ld = {
   .prose p { font-size: 18px; line-height: 1.7; }
   .blist { padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 17px; line-height: 1.6; }
   .prose :global(a) { color: var(--berry); border-bottom: 1px solid currentColor; }
+  .prose p.after { font-size: 14px; color: var(--muted); }
   .goes { margin: 0; display: flex; flex-direction: column; }
   .goes div { padding: 16px 0; border-bottom: 1px dotted var(--line); }
   .goes div:last-child { border-bottom: 0; }

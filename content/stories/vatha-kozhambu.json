@@ -7,9 +7,20 @@
   "published": "2026-12-15",
   "serves": 4,
   "time": "70 min",
-  "macros": { "kcal": 150, "protein": 4, "carbs": 25, "fat": 5 },
+  "macros": {
+    "kcal": 150,
+    "protein": 4,
+    "carbs": 25,
+    "fat": 5
+  },
   "macroNote": "For the gravy alone. A cup of cooked rice adds about 200 calories.",
-  "cost": { "for_two": 40, "per_serve": 20, "total": 80, "serves": 4, "note": "About ₹20 a serve, or ₹80 for the whole pot of 4, before rice. Costed ingredient by ingredient at Gurgaon prices." },
+  "cost": {
+    "for_two": 40,
+    "per_serve": 20,
+    "total": 80,
+    "serves": 4,
+    "note": "About ₹20 a serve, or ₹80 for the whole pot of 4, before rice. Costed ingredient by ingredient at Gurgaon prices."
+  },
   "sections": [
     {
       "heading": "My biggest culinary win",
@@ -40,12 +51,38 @@
       "heading": "Kuzhambu podi: buy it or make it",
       "paragraphs": [
         "Kuzhambu podi is the one ingredient you may not have. It's a roasted, ground spice mix of dried red chillies, coriander seeds, a little dal, pepper, cumin and fenugreek. It is not the same as sambar powder, and it's what makes this taste like a kozhambu.",
-        "I get mine homemade from my mother-in-law. If you don't have a Tamil mother-in-law handing you a jar, here are two ways to get close."
+        "I get mine homemade from my mother-in-law. If you don't have a Tamil mother-in-law handing you a jar, you can buy it or make it yourself."
       ],
       "bullets": [
-        "<strong>To buy:</strong> look for a pack that says vatha kulambu or kuzhambu podi, like <a href=\"https://bigbasket.com/pd/100286102/aachi-masala-vatha-kulambu-50-g-pouch\" target=\"_blank\" rel=\"noopener\">Aachi Vatha Kulambu Masala on BigBasket</a> or <a href=\"https://srivarahafoods.com/products/vatha-kuzhambu-kulambu-powder-podi-250g\" target=\"_blank\" rel=\"noopener\">Sri Varaha Foods' vatha kuzhambu podi</a>, which ships across India.",
-        "<strong>To make:</strong> Subbu's Kitchen has a good <a href=\"https://www.subbuskitchen.com/puli-kuzhambu-podi-recipe-kuzhambu\" target=\"_blank\" rel=\"noopener\">kuzhambu podi recipe</a> with a <a href=\"https://www.youtube.com/watch?v=VY17QFqKliw\" target=\"_blank\" rel=\"noopener\">video</a>. You roast the spices, cool them and grind them, and one batch lasts for months."
+        "<strong>To buy:</strong> look for a pack that says vatha kulambu or kuzhambu podi, like <a href=\"https://bigbasket.com/pd/100286102/aachi-masala-vatha-kulambu-50-g-pouch\" target=\"_blank\" rel=\"noopener\">Aachi Vatha Kulambu Masala on BigBasket</a> or <a href=\"https://srivarahafoods.com/products/vatha-kuzhambu-kulambu-powder-podi-250g\" target=\"_blank\" rel=\"noopener\">Sri Varaha Foods' vatha kuzhambu podi</a>, which ships across India."
       ]
+    },
+    {
+      "heading": "How to make kuzhambu podi at home",
+      "paragraphs": [
+        "One batch fills a small jar and is enough for many pots of kozhambu. The same podi works for kara kuzhambu and puli kuzhambu too."
+      ],
+      "bullets": [
+        "20 dried red chillies (about 60g)",
+        "¾ cup coriander seeds",
+        "1 tbsp chana dal",
+        "1 tbsp toor dal",
+        "1 tsp black pepper",
+        "1 tsp cumin seeds",
+        "1 tsp fenugreek seeds",
+        "1½ tsp raw rice",
+        "1 sprig curry leaves"
+      ],
+      "steps": [
+        "Use a heavy pan on low heat and no oil. Roast each ingredient on its own, because they all brown at different speeds.",
+        "Roast the red chillies until they puff a little and turn a shade darker. Take them out.",
+        "Roast the coriander seeds until they smell nutty and turn slightly darker.",
+        "Roast the chana dal, toor dal and rice until golden.",
+        "Roast the pepper, cumin and fenugreek for a few seconds, just until the fenugreek darkens a little. Burnt fenugreek is bitter.",
+        "Roast the curry leaves until they are dry and crisp.",
+        "Let everything cool completely, then grind to a fine powder. Store in a clean, dry, airtight jar."
+      ],
+      "after": "The proportions are adapted from Subbu's Kitchen."
     },
     {
       "heading": "How to make it a whole meal",
@@ -77,21 +114,63 @@
     "1 tbsp rice flour + ¼ cup water"
   ],
   "method": [
-    ["Soak the tamarind.", "Put the tamarind in a bowl and pour the 3 cups of hot water over it. Leave it for 30 minutes. The hot water softens it so the pulp comes away easily."],
-    ["Make the tamarind water.", "Once the water is just warm to the touch, get your hand in and squeeze the tamarind for a minute or two. Keep squeezing until the water turns dark brown and the pulp has come off the seeds and fibres. Pour it through a strainer into another bowl and press the pulp with a spoon to get all the goodness out. Throw away the seeds and fibres. Keep the tamarind water aside."],
-    ["Get everything else ready.", "Peel the garlic and the shallots. If the shallots are big, cut them in half. Stir the rice flour into the ¼ cup of water until there are no lumps."],
-    ["Splutter the mustard and dals.", "Heat the sesame oil in a heavy pot on medium heat. Add the mustard seeds. When they start to pop, add the chana dal and urad dal and keep stirring until the dals turn light brown. Don't let them burn, or the whole gravy turns bitter."],
-    ["Sauté the garlic and shallots.", "Add the garlic and shallots and sauté for a few minutes, until the shallots look glossy and start to soften."],
-    ["Add the podi and tamarind water.", "Add the kuzhambu podi, give it one quick stir, and pour in the tamarind water straight away so the podi doesn't catch. Mix well."],
-    ["Simmer.", "Bring it to a boil, then lower the heat and let it simmer for 20 to 30 minutes, stirring now and then. It's ready when the raw tamarind smell is gone, the gravy has darkened and reduced, and the garlic is soft enough to press with a spoon."],
-    ["Sweeten and thicken.", "Stir in the jaggery. Give the rice flour mix another stir, because it settles, and pour it in while stirring. Cook for 2 to 4 minutes until the gravy thickens and coats the back of a spoon."],
-    ["Season and serve.", "Add salt, taste and adjust. Serve hot with lots of rice."]
+    [
+      "Soak the tamarind.",
+      "Put the tamarind in a bowl and pour the 3 cups of hot water over it. Leave it for 30 minutes. The hot water softens it so the pulp comes away easily."
+    ],
+    [
+      "Make the tamarind water.",
+      "Once the water is just warm to the touch, get your hand in and squeeze the tamarind for a minute or two. Keep squeezing until the water turns dark brown and the pulp has come off the seeds and fibres. Pour it through a strainer into another bowl and press the pulp with a spoon to get all the goodness out. Throw away the seeds and fibres. Keep the tamarind water aside."
+    ],
+    [
+      "Get everything else ready.",
+      "Peel the garlic and the shallots. If the shallots are big, cut them in half. Stir the rice flour into the ¼ cup of water until there are no lumps."
+    ],
+    [
+      "Splutter the mustard and dals.",
+      "Heat the sesame oil in a heavy pot on medium heat. Add the mustard seeds. When they start to pop, add the chana dal and urad dal and keep stirring until the dals turn light brown. Don't let them burn, or the whole gravy turns bitter."
+    ],
+    [
+      "Sauté the garlic and shallots.",
+      "Add the garlic and shallots and sauté for a few minutes, until the shallots look glossy and start to soften."
+    ],
+    [
+      "Add the podi and tamarind water.",
+      "Add the kuzhambu podi, give it one quick stir, and pour in the tamarind water straight away so the podi doesn't catch. Mix well."
+    ],
+    [
+      "Simmer.",
+      "Bring it to a boil, then lower the heat and let it simmer for 20 to 30 minutes, stirring now and then. It's ready when the raw tamarind smell is gone, the gravy has darkened and reduced, and the garlic is soft enough to press with a spoon."
+    ],
+    [
+      "Sweeten and thicken.",
+      "Stir in the jaggery. Give the rice flour mix another stir, because it settles, and pour it in while stirring. Cook for 2 to 4 minutes until the gravy thickens and coats the back of a spoon."
+    ],
+    [
+      "Season and serve.",
+      "Add salt, taste and adjust. Serve hot with lots of rice."
+    ]
   ],
   "tips": [
-    ["A little goes a long way.", "It's very tangy, so serve it with a big portion of rice and just a ladle or two of the gravy, not like a dal."],
-    ["Big shallots?", "Halve them. They soften beautifully as the gravy simmers."],
-    ["No shallots?", "Use 2 sliced onions."],
-    ["Not the most traditional version.", "The classic uses sundakkai, and there are more detailed recipes with a lot more steps. This is the one my mother-in-law showed me, and I make it on repeat."],
-    ["How does your family make it?", "Tell me and I'll try it out."]
+    [
+      "A little goes a long way.",
+      "It's very tangy, so serve it with a big portion of rice and just a ladle or two of the gravy, not like a dal."
+    ],
+    [
+      "Big shallots?",
+      "Halve them. They soften beautifully as the gravy simmers."
+    ],
+    [
+      "No shallots?",
+      "Use 2 sliced onions."
+    ],
+    [
+      "Not the most traditional version.",
+      "The classic uses sundakkai, and there are more detailed recipes with a lot more steps. This is the one my mother-in-law showed me, and I make it on repeat."
+    ],
+    [
+      "How does your family make it?",
+      "Tell me and I'll try it out."
+    ]
   ]
 }
