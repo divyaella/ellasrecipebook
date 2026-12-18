@@ -54,5 +54,37 @@
   ],
   "needs_review": [],
   "slug": "mango-colada-chia-pudding",
-  "views": 47140
+  "views": 47140,
+  "ingredient_notes": [
+    {
+      "label": "Yogurt",
+      "text": "Use an Epigamia or other high-protein Greek yogurt."
+    },
+    {
+      "label": "Honey",
+      "text": "Only if the mango is not very sweet."
+    },
+    {
+      "label": "Granola",
+      "text": "2 tbsp per serving, added fresh so it stays crunchy."
+    }
+  ],
+  "serve_with": [
+    "Chopped mango and granola, layered in the jar."
+  ],
+  "storage": [
+    "Fridge: covered, overnight. It is a good one for meal prep.",
+    "Add the granola and chopped mango just before eating."
+  ],
+  "faq": [
+    {
+      "q": "How do I avoid clumps?",
+      "a": "Stir the chia in well after blending, and again a few minutes later."
+    },
+    {
+      "q": "How long does it need?",
+      "a": "Leave it covered in the fridge overnight."
+    }
+  ],
+  "updated": "2026-12-18"
 }

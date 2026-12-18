@@ -83,5 +83,39 @@
   "episode": null,
   "needs_review": [],
   "caption": "",
-  "views": null
+  "views": null,
+  "ingredient_notes": [
+    {
+      "label": "Stock powder",
+      "text": "It is salty, so taste before adding more salt."
+    },
+    {
+      "label": "Potatoes",
+      "text": "4 large or 6 medium."
+    },
+    {
+      "label": "Carrot and peas",
+      "text": "1 cup of mixed carrot and peas."
+    }
+  ],
+  "serve_with": [
+    "A green salad.",
+    "Steamed peas or broccoli."
+  ],
+  "storage": [
+    "Fridge: up to 3 days, covered.",
+    "Reheat in the oven until hot all the way through.",
+    "Freezer: freeze portions for up to 2 months and thaw in the fridge overnight."
+  ],
+  "faq": [
+    {
+      "q": "The mash sank into the filling.",
+      "a": "Cook the filling until it is thick, not runny, so the mash sits on top."
+    },
+    {
+      "q": "How do I get a golden top?",
+      "a": "Rough up the mash with a fork. The ridges are what turn crispy and golden."
+    }
+  ],
+  "updated": "2026-12-18"
 }

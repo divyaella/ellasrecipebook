@@ -67,5 +67,30 @@
   ],
   "needs_review": [],
   "slug": "cabbage-subzi",
-  "views": 12101
+  "views": 12101,
+  "ingredient_notes": [
+    {
+      "label": "Oil",
+      "text": "Ghee, or oil to keep it vegan."
+    },
+    {
+      "label": "Red chilli powder",
+      "text": "Use less for a lighter, less spicy version."
+    }
+  ],
+  "serve_with": [
+    "Roti or phulkas.",
+    "Dal and rice."
+  ],
+  "storage": [
+    "Fridge: up to 2 days.",
+    "Reheat in a pan."
+  ],
+  "faq": [
+    {
+      "q": "Is my cabbage meant to be watery?",
+      "a": "Cabbage releases water as it cooks. Cover it and cook for 10–15 minutes with just ¼ cup of water."
+    }
+  ],
+  "updated": "2026-12-18"
 }

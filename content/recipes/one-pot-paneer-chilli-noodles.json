@@ -84,5 +84,37 @@
   "episode": null,
   "needs_review": [],
   "caption": "",
-  "views": null
+  "views": null,
+  "ingredient_notes": [
+    {
+      "label": "Paneer",
+      "text": "High-protein paneer, cubed. Toss it gently so the cubes do not break."
+    },
+    {
+      "label": "Noodles",
+      "text": "Whole wheat noodles, boiled until just cooked."
+    },
+    {
+      "label": "Slurry",
+      "text": "Add it slowly and stop once the sauce coats the back of a spoon."
+    }
+  ],
+  "serve_with": [
+    "Eat it on its own as a one-bowl meal."
+  ],
+  "storage": [
+    "Best eaten hot, as the noodles soak up the sauce.",
+    "Fridge: up to a day. Reheat with a splash of water."
+  ],
+  "faq": [
+    {
+      "q": "How do I keep the vegetables crunchy?",
+      "a": "Keep the heat high and toss them for only about 2 minutes."
+    },
+    {
+      "q": "The sauce is too thick.",
+      "a": "Add a splash of water, or stop adding the slurry earlier next time."
+    }
+  ],
+  "updated": "2026-12-18"
 }

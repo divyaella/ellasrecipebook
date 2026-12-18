@@ -58,5 +58,19 @@
   ],
   "needs_review": [],
   "caption": "",
-  "slug": "pesto-fried-eggs"
+  "slug": "pesto-fried-eggs",
+  "serve_with": [
+    "Toast, for dipping into the yolk.",
+    "Sliced tomato."
+  ],
+  "storage": [
+    "Best eaten straight away. Make it fresh, it only takes 5 minutes."
+  ],
+  "faq": [
+    {
+      "q": "My yolks went hard.",
+      "a": "Take the pan off as soon as the whites set. The eggs keep cooking in the hot pan."
+    }
+  ],
+  "updated": "2026-12-18"
 }

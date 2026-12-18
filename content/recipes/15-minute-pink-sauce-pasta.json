@@ -63,5 +63,38 @@
   "series": null,
   "episode": null,
   "needs_review": [],
-  "caption": ""
+  "caption": "",
+  "ingredient_notes": [
+    {
+      "label": "Cream",
+      "text": "½ to 1 cup, depending on how rich you want it. Use ½ cup for a lighter sauce."
+    },
+    {
+      "label": "Pasta water",
+      "text": "Save ½ cup before draining. The starch makes the sauce glossy."
+    },
+    {
+      "label": "Tomato paste",
+      "text": "Cook it for a full minute before the cream goes in to take away the raw edge."
+    }
+  ],
+  "serve_with": [
+    "A simple green salad.",
+    "Garlic bread."
+  ],
+  "storage": [
+    "Best eaten straight away.",
+    "Leftovers keep in the fridge for a day. Reheat with a splash of water, as the sauce thickens."
+  ],
+  "faq": [
+    {
+      "q": "My sauce is too thick.",
+      "a": "Loosen it with more pasta water, a splash at a time."
+    },
+    {
+      "q": "How do I get it pink?",
+      "a": "Stir the cream into the cooked tomato paste until it turns a soft pink."
+    }
+  ],
+  "updated": "2026-12-18"
 }

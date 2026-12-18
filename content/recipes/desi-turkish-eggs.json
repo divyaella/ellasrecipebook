@@ -81,5 +81,37 @@
   ],
   "needs_review": [],
   "slug": "desi-turkish-eggs",
-  "views": 20005
+  "views": 20005,
+  "ingredient_notes": [
+    {
+      "label": "Hing",
+      "text": "Optional."
+    },
+    {
+      "label": "Yogurt base",
+      "text": "Greek yogurt with garlic, coriander and salt. Spread it on the plate first."
+    },
+    {
+      "label": "Tadka",
+      "text": "Mustard seeds, dried red chillies and curry leaves in butter and oil. Pour it over at the end."
+    }
+  ],
+  "serve_with": [
+    "Buttered pav.",
+    "Malabar paratha."
+  ],
+  "storage": [
+    "Best made fresh. Soft-boiled eggs and a warm tadka do not keep."
+  ],
+  "faq": [
+    {
+      "q": "How do I soft-boil the eggs?",
+      "a": "Lower them into boiling water for about 6–7 minutes, then cool them in cold water and peel."
+    },
+    {
+      "q": "My tadka burnt.",
+      "a": "Take the pan off the heat as soon as the spices have popped and been stirred for a few seconds."
+    }
+  ],
+  "updated": "2026-12-18"
 }

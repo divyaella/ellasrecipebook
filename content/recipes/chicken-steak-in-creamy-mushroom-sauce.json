@@ -81,5 +81,43 @@
   ],
   "needs_review": [],
   "slug": "chicken-steak-in-creamy-mushroom-sauce",
-  "views": 102183
+  "views": 102183,
+  "ingredient_notes": [
+    {
+      "label": "Greek yogurt",
+      "text": "Take it out of the fridge 30 minutes before you start, so it is at room temperature."
+    },
+    {
+      "label": "Mushrooms",
+      "text": "Button mushrooms are enough. Adding cremini is optional."
+    },
+    {
+      "label": "Chicken",
+      "text": "Flatten each breast so it cooks evenly."
+    }
+  ],
+  "serve_with": [
+    "Mashed potato.",
+    "Steamed greens or green beans.",
+    "Pasta or rice, to soak up the sauce."
+  ],
+  "storage": [
+    "Fridge: up to 2 days, with the sauce stored separately if you can.",
+    "Reheat the sauce gently on low heat. Do not boil it, as yogurt sauces can split."
+  ],
+  "faq": [
+    {
+      "q": "My sauce split.",
+      "a": "Temper the yogurt: stir a few tablespoons of the warm sauce into it first, then add it back to the pan on low heat."
+    },
+    {
+      "q": "The sauce is too thin.",
+      "a": "Cook it a little longer after adding the cornflour slurry, until it coats the back of a spoon."
+    },
+    {
+      "q": "The chicken is dry.",
+      "a": "Flatten the breasts for even cooking and take them off as soon as they are golden and cooked through."
+    }
+  ],
+  "updated": "2026-12-18"
 }

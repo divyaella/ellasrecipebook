@@ -93,5 +93,46 @@
   ],
   "needs_review": [],
   "slug": "healthier-chicken-ghee-roast-simplified",
-  "views": 1013987
+  "views": 1013987,
+  "ingredient_notes": [
+    {
+      "label": "Dried chillies",
+      "text": "8 Kashmiri and 6 byadgi. This is on the spicier side. Use 2 fewer of each to tone it down."
+    },
+    {
+      "label": "Tamarind",
+      "text": "Paste, or a small ball soaked in 2 tbsp water."
+    },
+    {
+      "label": "Yogurt",
+      "text": "Thick dahi or Greek yogurt. Add an extra tablespoon to the marinade for a milder dish."
+    },
+    {
+      "label": "Ghee",
+      "text": "Just 1 tbsp. You cook the paste until the raw smell goes, rather than until the fat separates."
+    }
+  ],
+  "serve_with": [
+    "Roti or dosa.",
+    "Steamed rice."
+  ],
+  "storage": [
+    "Fridge: up to 3 days in an airtight container.",
+    "Reheat in a pan with a splash of water."
+  ],
+  "faq": [
+    {
+      "q": "How do I know the paste is cooked?",
+      "a": "Cook it on a low flame for 10–15 minutes. It thickens, changes colour and the raw smell and taste are gone."
+    },
+    {
+      "q": "It is too spicy.",
+      "a": "Use 2 fewer of each dried chilli and add an extra tablespoon of yogurt to the marinade."
+    },
+    {
+      "q": "How long should I marinate the chicken?",
+      "a": "At least 30 minutes. Marinating in the morning and cooking in the evening gives the best flavour."
+    }
+  ],
+  "updated": "2026-12-18"
 }

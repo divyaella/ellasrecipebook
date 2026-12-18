@@ -83,5 +83,33 @@
   "series": null,
   "episode": null,
   "needs_review": [],
-  "caption": ""
+  "caption": "",
+  "ingredient_notes": [
+    {
+      "label": "Cashews and yogurt",
+      "text": "These make the gravy creamy with no cream."
+    },
+    {
+      "label": "Onions",
+      "text": "Air-frying them gives a slow-cooked sweetness in 10 minutes, with half a teaspoon of oil."
+    }
+  ],
+  "serve_with": [
+    "Roti, naan or rice."
+  ],
+  "storage": [
+    "Fridge: up to 2 days.",
+    "Reheat gently on low heat."
+  ],
+  "faq": [
+    {
+      "q": "My gravy split.",
+      "a": "Keep the heat low after the paste goes in, so the yogurt stays creamy."
+    },
+    {
+      "q": "How do I get every bit of the paste?",
+      "a": "Swirl ½ cup of water in the blender jar and add it to the pan."
+    }
+  ],
+  "updated": "2026-12-18"
 }

@@ -71,5 +71,42 @@
   ],
   "needs_review": [],
   "caption": "",
-  "slug": "kerala-prawns-15-minute"
+  "slug": "kerala-prawns-15-minute",
+  "ingredient_notes": [
+    {
+      "label": "Prawns",
+      "text": "Large ones, cleaned and deveined. Thaw frozen prawns fully and pat them dry."
+    },
+    {
+      "label": "Ghee",
+      "text": "Or coconut oil."
+    },
+    {
+      "label": "Onion",
+      "text": "A large onion or 5–6 shallots."
+    },
+    {
+      "label": "Ginger and garlic",
+      "text": "Fresh gives a better flavour than paste."
+    }
+  ],
+  "serve_with": [
+    "Steamed rice.",
+    "A cucumber and onion salad, to keep it light."
+  ],
+  "storage": [
+    "Best eaten straight away, as prawns turn rubbery when reheated.",
+    "You can marinate the prawns for 15 minutes up to an hour ahead, then cook them at the last minute."
+  ],
+  "faq": [
+    {
+      "q": "Why are my prawns rubbery?",
+      "a": "They cooked too long. Take them off the heat the moment they turn pink and curl."
+    },
+    {
+      "q": "Can I make it vegetarian?",
+      "a": "Yes. Use 400 g paneer cubes or 300 g halved mushrooms with the same paste and spices."
+    }
+  ],
+  "updated": "2026-12-18"
 }

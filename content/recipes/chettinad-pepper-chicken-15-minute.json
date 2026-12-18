@@ -83,5 +83,38 @@
   "series": null,
   "episode": null,
   "needs_review": [],
-  "caption": ""
+  "caption": "",
+  "ingredient_notes": [
+    {
+      "label": "Whole spices",
+      "text": "Dry roast and grind them fresh. Store-bought pepper powder will not give the same punch."
+    },
+    {
+      "label": "Ghee",
+      "text": "Just 1 tsp. The splash of water does the cooking."
+    },
+    {
+      "label": "Paneer swap",
+      "text": "Use 400 g paneer cubes, with less water, tossed for about 3 minutes."
+    }
+  ],
+  "serve_with": [
+    "Rice and a squeeze of lime.",
+    "A cucumber and onion salad."
+  ],
+  "storage": [
+    "Fridge: up to 2 days.",
+    "Reheat in a hot pan with a splash of water."
+  ],
+  "faq": [
+    {
+      "q": "How do I make it less spicy?",
+      "a": "The heat comes from the peppercorns and the dried and green chillies. Cut those back."
+    },
+    {
+      "q": "Why did mine turn saucy?",
+      "a": "Keep the heat high at the end so the masala roasts onto the chicken instead."
+    }
+  ],
+  "updated": "2026-12-18"
 }

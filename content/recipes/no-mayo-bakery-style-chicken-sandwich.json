@@ -77,5 +77,38 @@
   "episode": null,
   "needs_review": [],
   "caption": "",
-  "views": null
+  "views": null,
+  "ingredient_notes": [
+    {
+      "label": "Greek yogurt",
+      "text": "Thick Greek yogurt, not regular curd."
+    },
+    {
+      "label": "Pickles",
+      "text": "Do not skip them. The sour crunch is what makes it taste like the bakery one."
+    },
+    {
+      "label": "Cajun seasoning",
+      "text": "Add to taste."
+    }
+  ],
+  "serve_with": [
+    "A cup of tea.",
+    "A crunchy salad."
+  ],
+  "storage": [
+    "The filling keeps in the fridge for 2–3 days, so it is great for lunch boxes.",
+    "Assemble the sandwiches fresh."
+  ],
+  "faq": [
+    {
+      "q": "The filling is watery.",
+      "a": "Use thick Greek yogurt rather than regular curd."
+    },
+    {
+      "q": "The chicken went mushy.",
+      "a": "Let it cool before shredding, so it pulls apart in strands."
+    }
+  ],
+  "updated": "2026-12-18"
 }

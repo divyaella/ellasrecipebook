@@ -93,5 +93,42 @@
   ],
   "needs_review": [],
   "slug": "airfryer-chilli-chicken",
-  "views": 42801
+  "views": 42801,
+  "ingredient_notes": [
+    {
+      "label": "Rice flour",
+      "text": "This is what makes the chicken crispy, so do not skimp."
+    },
+    {
+      "label": "Slurry",
+      "text": "1/8 cup water + 1 tsp cornflour gives a light coating. ½ cup water + 2 tsp cornflour gives a gravy."
+    },
+    {
+      "label": "Paneer",
+      "text": "Use paneer in place of the chicken for a vegetarian version."
+    },
+    {
+      "label": "Bell peppers",
+      "text": "A mix of green, yellow and red looks best."
+    }
+  ],
+  "serve_with": [
+    "Egg fried rice or noodles.",
+    "Steamed rice, if you made the gravy version."
+  ],
+  "storage": [
+    "Best eaten hot and fresh.",
+    "Fridge: up to 2 days. Reheat the chicken in the air fryer so it crisps up again."
+  ],
+  "faq": [
+    {
+      "q": "Dry or gravy?",
+      "a": "It is your call. The small slurry gives a dry, light coating. The larger one makes a gravy."
+    },
+    {
+      "q": "The chicken is not crispy.",
+      "a": "Coat it well with rice flour and cook it in the air fryer at 180°C. Add it to the sauce just before serving."
+    }
+  ],
+  "updated": "2026-12-18"
 }

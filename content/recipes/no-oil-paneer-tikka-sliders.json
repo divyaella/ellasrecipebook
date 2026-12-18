@@ -87,5 +87,42 @@
   ],
   "needs_review": [],
   "slug": "no-oil-paneer-tikka-sliders",
-  "views": 18422
+  "views": 18422,
+  "ingredient_notes": [
+    {
+      "label": "RCP",
+      "text": "Red chilli powder."
+    },
+    {
+      "label": "GG paste",
+      "text": "Ginger-garlic paste."
+    },
+    {
+      "label": "Paneer",
+      "text": "Cut it into 8 pieces so each slider gets one."
+    },
+    {
+      "label": "Marinade time",
+      "text": "30 minutes minimum. You can also marinate overnight."
+    }
+  ],
+  "serve_with": [
+    "A crunchy salad.",
+    "Extra green chutney on the side."
+  ],
+  "storage": [
+    "Marinated paneer keeps in the fridge overnight.",
+    "Cooked paneer keeps for up to 2 days. Toast the pav and assemble just before eating so the buns stay crisp."
+  ],
+  "faq": [
+    {
+      "q": "How do I stop the buns going soggy?",
+      "a": "Toast the pav on a pan and build the sliders at the last minute."
+    },
+    {
+      "q": "The paneer is dry.",
+      "a": "Do not overcook it. Cook only until it has colour."
+    }
+  ],
+  "updated": "2026-12-18"
 }

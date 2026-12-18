@@ -76,5 +76,40 @@
   ],
   "needs_review": [],
   "slug": "creamy-mushroom-spinach-frittata",
-  "views": 2272039
+  "views": 2272039,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Cream",
+      "text": "Start with 2 tbsp and go up to ¼ cup of Amul cream, depending on how thick you like it. A splash of milk loosens it."
+    },
+    {
+      "label": "Spinach",
+      "text": "Use as much or as little as you like. It wilts down a lot."
+    },
+    {
+      "label": "Cheese",
+      "text": "Optional. 20 g grated is enough."
+    }
+  ],
+  "serve_with": [
+    "Toasted bread, as in the recipe.",
+    "A tomato and cucumber salad."
+  ],
+  "storage": [
+    "Best eaten straight away, while the yolks are runny.",
+    "Leftovers keep in the fridge for a day. Reheat gently, as the eggs will firm up."
+  ],
+  "faq": [
+    {
+      "q": "The whites are not set but the yolks are.",
+      "a": "Cover the pan and give it a little longer on low heat. The steam sets the tops of the whites."
+    },
+    {
+      "q": "The base is watery.",
+      "a": "Let the mushrooms brown properly first, so their water cooks off before the cream goes in."
+    }
+  ],
+  "updated": "2026-12-18"
 }

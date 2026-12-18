@@ -68,5 +68,34 @@
   ],
   "needs_review": [],
   "slug": "apple-pie-breakfast-quinoa",
-  "views": 15474
+  "views": 15474,
+  "ingredient_notes": [
+    {
+      "label": "Sweetener",
+      "text": "Jaggery powder, date syrup or monkfruit, to taste. To keep it natural, mash half to one banana in once it is cooked."
+    },
+    {
+      "label": "Quinoa",
+      "text": "Rinse it before cooking."
+    }
+  ],
+  "serve_with": [
+    "A handful of granola for crunch.",
+    "Greek yogurt, for a faux whipped cream.",
+    "A teaspoon of peanut butter."
+  ],
+  "variations": [
+    "Mash in half to one banana instead of adding sweetener."
+  ],
+  "storage": [
+    "Fridge: up to 3 days in an airtight container.",
+    "Reheat with a splash of water, and add the toppings fresh."
+  ],
+  "faq": [
+    {
+      "q": "Is it supposed to be soft?",
+      "a": "Yes. Cover and cook for 20–25 minutes until the apples are soft and the quinoa is cooked through, then leave it covered for 5 minutes."
+    }
+  ],
+  "updated": "2026-12-18"
 }

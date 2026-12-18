@@ -82,5 +82,37 @@
   "episode": null,
   "needs_review": [],
   "caption": "",
-  "views": null
+  "views": null,
+  "ingredient_notes": [
+    {
+      "label": "Kashmiri chillies",
+      "text": "They are for colour, not heat. That is where the deep red comes from."
+    },
+    {
+      "label": "Ketchup",
+      "text": "Do not skip it. It balances the tang of the tomatoes."
+    },
+    {
+      "label": "Kasuri methi",
+      "text": "Rub it between your palms before adding it."
+    }
+  ],
+  "serve_with": [
+    "Rice or phulkas."
+  ],
+  "storage": [
+    "Fridge: up to 3 days.",
+    "Reheat gently on the stove with the gravy."
+  ],
+  "faq": [
+    {
+      "q": "How do I keep the meatballs even?",
+      "a": "Roll them all the same size. Air fry at 180°C for 10–14 minutes, depending on size."
+    },
+    {
+      "q": "The gravy tastes too tangy.",
+      "a": "The ketchup balances the tomatoes. Make sure it goes in."
+    }
+  ],
+  "updated": "2026-12-18"
 }
