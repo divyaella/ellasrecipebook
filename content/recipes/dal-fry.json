@@ -9,12 +9,12 @@
  "episode": null,
  "intro": "",
  "macros": {
-  "kcal": 185,
-  "protein": 10,
-  "carbs": 32,
-  "fat": 3
+  "kcal": 140,
+  "protein": 7,
+  "carbs": 24,
+  "fat": 2
  },
- "serves": 3,
+ "serves": 4,
  "time_minutes": 60,
  "ingredients": [
   {
@@ -54,25 +54,25 @@
   }
  ],
  "method": [
-  "Rinse and soak the dal. Rinse the dal in water three or four times. Soak it for 30 minutes, then drain all the water.",
-  "Pressure cook. Put the dal in a pressure cooker with a pinch of turmeric and 2 cups of water. Cook on medium heat for 9 to 10 minutes, around 3 to 4 whistles depending on the dal, until it is completely soft. Let the pressure release.",
-  "Mash. Mash the dal lightly with a whisk or the back of a spoon and keep it aside. It will look a little watery. That's what you want.",
-  "Start the fry. Heat the ghee in another pan. Add the mustard seeds. When you hear them splutter, add the cumin seeds and the hing.",
-  "Cook the onion. Add the onion and sauté, stirring often, until it is translucent or light brown.",
-  "Add the ginger garlic paste. Sauté for a few seconds, until the raw smell is gone. Then add the green chillies and curry leaves and mix well.",
-  "Add the spices. Add the turmeric and red chilli powder and give it a quick stir.",
-  "Cook the tomatoes. Add the tomatoes and cook until they are soft and you can see the ghee coming out at the sides of the masala.",
-  "Add the dal. Pour in the cooked, mashed dal with all its water and mix well. Add salt. I don't add any extra water here, because the dal brings its own and thickens as it cooks. Add a splash only if it looks too thick.",
-  "Simmer. Let it simmer for 4 to 5 minutes, stirring now and then, until it is smooth and medium-thick.",
-  "Finish. Add the garam masala. Crush the kasuri methi between your palms and add it. Simmer for one more minute, then switch off the heat. Stir in the coriander, and the lemon juice if you're using it.",
-  "Serve. Serve hot with a little ghee or butter on top, with steamed rice, jeera rice, roti or naan."
+  "Wash and soak. Wash the dal in three or four changes of water, till the water stops looking cloudy. Leave it to soak for 30 minutes, then pour the water away.",
+  "Into the cooker. Put the dal in a pressure cooker with the 2 cups of water and a pinch of turmeric. Keep the heat on medium and give it 3 to 4 whistles, which takes about 9 to 10 minutes. Toor needs the full 4. Let the pressure drop by itself before you open it.",
+  "A quick mash. The dal should squash easily between two fingers. Give it a quick mash with a whisk, just enough to break it up, and leave it in the cooker. It will look thin right now. That's fine.",
+  "Ghee and seeds. Warm the ghee in a kadhai or a deep pan. Mustard seeds go in first. Once they start popping, add the cumin seeds and the hing.",
+  "Onion. Add the chopped onion and keep it moving until it turns soft and just starts to colour.",
+  "Ginger garlic, chillies, curry leaves. Stir in the ginger garlic paste and cook it for about half a minute, so it stops smelling raw. Then the green chillies and curry leaves.",
+  "Spices. Turmeric and red chilli powder go in next. One stir, so they don't burn.",
+  "Tomatoes. Add the tomatoes and cook them down until they collapse into a thick masala and the ghee starts to shine at the edges. Don't rush this part. It is where the flavour comes from.",
+  "Dal meets masala. Tip in the dal along with all the water it cooked in. Add salt and mix it well. I don't add any more water here, because the dal brings enough of its own. Add a splash only if yours looks too thick.",
+  "Let it bubble. Keep it on a gentle bubble for 4 to 5 minutes, stirring in between, until the dal and masala come together and it thickens.",
+  "The finish. Sprinkle in the garam masala. Rub the kasuri methi between your hands as it goes in. Give it one more minute, then turn the heat off and stir in the coriander. Add the lemon juice now if you like it.",
+  "Eat. Serve it hot. I like a little ghee on top and a big spoon of rice next to it."
  ],
  "tips": [
-  "Keep it thick. Dal fry is not a thin dal. It should be medium to thick. If you make it very thin, you dilute the flavour.",
-  "Don't add water too early. The 2 cups from the pressure cooker are usually enough. Let it simmer first and add more only if you need it.",
-  "Crush the kasuri methi. Rubbing it between your palms before it goes in makes all the difference.",
-  "Vegan? Use oil in place of ghee, and skip the ghee on top.",
-  "Whistles depend on the dal. Masoor cooks faster than toor, so a half-and-half mix may need fewer whistles."
+  "I like my dal thick. A watery dal fry tastes flat, so let it cook down before you think about adding water.",
+  "Go easy on water. The 2 cups from the cooker are usually all it needs.",
+  "Don't skip the kasuri methi. Rubbing it between your hands wakes it up. It's the smell that makes this taste like dal fry.",
+  "Making it vegan? Use oil in place of the ghee, and leave the ghee off the top.",
+  "Using half masoor? Masoor cooks faster than toor, so 3 whistles is usually enough."
  ],
  "keywords": [
   "i go with 1/2 cup because thick dal FTW always"
