@@ -1,0 +1,81 @@
+{
+  "slug": "chicken-caesar-meatballs",
+  "recipe": "chicken-caesar-meatballs",
+  "title": "Chicken Caesar Meatballs: My Favourite Salad, Remixed",
+  "seoTitle": "Chicken Caesar Meatballs (Air Fryer, High Protein)",
+  "description": "Air fryer chicken Caesar meatballs with a Greek yogurt Caesar dressing. 12 juicy meatballs in 12 to 14 minutes, 358 calories and 53g protein a serve.",
+  "published": "2026-12-18",
+  "serves": 3,
+  "time": "30 min",
+  "totalTime": "PT30M",
+  "lede": "All the flavours of a Caesar salad, packed into a juicy air-fried meatball. 12 meatballs, 4 a portion, and no pan to wash.",
+  "macros": { "kcal": 358, "protein": 53, "carbs": 12, "fat": 13 },
+  "macroNote": "For 4 meatballs with 100g of Caesar salad.",
+  "sections": [
+    {
+      "heading": "Same flavours, new dish",
+      "paragraphs": [
+        "I love innovating when it comes to food. Once a dish has been built, it becomes the status quo. We all know what it is, and we're a bit whatever about it. But I always think: how do we create different versions using the same flavours? That's something I'm super interested in."
+      ]
+    },
+    {
+      "heading": "I am obsessed with Caesar salad",
+      "paragraphs": [
+        "I am obsessed with a Caesar salad. If a restaurant has one and it sounds even a little interesting on the menu, I'm ordering it. I just love trying it.",
+        "The one I still remember is at Elba Trading Co. in Chennai. They give you an entire wedge of romaine with the dressing slathered into it, and these thick croutons. You get the option of a grilled chicken breast, or crispy pancetta. Or was it prosciutto? I can't remember right now. Either way, it is phenomenal.",
+        "So I love trying new variations of exactly the same dish."
+      ]
+    },
+    {
+      "heading": "Why meatballs",
+      "pull": "I didn't want to eat chunks of chicken. I wanted meatballs.",
+      "pullAfter": 1,
+      "paragraphs": [
+        "These chicken Caesar meatballs were just so easy that I had to try them. And I said, what better way to do it than a chicken Caesar meatball?",
+        "I used chicken mince and my Greek yogurt Caesar dressing. Then I added all the flavours of that dressing into the meatballs, apart from the yogurt: the mustard, the Worcestershire sauce, which is basically the core ingredient of this entire dish, salt, pepper and a little bit of parmesan.",
+        "And we got such a phenomenal dish. It's good protein, it's healthy, and with a Caesar salad on the side it just tastes phenomenal."
+      ]
+    }
+  ],
+  "more": [
+    {
+      "heading": "No pan, no mess",
+      "paragraphs": [
+        "We air fry these, so there is literally no pan mess. You put butter paper down in your air fryer, plonk the 12 meatballs in, and flip them once at 6 minutes. In 12 to 14 minutes, depending on their size, you have meatballs that are perfectly juicy and perfectly cooked."
+      ]
+    },
+    {
+      "heading": "Ways to eat them",
+      "paragraphs": [
+        "This recipe makes around 12 meatballs, so 4 a portion."
+      ],
+      "bullets": [
+        "<strong>With a Caesar salad.</strong> This is how I serve them, and the recipe below makes the salad too. If you want more salad ideas, try my <a href=\"/recipes/classic-chicken-caesar-salad\">classic chicken Caesar salad</a>.",
+        "<strong>On rice.</strong> Pile them on rice with a little bit of the dressing on top.",
+        "<strong>In pasta.</strong> They would work really, really well in a nice pink sauce or a tomato sauce. Try them in my <a href=\"/recipes/15-minute-pink-sauce-pasta\">15-minute pink sauce pasta</a>.",
+        "<strong>For the week.</strong> The meatballs keep well for up to 3 days."
+      ]
+    }
+  ],
+  "ingredientGroups": [
+    { "name": "For the meatballs", "items": ["450 g chicken mince", "1 tbsp minced garlic", "2 tbsp grated Parmesan", "2 tsp Worcestershire sauce", "1 tsp Dijon mustard", "½ tsp soy sauce", "1 tsp black pepper", "Salt, to taste", "¼ cup breadcrumbs"] },
+    { "name": "For the Caesar dressing", "items": ["250 g Greek yogurt", "20 g grated Parmesan", "1 tsp Dijon mustard", "1 tbsp Worcestershire sauce", "2 garlic cloves, minced", "Juice of ½ lemon", "Salt & black pepper, to taste", "Water, as needed"] },
+    { "name": "For the salad", "items": ["300 g romaine lettuce", "Caesar dressing", "Extra Parmesan", "Freshly cracked black pepper"] }
+  ],
+  "ingredients": [],
+  "method": [
+    ["Mix the meatballs.", "Put the chicken mince, garlic, Parmesan, Worcestershire sauce, Dijon mustard, soy sauce, pepper, salt and breadcrumbs in a bowl. Mix until just combined. Don't overmix, or the meatballs turn tough."],
+    ["Shape.", "Roll the mix into about 12 large meatballs. Keep them roughly the same size so they cook evenly."],
+    ["Line the air fryer.", "Put a sheet of butter paper in the air fryer basket and place the meatballs on it in a single layer."],
+    ["Air fry.", "Cook at 180°C for 12 to 14 minutes, flipping them once at the 6-minute mark. Bigger meatballs need the full 14 minutes. They are done when they are cooked through and still juicy."],
+    ["Make the dressing.", "While the meatballs cook, whisk the Greek yogurt, Parmesan, Dijon mustard, Worcestershire sauce, garlic and lemon juice together. Season with salt and pepper. Add water a little at a time until it is thin enough to pour."],
+    ["Toss the salad.", "Chop the romaine and toss 100 g per serving with the dressing."],
+    ["Plate.", "Serve 4 meatballs with 100 g of Caesar salad per person. Finish with extra Parmesan and freshly cracked pepper."]
+  ],
+  "tips": [
+    ["Don't overmix.", "Mixing the chicken mince just until combined keeps the meatballs tender and juicy."],
+    ["Want a kick?", "Add a little spice to the meatball mix."],
+    ["Size matters.", "Smaller meatballs are done closer to 12 minutes, bigger ones closer to 14."],
+    ["Storage.", "The meatballs keep well for up to 3 days."]
+  ]
+}

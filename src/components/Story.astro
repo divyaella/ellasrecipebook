@@ -19,6 +19,7 @@ export type Story = {
   sections: { heading: string; paragraphs: string[]; pull?: string; pullAfter?: number; gallery?: { intro?: string; images: [string, string][] } }[];
   goesIn?: [string, string][];
   more?: { heading: string; paragraphs?: string[]; bullets?: string[]; steps?: string[]; after?: string }[];
+  ingredientGroups?: { name: string; items: string[] }[];
   ingredients: string[]; method: (string | [string, string])[]; tips: [string, string][];
 };
 interface Props { s: Story; r: Recipe }
@@ -39,7 +40,7 @@ const ld = {
   ...(og ? { image: [abs(og.src)] } : {}),
   ...(s.totalTime ? { totalTime: s.totalTime } : {}),
   recipeYield: `${s.serves} servings`,
-  recipeIngredient: s.ingredients,
+  recipeIngredient: s.ingredientGroups ? s.ingredientGroups.flatMap((g) => g.items) : s.ingredients,
   recipeInstructions: s.method.map((step, i) => ({ '@type': 'HowToStep', position: i + 1, ...(typeof step === 'string' ? { text: step } : { name: step[0], text: `${step[0]} ${step[1]}` }) })),
   nutrition: { '@type': 'NutritionInformation', servingSize: '1 serving', calories: `${s.macros.kcal} calories`, proteinContent: `${s.macros.protein} g`, carbohydrateContent: `${s.macros.carbs} g`, fatContent: `${s.macros.fat} g` },
   sameAs: r.source_url,
@@ -119,7 +120,14 @@ const ld = {
         <aside class="ing">
           <h2>Ingredients</h2>
           <ScaleToggle />
-          <ul>{s.ingredients.map((it) => <li><label><input type="checkbox" class="no-print" /><span>{it}</span></label></li>)}</ul>
+          {s.ingredientGroups ? s.ingredientGroups.map((g) => (
+            <>
+              <h3 class="grp">{g.name}</h3>
+              <ul>{g.items.map((it) => <li><label><input type="checkbox" class="no-print" /><span>{it}</span></label></li>)}</ul>
+            </>
+          )) : (
+            <ul>{s.ingredients.map((it) => <li><label><input type="checkbox" class="no-print" /><span>{it}</span></label></li>)}</ul>
+          )}
           {cost && (
             <div class="cost">
               <h3>What it costs</h3>
@@ -192,6 +200,7 @@ const ld = {
   .ing { flex: 1 1 300px; max-width: 400px; min-width: 0; background: var(--paper); border: 1px solid var(--line); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
   @media (max-width: 800px) { .ing { max-width: none; } }
   .ing h3, .tips h3 { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--berry); margin-bottom: 8px; }
+  .ing h3.grp { margin: 4px 0 -12px; }
   .ing > ul { list-style: none; padding: 0; display: flex; flex-direction: column; }
   .ing li label { display: flex; gap: 12px; align-items: flex-start; padding: 9px 0; border-bottom: 1px dotted var(--line); cursor: pointer; font-size: 16px; line-height: 1.45; }
   .ing li:last-child label { border-bottom: 0; }
