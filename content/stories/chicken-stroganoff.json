@@ -109,5 +109,29 @@
       "Serve it over steamed rice."
     ]
   ],
-  "hero": "chicken-stroganoff-hero"
+  "hero": "chicken-stroganoff-hero",
+  "time": "30 min",
+  "totalTime": "PT30M",
+  "notice": {
+    "label": "Important",
+    "title": "Please read this before you make it",
+    "points": [
+      [
+        "The Greek yogurt goes in off the heat.",
+        "Take the pot off the heat, add the yogurt and stir until it is fully mixed in. Only then put it back on low heat to simmer for a few minutes."
+      ],
+      [
+        "The sauce should never be boiling.",
+        "A gentle simmer is as hot as it gets. If the sauce is too hot when the yogurt goes in, the yogurt splits: it turns grainy and lets its water out, and you lose that smooth, creamy sauce."
+      ],
+      [
+        "Make it fresh.",
+        "It comes together in half an hour, so it's not a big effort, and it tastes best the day you make it. A microwave heats the yogurt very fast, so when you reheat, the sauce can split or turn more liquidy."
+      ],
+      [
+        "Leftovers still taste good.",
+        "If it's mixed with pasta, the pasta soaks up a lot of the liquid, so it holds its thickness to an extent. Just expect a little compromise once it has been in the fridge, and reheat it gently."
+      ]
+    ]
+  }
 }

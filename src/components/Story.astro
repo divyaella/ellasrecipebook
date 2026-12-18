@@ -19,6 +19,7 @@ export type Story = {
   sections: { heading: string; paragraphs: string[]; pull?: string; pullAfter?: number; gallery?: { intro?: string; images: [string, string][] } }[];
   goesIn?: [string, string][];
   more?: { heading: string; paragraphs?: string[]; bullets?: string[]; steps?: string[]; after?: string }[];
+  notice?: { label?: string; title: string; points: [string, string][] };
   ingredientGroups?: { name: string; items: string[] }[];
   ingredients: string[]; method: (string | [string, string])[]; tips: [string, string][];
 };
@@ -116,7 +117,16 @@ const ld = {
         ))}
       </div>
 
-      <div class="body" id="recipe">
+      <div id="recipe" class="recipe-top">
+        {s.notice && (
+          <aside class="notice" role="note">
+            <p class="n-label">{s.notice.label ?? 'Important'}</p>
+            <h2>{s.notice.title}</h2>
+            <ul>{s.notice.points.map(([k, v]) => <li><strong>{k}</strong> {v}</li>)}</ul>
+          </aside>
+        )}
+      </div>
+      <div class="body">
         <aside class="ing">
           <h2>Ingredients</h2>
           <ScaleToggle />
@@ -196,6 +206,12 @@ const ld = {
   .goes dt { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--berry); margin-bottom: 6px; }
   .goes dd { margin: 0; font-size: 17px; line-height: 1.6; }
 
+  .recipe-top { scroll-margin-top: 16px; }
+  .notice { max-width: 860px; margin: 0 auto 56px; border: 2px solid var(--berry); background: var(--honey); padding: 28px 32px; }
+  .notice .n-label { display: inline-block; background: var(--berry); color: var(--paper); font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; padding: 4px 10px; margin-bottom: 12px; }
+  .notice h2 { font-family: var(--serif); font-weight: 600; font-size: 26px; line-height: 1.2; margin-bottom: 14px; }
+  .notice ul { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.6; }
+  @media (max-width: 600px) { .notice { padding: 20px; margin-bottom: 40px; } .notice h2 { font-size: 22px; } .notice ul { font-size: 16px; } }
   .body { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; padding-top: 56px; border-top: 1px solid var(--ink); scroll-margin-top: 16px; }
   .ing { flex: 1 1 300px; max-width: 400px; min-width: 0; background: var(--paper); border: 1px solid var(--line); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
   @media (max-width: 800px) { .ing { max-width: none; } }
