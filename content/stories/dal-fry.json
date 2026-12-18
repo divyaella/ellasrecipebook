@@ -2,8 +2,8 @@
   "slug": "dal-fry",
   "recipe": "dal-fry",
   "title": "Dal Fry: The First Indian Dish I Learned to Cook",
-  "seoTitle": "Dal Fry Recipe (Toor Dal, Pressure Cooker), Step by Step",
-  "description": "Soft toor dal in an onion-tomato masala, finished with kasuri methi and ghee. My step-by-step dal fry, about 140 calories and ₹17 a serve.",
+  "seoTitle": "Dal Fry Recipe (Toor and Masoor Dal), Step by Step",
+  "description": "Toor and masoor dal in an onion-tomato masala, finished with kasuri methi and ghee. My step-by-step dal fry, about 140 calories and ₹17 a serve.",
   "published": "2026-12-18",
   "serves": 4,
   "times": [
@@ -20,17 +20,17 @@
   "lede": "Soft dal in an onion-tomato masala, finished with kasuri methi, coriander and a little ghee. Thick, never watery, and best with hot rice.",
   "macros": {
     "kcal": 140,
-    "protein": 7,
+    "protein": 8,
     "carbs": 24,
     "fat": 2
   },
-  "macroNote": "For the dal alone, made with toor dal and 1 tsp ghee. Rice and the ghee on top are not counted.",
+  "macroNote": "For the dal alone, with 1 tsp ghee. Rice and the ghee on top are not counted.",
   "cost": {
-    "for_two": 35,
+    "for_two": 33,
     "per_serve": 17,
-    "total": 69,
+    "total": 66,
     "serves": 4,
-    "note": "About ₹17 a serve, or ₹69 for the whole pot of 4, before rice. Costed ingredient by ingredient at Gurgaon prices."
+    "note": "About ₹17 a serve, or ₹66 for the whole pot of 4, before rice. Costed ingredient by ingredient at Gurgaon prices."
   },
   "sections": [
     {
@@ -63,9 +63,9 @@
   ],
   "more": [
     {
-      "heading": "Which dal to use",
+      "heading": "The dal I use",
       "paragraphs": [
-        "I make this with toor dal, which you may know as tuvar or arhar dal. You can also do half toor and half masoor: a quarter cup of each. Masoor cooks faster and makes the dal a little creamier."
+        "I use half toor dal and half masoor dal: a quarter cup of each. Toor (you may know it as tuvar or arhar) gives the dal its body. Masoor cooks down soft and makes it creamier."
       ]
     },
     {
@@ -81,7 +81,8 @@
     {
       "name": "To pressure cook the dal",
       "items": [
-        "½ cup toor dal (tuvar / arhar dal), or ¼ cup each of toor dal and masoor dal",
+        "¼ cup toor dal (tuvar / arhar dal)",
+        "¼ cup masoor dal",
         "2 cups water",
         "A pinch of turmeric powder"
       ]
@@ -118,11 +119,11 @@
   "method": [
     [
       "Wash and soak.",
-      "Wash the dal in three or four changes of water, till the water stops looking cloudy. Leave it to soak for 30 minutes, then pour the water away."
+      "Wash the toor and masoor dal together in three or four changes of water, till the water stops looking cloudy. Leave them to soak for 30 minutes, then pour the water away."
     ],
     [
       "Into the cooker.",
-      "Put the dal in a pressure cooker with the 2 cups of water and a pinch of turmeric. Keep the heat on medium and give it 3 to 4 whistles, which takes about 9 to 10 minutes. Toor needs the full 4. Let the pressure drop by itself before you open it."
+      "Put both dals in a pressure cooker with the 2 cups of water and a pinch of turmeric. Keep the heat on medium and give it 3 to 4 whistles, which takes about 9 to 10 minutes. Let the pressure drop by itself before you open it."
     ],
     [
       "A quick mash.",
@@ -181,10 +182,6 @@
     [
       "Making it vegan?",
       "Use oil in place of the ghee, and leave the ghee off the top."
-    ],
-    [
-      "Using half masoor?",
-      "Masoor cooks faster than toor, so 3 whistles is usually enough."
     ]
   ]
 }

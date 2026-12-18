@@ -10,7 +10,7 @@
  "intro": "",
  "macros": {
   "kcal": 140,
-  "protein": 7,
+  "protein": 8,
   "carbs": 24,
   "fat": 2
  },
@@ -20,7 +20,8 @@
   {
    "name": "To pressure cook the dal",
    "items": [
-    "½ cup toor dal (tuvar / arhar dal), or ¼ cup each of toor dal and masoor dal",
+    "¼ cup toor dal (tuvar / arhar dal)",
+    "¼ cup masoor dal",
     "2 cups water",
     "A pinch of turmeric powder"
    ]
@@ -54,8 +55,8 @@
   }
  ],
  "method": [
-  "Wash and soak. Wash the dal in three or four changes of water, till the water stops looking cloudy. Leave it to soak for 30 minutes, then pour the water away.",
-  "Into the cooker. Put the dal in a pressure cooker with the 2 cups of water and a pinch of turmeric. Keep the heat on medium and give it 3 to 4 whistles, which takes about 9 to 10 minutes. Toor needs the full 4. Let the pressure drop by itself before you open it.",
+  "Wash and soak. Wash the toor and masoor dal together in three or four changes of water, till the water stops looking cloudy. Leave them to soak for 30 minutes, then pour the water away.",
+  "Into the cooker. Put both dals in a pressure cooker with the 2 cups of water and a pinch of turmeric. Keep the heat on medium and give it 3 to 4 whistles, which takes about 9 to 10 minutes. Let the pressure drop by itself before you open it.",
   "A quick mash. The dal should squash easily between two fingers. Give it a quick mash with a whisk, just enough to break it up, and leave it in the cooker. It will look thin right now. That's fine.",
   "Ghee and seeds. Warm the ghee in a kadhai or a deep pan. Mustard seeds go in first. Once they start popping, add the cumin seeds and the hing.",
   "Onion. Add the chopped onion and keep it moving until it turns soft and just starts to colour.",
@@ -71,8 +72,7 @@
   "I like my dal thick. A watery dal fry tastes flat, so let it cook down before you think about adding water.",
   "Go easy on water. The 2 cups from the cooker are usually all it needs.",
   "Don't skip the kasuri methi. Rubbing it between your hands wakes it up. It's the smell that makes this taste like dal fry.",
-  "Making it vegan? Use oil in place of the ghee, and leave the ghee off the top.",
-  "Using half masoor? Masoor cooks faster than toor, so 3 whistles is usually enough."
+  "Making it vegan? Use oil in place of the ghee, and leave the ghee off the top."
  ],
  "keywords": [
   "i go with 1/2 cup because thick dal FTW always"
