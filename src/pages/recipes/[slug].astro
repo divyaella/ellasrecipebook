@@ -1,6 +1,9 @@
 ---
 import { getImage } from 'astro:assets';
 import CookingMode from '../../components/CookingMode.astro';
+import ScaleToggle from '../../components/ScaleToggle.astro';
+import RecipeExtras from '../../components/RecipeExtras.astro';
+import RecipeFoot from '../../components/RecipeFoot.astro';
 import Base from '../../layouts/Base.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import Story, { type Story as StoryData } from '../../components/Story.astro';
@@ -27,6 +30,8 @@ const reel = (reelMeta as Record<string, { dur?: number | null; views?: number |
 // Related: same series first, then shared tags, then most liked — never itself.
 const score = (o: typeof r) => (o.series && o.series === r.series ? 10 : 0) + o.tags.filter((x) => r.tags.includes(x)).length;
 const related = all.filter((o) => o.slug !== r.slug).sort((a, b) => score(b) - score(a) || b.likes - a.likes).slice(0, 4);
+
+const moreCat = inCategories[0] ? all.filter((o) => o.slug !== r.slug && !related.some((x) => x.slug === o.slug) && inCategories[0].filter(o)).sort((a, b) => b.likes - a.likes).slice(0, 4) : [];
 
 /* ---------- SEO text ---------- */
 const bits = [r.time_minutes ? `${r.time_minutes} min` : null, r.macros.kcal ? `${r.macros.kcal} kcal` : null].filter(Boolean);
@@ -74,6 +79,9 @@ const recipeLd = {
   datePublished: r.posted,
   description,
   ...(isoTime ? { totalTime: isoTime } : {}),
+  ...(r.prep_minutes ? { prepTime: `PT${r.prep_minutes}M` } : {}),
+  ...(r.cook_minutes ? { cookTime: `PT${r.cook_minutes}M` } : {}),
+  ...(r.updated ? { dateModified: r.updated } : {}),
   ...(r.serves ? { recipeYield: `${r.serves} servings` } : {}),
   ...(inCategories.length ? { recipeCategory: inCategories.map((c) => c.name).slice(0, 3).join(', ') } : {}),
   recipeCuisine: r.tags.includes('pasta') || r.tags.includes('noodles') ? 'Fusion' : 'Indian',
@@ -137,8 +145,8 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
           <h1>{r.title}</h1>
           {r.intro && <p class="lede">{r.intro}</p>}
           <dl class="facts">
-            {r.time_minutes && <div><dt>Time</dt><dd>{r.time_minutes} min</dd></div>}
-            {r.serves && <div><dt>Serves</dt><dd>{r.serves}</dd></div>}
+            {r.time_minutes && <div><dt>Time</dt><dd>{r.time_minutes} min{r.prep_minutes && r.cook_minutes ? <small> prep {r.prep_minutes} · cook {r.cook_minutes}</small> : null}</dd></div>}
+            {r.serves && <div><dt>Serves</dt><dd data-serves={r.serves}>{r.serves}</dd></div>}
             {r.cost_for_two && <div><dt>Cost</dt><dd>₹{r.cost_for_two} <small>for two</small></dd></div>}
             {r.macros.kcal && <div><dt>Calories</dt><dd>{r.macros.kcal} <small>kcal</small></dd></div>}
             {r.macros.protein && <div><dt>Protein</dt><dd>{r.macros.protein}g</dd></div>}
@@ -166,6 +174,8 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
         <a href="#method">Method</a>
         {r.tips.length > 0 && <a href="#notes">Ella's notes</a>}
         {macros.length > 0 && <a href="#nutrition">Nutrition</a>}
+        {(r.storage ?? []).length > 0 && <a href="#storage">Storage</a>}
+        {(r.faq ?? []).length > 0 && <a href="#faq">Troubleshooting</a>}
         <a href="#reel-link">Reel</a>
         <button type="button" class="jump-cook" data-cooking-mode>Cooking mode</button>
       </nav>
@@ -173,6 +183,7 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
       <div class="body">
         <aside class="ing" id="ingredients">
           <h2>Ingredients</h2>
+          <ScaleToggle />
           {r.ingredients.map((g) => (
             <div class="group">
               {g.name && <h3>{g.name}</h3>}
@@ -201,7 +212,9 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
               <ul>{r.tips.map((tip) => <li>{tip}</li>)}</ul>
             </div>
           )}
-          <p class="posted" id="reel-link">First posted on Instagram, {posted}. <a href={r.source_url} rel="noopener">See the original reel →</a></p>
+          <RecipeExtras r={r} />
+          <p class="posted" id="reel-link">By <a href="/about">Ella</a>. First posted on Instagram, {posted}.{r.updated ? ` Updated ${new Date(r.updated).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}.` : ''} <a href={r.source_url} rel="noopener">See the original reel →</a></p>
+          <RecipeFoot />
           {(inCollections.length > 0 || inCategories.length > 0) && (
             <div class="chips no-print">
               {inCollections.map((c) => <a class="chip" href={`/collections/${c.id}`}>{c.short}</a>)}
@@ -215,6 +228,14 @@ const posted = new Date(r.posted).toLocaleDateString('en-IN', { day: 'numeric', 
     </div>
   </article>
 
+  {moreCat.length > 0 && (
+    <section class="sec no-print">
+      <div class="wrap">
+        <div class="sec-head"><div><h2>More {inCategories[0].name.toLowerCase()} recipes</h2></div><a href={`/categories/${inCategories[0].id}`} class="link-arrow">See all →</a></div>
+        <div class="row">{moreCat.map((o) => <RecipeCard recipe={o} />)}</div>
+      </div>
+    </section>
+  )}
   {related.length > 0 && (
     <section class="sec no-print">
       <div class="wrap">

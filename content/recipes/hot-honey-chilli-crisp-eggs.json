@@ -67,5 +67,53 @@
   ],
   "needs_review": [],
   "caption": "",
-  "slug": "hot-honey-chilli-crisp-eggs"
+  "slug": "hot-honey-chilli-crisp-eggs",
+  "updated": "2026-12-18",
+  "prep_minutes": 2,
+  "cook_minutes": 8,
+  "ingredient_notes": [
+    {
+      "label": "Cheddar",
+      "text": "Grate it fine so it melts into one even skirt. A mature cheddar crisps best."
+    },
+    {
+      "label": "Chilli crisp",
+      "text": "Spoon from the crunchy bottom of the jar, not only the oil, so you get the texture."
+    },
+    {
+      "label": "Hot honey",
+      "text": "Shop-bought is fine. No jar? See the swap in the notes above."
+    }
+  ],
+  "serve_with": [
+    "Thick buttered toast for dipping into the yolk, as in the reel.",
+    "Rocket or sliced tomato with a squeeze of lemon, to cut the richness.",
+    "Half an avocado on the side for a bigger breakfast."
+  ],
+  "variations": [
+    "Add a few sliced spring onions on top with the chilli crisp.",
+    "Swap the cheddar for mozzarella for a softer, gooier skirt that crisps a little less."
+  ],
+  "storage": [
+    "Best eaten straight away. The cheese skirt is only crisp for a few minutes.",
+    "Not a make-ahead dish, but you can grate the cheese in advance and keep it in the fridge."
+  ],
+  "faq": [
+    {
+      "q": "The cheese burnt before the eggs set.",
+      "a": "The pan is too hot. Drop to medium-low, and crack the eggs on as soon as the cheese has melted."
+    },
+    {
+      "q": "The cheese is greasy, not crisp.",
+      "a": "Too much cheese. 15 g is the amount that crisps; more than that goes greasy."
+    },
+    {
+      "q": "It stuck to the pan.",
+      "a": "Use a good non-stick pan and let the skirt turn golden before folding. It releases on its own once it is crisp."
+    },
+    {
+      "q": "My yolks went hard.",
+      "a": "Take the pan off a little before you think it is ready. The eggs keep cooking on the hot cheese."
+    }
+  ]
 }

@@ -1,0 +1,37 @@
+---
+import type { Recipe } from '../data/site';
+interface Props { r: Recipe }
+const { r } = Astro.props;
+const notes = r.ingredient_notes ?? [], storage = r.storage ?? [], variations = r.variations ?? [], serveWith = r.serve_with ?? [], faq = r.faq ?? [];
+const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
+---
+{notes.length > 0 && (
+  <section class="x" id="ing-notes"><h3>About the ingredients</h3>
+    <ul>{notes.map((n) => <li><strong>{n.label}.</strong> {n.text}</li>)}</ul></section>
+)}
+{serveWith.length > 0 && (
+  <section class="x" id="serve-with"><h3>What to serve it with</h3>
+    <ul>{serveWith.map((t) => <li>{t}</li>)}</ul></section>
+)}
+{variations.length > 0 && (
+  <section class="x" id="variations"><h3>Variations</h3>
+    <ul>{variations.map((t) => <li>{t}</li>)}</ul></section>
+)}
+{storage.length > 0 && (
+  <section class="x" id="storage"><h3>Storing and reheating</h3>
+    <ul>{storage.map((t) => <li>{t}</li>)}</ul></section>
+)}
+{faq.length > 0 && (
+  <section class="x" id="faq"><h3>Troubleshooting</h3>
+    {faq.map((f) => <div class="qa"><p class="q">{f.q}</p><p>{f.a}</p></div>)}</section>
+)}
+{faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+<style>
+  .x { margin-top: 36px; max-width: 66ch; }
+  .x h3 { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--berry); margin-bottom: 10px; }
+  .x ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; }
+  .qa { margin-bottom: 14px; font-size: 16px; }
+  .qa p { margin: 0; }
+  .qa .q { font-weight: 600; margin-bottom: 2px; }
+  .x { scroll-margin-top: 76px; }
+</style>

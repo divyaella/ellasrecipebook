@@ -7,37 +7,58 @@
   "title": "Cozy Chicken Lasagna",
   "series": null,
   "episode": null,
-  "intro": "The ultimate comfort meal — layered with my mom’s-style chicken bolognese and a creamy white sauce. Pure happiness in every bite For the Bolognese: 6 garlic cloves, minced +",
+  "intro": "The ultimate comfort meal, layered with my mom's-style chicken bolognese and a creamy white sauce. Pure happiness in every bite.",
   "macros": {},
   "serves": null,
   "time_minutes": null,
   "ingredients": [
     {
-      "name": null,
+      "name": "For the bolognese",
       "items": [
         "1 tbsp oil",
-        "200g button mushrooms, chopped",
-        "450g chicken kheema (minced chicken)",
+        "6 garlic cloves, minced, plus 1 tsp garlic paste",
+        "1 onion, finely chopped",
+        "1 carrot, grated",
+        "200 g button mushrooms, chopped",
+        "450 g chicken kheema (minced chicken)",
+        "4–5 tomatoes, blended, or 1 tin or bottle of tomato sauce",
+        "½ cup water or veg stock",
         "1 tbsp black pepper",
-        "1 tbsp dried basil / oregano / fresh basil",
+        "1 tbsp dried basil, oregano or fresh basil",
         "1 tbsp red chilli flakes",
+        "A handful of chopped coriander, basil or parsley"
+      ]
+    },
+    {
+      "name": "For the white sauce",
+      "items": [
         "2 tbsp butter",
         "2 tbsp flour",
-        "2 cups milk"
+        "2 cups milk",
+        "Salt and pepper, to taste",
+        "Optional: a pinch of nutmeg and some cheese, for creaminess"
+      ]
+    },
+    {
+      "name": "To assemble",
+      "items": [
+        "Lasagna sheets",
+        "Grated mozzarella and cheddar",
+        "Butter or oil, to grease the dish"
       ]
     }
   ],
   "method": [
-    "1⃣ Heat oil, add garlic + onions, sauté till fragrant.",
-    "2⃣ Add carrots + mushrooms, cook till water evaporates.",
-    "3⃣ Add chicken kheema, cook till browned.",
-    "4⃣ Stir in tomato puree + water/stock.",
-    "5⃣ Season with salt, pepper, basil, chilli flakes + herbs.",
-    "6⃣ Simmer 15–20 mins till rich + thick.",
+    "Heat oil, add garlic + onions, sauté till fragrant.",
+    "Add carrots + mushrooms, cook till water evaporates.",
+    "Add chicken kheema, cook till browned.",
+    "Stir in tomato puree + water/stock.",
+    "Season with salt, pepper, basil, chilli flakes + herbs.",
+    "Simmer 15–20 mins till rich + thick.",
     "For white sauce: melt butter, whisk in flour, slowly add milk, season + cook till smooth.",
-    "7⃣ Layer in dish: white sauce → lasagna sheets → bolognese → white sauce → repeat.",
-    "8⃣ Top with cheese",
-    "9⃣ Bake at 180°C / 350°F for 30–35 mins till golden + bubbly.",
+    "Layer in dish: white sauce → lasagna sheets → bolognese → white sauce → repeat.",
+    "Top with cheese",
+    "Bake at 180°C / 350°F for 30–35 mins till golden + bubbly.",
     "Let it rest for 10 mins before cutting… then enjoy your cozy masterpiece"
   ],
   "tips": [],
@@ -52,5 +73,46 @@
     "no-macros"
   ],
   "slug": "cozy-chicken-lasagna",
-  "views": 6658
+  "views": 6658,
+  "updated": "2026-12-18",
+  "ingredient_notes": [
+    {
+      "label": "Tomatoes",
+      "text": "Fresh blended tomatoes or a tin or bottle of tomato sauce both work."
+    },
+    {
+      "label": "Herbs",
+      "text": "Dried basil, dried oregano or fresh basil all work in the bolognese."
+    },
+    {
+      "label": "Cheese",
+      "text": "Use a mix: mozzarella for the melt, cheddar for flavour."
+    }
+  ],
+  "serve_with": [
+    "A crisp green salad with a lemony dressing.",
+    "Garlic bread."
+  ],
+  "variations": [
+    "Stir a pinch of nutmeg and a handful of cheese into the white sauce for extra creaminess, as in the optional line."
+  ],
+  "storage": [
+    "Fridge: up to 3 days, covered.",
+    "Reheat slices covered with foil in the oven until hot all the way through, or microwave a slice for 2–3 minutes.",
+    "Freezer: wrap portions well and freeze for up to 2 months. Thaw in the fridge overnight before reheating."
+  ],
+  "faq": [
+    {
+      "q": "Why is my lasagna watery?",
+      "a": "The bolognese needs to simmer until it is thick, 15–20 minutes. Cook the mushrooms until their water has evaporated before adding the mince."
+    },
+    {
+      "q": "Why did it fall apart when I cut it?",
+      "a": "Let it rest for 10 minutes before cutting. The layers set as it cools a little."
+    },
+    {
+      "q": "My white sauce is lumpy.",
+      "a": "Add the milk slowly, a splash at a time, whisking the whole time until smooth."
+    }
+  ]
 }

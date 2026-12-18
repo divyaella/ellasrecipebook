@@ -14,7 +14,7 @@
     "carbs": 25,
     "fat": 21
   },
-  "serves": 2,
+  "serves": 1,
   "time_minutes": 15,
   "ingredients": [
     {
@@ -28,7 +28,10 @@
     }
   ],
   "method": [
-    "Variety: chilli crisp, sesame seeds, feta, blue cheese, burrata cheese is a , jalapenos"
+    "Soft-boil the eggs, about 6–7 minutes in boiling water. Cool them in cold water, then peel.",
+    "Toast the bread.",
+    "Mash the avocado with salt and pepper and spread it over the toast.",
+    "Halve the eggs on top and season. Finish with any of the toppings in the variations below."
   ],
   "tips": [],
   "keywords": [
@@ -66,5 +69,39 @@
   ],
   "needs_review": [],
   "slug": "avocado-egg-toast",
-  "views": 12612
+  "views": 12612,
+  "updated": "2026-12-18",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Bread",
+      "text": "Ella uses Theobroma sourdough, and the macros are worked out with it. Adjust them if your bread is different."
+    },
+    {
+      "label": "Eggs",
+      "text": "Soft-boiled is best, because the yolk turns gooey."
+    }
+  ],
+  "variations": [
+    "Chilli crisp",
+    "Sesame seeds",
+    "Feta or blue cheese",
+    "Burrata, the star pick",
+    "Jalapeños"
+  ],
+  "storage": [
+    "Best eaten straight away. Mash the avocado just before serving so it stays green.",
+    "To prep ahead, boil the eggs and keep them in the fridge."
+  ],
+  "faq": [
+    {
+      "q": "How do I get the yolk gooey?",
+      "a": "Soft-boil for about 6–7 minutes, then cool the eggs straight away in cold water so they stop cooking."
+    },
+    {
+      "q": "My avocado turned brown.",
+      "a": "Mash it just before you serve. A squeeze of lemon helps slow the browning."
+    }
+  ]
 }

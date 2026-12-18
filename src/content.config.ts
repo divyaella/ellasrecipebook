@@ -33,6 +33,14 @@ const recipes = defineCollection({
     caption: z.string(),
     image: z.string().optional(),
     duplicate_of: z.string().optional(),
+    prep_minutes: z.number().nullable().optional(),
+    cook_minutes: z.number().nullable().optional(),
+    updated: z.string().optional(),
+    ingredient_notes: z.array(z.object({ label: z.string(), text: z.string() })).optional(),
+    storage: z.array(z.string()).optional(),
+    variations: z.array(z.string()).optional(),
+    serve_with: z.array(z.string()).optional(),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
   }),
 });
 

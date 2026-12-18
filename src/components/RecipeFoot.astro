@@ -1,0 +1,21 @@
+---
+import { SITE } from '../data/site';
+---
+<section class="foot no-print">
+  <div class="made">
+    <h2>Made this?</h2>
+    <p>Tag <a href={SITE.instagram} rel="noopener">@ellasrecipebook_</a> on Instagram. I'd love to see how it turned out.</p>
+  </div>
+  <div class="author">
+    <img src="/ella.jpg" alt="Ella" width="72" height="72" loading="lazy" />
+    <p><strong>Hi, I'm Ella.</strong> I'm a home cook in Gurgaon. Everyday, flavour-packed recipes, with the protein, calories and what it costs to make. <a href="/about">More about me →</a></p>
+  </div>
+</section>
+<style>
+  .foot { display: grid; gap: 28px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--ink); max-width: 66ch; }
+  .made h2 { font-size: 24px; margin: 0 0 6px; }
+  .made p, .author p { margin: 0; font-size: 16px; }
+  .made a, .author a { color: var(--berry); }
+  .author { display: flex; gap: 16px; align-items: flex-start; }
+  .author img { border-radius: 50%; object-fit: cover; flex: none; width: 72px; height: 72px; }
+</style>

@@ -3,6 +3,9 @@ import { getImage, Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import Base from '../layouts/Base.astro';
 import Photo from './Photo.astro';
+import ScaleToggle from './ScaleToggle.astro';
+import RecipeExtras from './RecipeExtras.astro';
+import RecipeFoot from './RecipeFoot.astro';
 import { SITE, CONFIRMED, type Recipe } from '../data/site';
 import { photoFor } from '../data/images';
 
@@ -115,6 +118,7 @@ const ld = {
       <div class="body" id="recipe">
         <aside class="ing">
           <h2>Ingredients</h2>
+          <ScaleToggle />
           <ul>{s.ingredients.map((it) => <li><label><input type="checkbox" class="no-print" /><span>{it}</span></label></li>)}</ul>
           {cost && (
             <div class="cost">
@@ -136,7 +140,9 @@ const ld = {
             <h3>Tips and swaps</h3>
             <ul>{s.tips.map(([k, v]) => <li><strong>{k}</strong> {v}</li>)}</ul>
           </div>
+          <RecipeExtras r={r} />
           <p class="signoff">You're welcome.</p>
+          <RecipeFoot />
         </div>
       </div>
     </div>

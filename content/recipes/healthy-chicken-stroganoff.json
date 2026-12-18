@@ -15,7 +15,7 @@
     "fat": 13
   },
   "serves": 3,
-  "time_minutes": null,
+  "time_minutes": 30,
   "ingredients": [
     {
       "name": null,
@@ -74,5 +74,58 @@
   ],
   "needs_review": [],
   "slug": "healthy-chicken-stroganoff",
-  "views": 20980
+  "views": 20980,
+  "updated": "2026-12-18",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "ingredient_notes": [
+    {
+      "label": "WC sauce",
+      "text": "That is Worcestershire sauce. Use the same amount."
+    },
+    {
+      "label": "Mustard",
+      "text": "Dijon is stronger than generic yellow mustard, which is why the recipe uses 1 tbsp of Dijon but 2 tbsp of the generic kind."
+    },
+    {
+      "label": "Stock",
+      "text": "Water works if you do not have stock. The sauce will just taste a little lighter."
+    },
+    {
+      "label": "Greek yogurt",
+      "text": "Use thick, plain Greek yogurt, and let it sit out of the fridge for a few minutes before it goes in."
+    },
+    {
+      "label": "Pasta",
+      "text": "45 g of uncooked pasta per serving. Rice works just as well."
+    }
+  ],
+  "serve_with": [
+    "Pasta of any shape, or steamed rice.",
+    "Steamed broccoli or green beans.",
+    "A crisp cucumber and tomato salad with lemon."
+  ],
+  "storage": [
+    "Fridge: up to 3 days in an airtight container.",
+    "Reheat gently on low heat with a splash of water. Do not boil it, as a yogurt sauce can split.",
+    "Freezing is not recommended, as the yogurt sauce can separate when thawed."
+  ],
+  "faq": [
+    {
+      "q": "Why did my sauce split?",
+      "a": "The heat was still on when the yogurt went in, or the yogurt was ice cold. Turn the heat fully off, stir the yogurt in until smooth, and only then go back to a low flame."
+    },
+    {
+      "q": "Why is my sauce watery?",
+      "a": "The mushrooms had not finished releasing their water. Cook them until the pan is dry before the chicken goes in, and simmer a few minutes longer after the yogurt."
+    },
+    {
+      "q": "Can I use chicken thighs?",
+      "a": "Yes. Cook them a couple of minutes longer. The fat will be higher, so the macros change."
+    },
+    {
+      "q": "My chicken came out dry.",
+      "a": "Cut the pieces to an even size and take it off as soon as it is just cooked. It finishes in the sauce."
+    }
+  ]
 }

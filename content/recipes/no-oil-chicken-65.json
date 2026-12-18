@@ -67,5 +67,44 @@
   ],
   "needs_review": [],
   "slug": "no-oil-chicken-65",
-  "views": 5279
+  "views": 5279,
+  "updated": "2026-12-18",
+  "ingredient_notes": [
+    {
+      "label": "Chicken",
+      "text": "Cut it into even, bite-sized pieces so everything cooks at the same time."
+    },
+    {
+      "label": "Rice flour",
+      "text": "This is what gives the coating its crisp without any oil."
+    },
+    {
+      "label": "Curry leaves",
+      "text": "They go into the marinade and again on the tray, so buy a generous bunch."
+    },
+    {
+      "label": "Greek yogurt",
+      "text": "Use thick yogurt. A watery one slides off the chicken."
+    }
+  ],
+  "serve_with": [
+    "Lemon wedges and sliced onion.",
+    "Mint chutney.",
+    "Lemon rice or dal rice, to turn it into a full meal."
+  ],
+  "storage": [
+    "Best eaten hot, straight from the air fryer.",
+    "The marinated raw chicken keeps in the fridge overnight, so you can cook it the next day.",
+    "Leftovers keep in the fridge for up to 2 days. Reheat in the air fryer at 180°C for 2–3 minutes to bring the crisp back."
+  ],
+  "faq": [
+    {
+      "q": "Why is it not crispy?",
+      "a": "Cook the chicken in a single layer without crowding the basket, and do not skip the rice flour."
+    },
+    {
+      "q": "Why is the chicken dry?",
+      "a": "The pieces were too small or cooked too long. Air fry for 3 minutes, flip, then 3–4 more, and check that one piece is just cooked through."
+    }
+  ]
 }
