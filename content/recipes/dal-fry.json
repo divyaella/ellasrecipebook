@@ -1,61 +1,102 @@
 {
-  "id": "CsQ1kIYhtsn",
-  "source_url": "https://www.instagram.com/ellasrecipebook_/reel/CsQ1kIYhtsn/",
-  "posted": "2023-05-15",
-  "likes": 275,
-  "comments": 10,
-  "title": "Dal Fry",
-  "series": null,
-  "episode": null,
-  "intro": "",
-  "macros": {
-    "kcal": 147,
-    "protein": 9,
-    "carbs": 27,
-    "fat": 1
+ "id": "CsQ1kIYhtsn",
+ "source_url": "https://www.instagram.com/ellasrecipebook_/reel/CsQ1kIYhtsn/",
+ "posted": "2023-05-15",
+ "likes": 275,
+ "comments": 10,
+ "title": "Dal Fry",
+ "series": null,
+ "episode": null,
+ "intro": "",
+ "macros": {
+  "kcal": 185,
+  "protein": 10,
+  "carbs": 32,
+  "fat": 3
+ },
+ "serves": 3,
+ "time_minutes": 60,
+ "ingredients": [
+  {
+   "name": "To pressure cook the dal",
+   "items": [
+    "½ cup toor dal (tuvar / arhar dal), or ¼ cup each of toor dal and masoor dal",
+    "2 cups water",
+    "A pinch of turmeric powder"
+   ]
   },
-  "serves": 4,
-  "time_minutes": null,
-  "ingredients": [
-    {
-      "name": null,
-      "items": [
-        "120 grams Masoor Dal, washed then soaked for 30 minutes followed by a 3-4 whistle pressure cook"
-      ]
-    }
-  ],
-  "method": [
-    "Pressure Cook Dal first",
-    "Pressure cook with 1/2 tsp haldi (turmeric powder) + 1 tsp ghee + pinch of hing",
-    "Use the finger method to determine the amount of water - the water level should be as much as the first cut on your finger when dipped in",
-    "Pressure cook for 3 whistles and allow the cooker to release",
-    "Add 1 tbsp ghee/oil for a vegan option to your saucepan",
-    "Add to that 1 large onions, finely chopped along with 1 tbsp ginger-garlic paste eachand 3 green chillies ( 1 finely chopped + 2 sliced in half) along with 1 stick of curry leaves, plucked till soft and the onion goes translucent"
-  ],
-  "tips": [],
-  "keywords": [
-    "i go with 1/2 cup because thick dal FTW always"
-  ],
-  "hashtags": [
-    "dal",
-    "dalrecipe",
-    "indianfood",
-    "vegetarianrecipe",
-    "veganrecipe",
-    "veganfriendly",
-    "vegan",
-    "vegetarianrecipes",
-    "indianfood",
-    "lunchrecipe",
-    "indianlunchrecipe",
-    "dalfry"
-  ],
-  "caption": "Dal Fry Recipe\nthis recipe serves around 4-5 people so can easily be halved for your 2 person household! \nNutrition: \nC: 27 | F: 1 | P: 9\nCalories: 147 per serving \nServes 4\n\nIngredients + Method \nPressure Cook Dal first\n-120 grams Masoor Dal, washed then soaked for 30 minutes followed by a 3-4 whistle pressure cook\n-Pressure cook with 1/2 tsp haldi (turmeric powder) + 1 tsp ghee + pinch of hing\n-use the finger method to determine the amount of water - the water level should be as much as the first cut on your finger when dipped in \n-pressure cook for 3 whistles and allow the cooker to release\n\nFor the Masala:\nadd 1 tbsp ghee/oil for a vegan option to your saucepan \nadd to that 1 large onions, finely chopped along with 1 tbsp ginger-garlic paste eachand 3 green chillies ( 1 finely chopped + 2 sliced in half) along with 1 stick of curry leaves, plucked  till soft and the onion goes translucent \nfollow that up with pinch of hing +1 tsp turmeric powder (haldi) + 1 tsp red chilli powder + 1 tsp coriander powder ( im obsessed with this ingredient and will never not use it) and cook for 5 minutes to allow the masala to bhuno ( basically cook slightly in your onion mix) if you feel your masala sticking to the pot at this point, put in either 2 ice cubes or some water ( eye ball it just enough to get it not stick) \nthen add in 2 large tomatoes, finely chopped - this will complete “deglaze” the pan of the masalas and it will come together. at this point, ideally you dont need to add water but if you actually feel like it is sticking a few tbsp will work. allow it to cook for 10 minutes till the tomatoes are super soft and add in salt, to taste\nadd in your cooked dal along with 1/2 or 1 cup of water depending on how thick or thin you want your dal ( i go with 1/2 cup because thick dal FTW always) \nfollow that up with 1.5 tsp garam masala and cook for 5-10 minutes. once done, add in 1 tbsp kasturi methi  and switch off the heat. \njuice of one lemon, just before you eat the dal | bunch of coriander leaves, chopped\n\n #dal #dalrecipe #indianfood #vegetarianrecipe #veganrecipe #veganfriendly #vegan #vegetarianrecipes #indianfood #lunchrecipe #indianlunchrecipe #dalfry",
-  "tags": [
-    "under-500-kcal",
-    "vegetarian"
-  ],
-  "needs_review": [],
-  "slug": "dal-fry",
-  "views": 11982
+  {
+   "name": "For the fry",
+   "items": [
+    "1 tsp ghee, or oil if vegan",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "1 pinch hing",
+    "1 medium onion, finely chopped",
+    "1½ tbsp ginger garlic paste",
+    "2 green chillies, slit or chopped",
+    "10 to 12 curry leaves",
+    "½ tsp turmeric powder",
+    "1 tsp red chilli powder",
+    "3 tomatoes, finely chopped",
+    "Salt, to taste"
+   ]
+  },
+  {
+   "name": "To finish",
+   "items": [
+    "½ tsp garam masala",
+    "1 tsp kasuri methi",
+    "½ to 1 tsp lemon juice (optional)",
+    "A good handful of coriander leaves, chopped",
+    "A little ghee or butter, to serve (optional)"
+   ]
+  }
+ ],
+ "method": [
+  "Rinse and soak the dal. Rinse the dal in water three or four times. Soak it for 30 minutes, then drain all the water.",
+  "Pressure cook. Put the dal in a pressure cooker with a pinch of turmeric and 2 cups of water. Cook on medium heat for 9 to 10 minutes, around 3 to 4 whistles depending on the dal, until it is completely soft. Let the pressure release.",
+  "Mash. Mash the dal lightly with a whisk or the back of a spoon and keep it aside. It will look a little watery. That's what you want.",
+  "Start the fry. Heat the ghee in another pan. Add the mustard seeds. When you hear them splutter, add the cumin seeds and the hing.",
+  "Cook the onion. Add the onion and sauté, stirring often, until it is translucent or light brown.",
+  "Add the ginger garlic paste. Sauté for a few seconds, until the raw smell is gone. Then add the green chillies and curry leaves and mix well.",
+  "Add the spices. Add the turmeric and red chilli powder and give it a quick stir.",
+  "Cook the tomatoes. Add the tomatoes and cook until they are soft and you can see the ghee coming out at the sides of the masala.",
+  "Add the dal. Pour in the cooked, mashed dal with all its water and mix well. Add salt. I don't add any extra water here, because the dal brings its own and thickens as it cooks. Add a splash only if it looks too thick.",
+  "Simmer. Let it simmer for 4 to 5 minutes, stirring now and then, until it is smooth and medium-thick.",
+  "Finish. Add the garam masala. Crush the kasuri methi between your palms and add it. Simmer for one more minute, then switch off the heat. Stir in the coriander, and the lemon juice if you're using it.",
+  "Serve. Serve hot with a little ghee or butter on top, with steamed rice, jeera rice, roti or naan."
+ ],
+ "tips": [
+  "Keep it thick. Dal fry is not a thin dal. It should be medium to thick. If you make it very thin, you dilute the flavour.",
+  "Don't add water too early. The 2 cups from the pressure cooker are usually enough. Let it simmer first and add more only if you need it.",
+  "Crush the kasuri methi. Rubbing it between your palms before it goes in makes all the difference.",
+  "Vegan? Use oil in place of ghee, and skip the ghee on top.",
+  "Whistles depend on the dal. Masoor cooks faster than toor, so a half-and-half mix may need fewer whistles."
+ ],
+ "keywords": [
+  "i go with 1/2 cup because thick dal FTW always"
+ ],
+ "hashtags": [
+  "dal",
+  "dalrecipe",
+  "indianfood",
+  "vegetarianrecipe",
+  "veganrecipe",
+  "veganfriendly",
+  "vegan",
+  "vegetarianrecipes",
+  "indianfood",
+  "lunchrecipe",
+  "indianlunchrecipe",
+  "dalfry"
+ ],
+ "caption": "Dal Fry Recipe\nthis recipe serves around 4-5 people so can easily be halved for your 2 person household! \nNutrition: \nC: 27 | F: 1 | P: 9\nCalories: 147 per serving \nServes 4\n\nIngredients + Method \nPressure Cook Dal first\n-120 grams Masoor Dal, washed then soaked for 30 minutes followed by a 3-4 whistle pressure cook\n-Pressure cook with 1/2 tsp haldi (turmeric powder) + 1 tsp ghee + pinch of hing\n-use the finger method to determine the amount of water - the water level should be as much as the first cut on your finger when dipped in \n-pressure cook for 3 whistles and allow the cooker to release\n\nFor the Masala:\nadd 1 tbsp ghee/oil for a vegan option to your saucepan \nadd to that 1 large onions, finely chopped along with 1 tbsp ginger-garlic paste eachand 3 green chillies ( 1 finely chopped + 2 sliced in half) along with 1 stick of curry leaves, plucked  till soft and the onion goes translucent \nfollow that up with pinch of hing +1 tsp turmeric powder (haldi) + 1 tsp red chilli powder + 1 tsp coriander powder ( im obsessed with this ingredient and will never not use it) and cook for 5 minutes to allow the masala to bhuno ( basically cook slightly in your onion mix) if you feel your masala sticking to the pot at this point, put in either 2 ice cubes or some water ( eye ball it just enough to get it not stick) \nthen add in 2 large tomatoes, finely chopped - this will complete “deglaze” the pan of the masalas and it will come together. at this point, ideally you dont need to add water but if you actually feel like it is sticking a few tbsp will work. allow it to cook for 10 minutes till the tomatoes are super soft and add in salt, to taste\nadd in your cooked dal along with 1/2 or 1 cup of water depending on how thick or thin you want your dal ( i go with 1/2 cup because thick dal FTW always) \nfollow that up with 1.5 tsp garam masala and cook for 5-10 minutes. once done, add in 1 tbsp kasturi methi  and switch off the heat. \njuice of one lemon, just before you eat the dal | bunch of coriander leaves, chopped\n\n #dal #dalrecipe #indianfood #vegetarianrecipe #veganrecipe #veganfriendly #vegan #vegetarianrecipes #indianfood #lunchrecipe #indianlunchrecipe #dalfry",
+ "tags": [
+  "under-500-kcal",
+  "vegetarian"
+ ],
+ "needs_review": [],
+ "slug": "dal-fry",
+ "views": 11982
 }

@@ -1,0 +1,87 @@
+{
+  "slug": "dal-fry",
+  "recipe": "dal-fry",
+  "title": "Dal Fry: The First Indian Dish I Learned to Cook",
+  "seoTitle": "Dal Fry Recipe (Toor Dal, Pressure Cooker), Step by Step",
+  "description": "Soft toor dal in an onion-tomato masala, finished with kasuri methi and ghee. A step-by-step dal fry recipe, about 185 calories and ₹23 a serve.",
+  "published": "2026-12-18",
+  "serves": 3,
+  "times": [["Soak", "30 min"], ["Cook", "30 min"]],
+  "totalTime": "PT1H",
+  "lede": "Soft dal in an onion-tomato masala, finished with kasuri methi, coriander and a little ghee. Thick, never watery, and best with hot rice.",
+  "macros": { "kcal": 185, "protein": 10, "carbs": 32, "fat": 3 },
+  "macroNote": "For the dal alone, made with toor dal and 1 tsp ghee. Rice and extra ghee on top are not counted.",
+  "cost": { "for_two": 46, "per_serve": 23, "total": 69, "serves": 3, "note": "About ₹23 a serve, or ₹69 for the whole pot of 3, before rice. Costed ingredient by ingredient at Gurgaon prices." },
+  "sections": [
+    {
+      "heading": "I ate dal my whole life. I just never made it.",
+      "paragraphs": [
+        "I have been eating dal most of my life. But I only learned to cook it when I moved to Ahmedabad.",
+        "Until then I had always lived at home, or near my parents or my grandmother, so there was always a home-cooked meal. My parents' homes in Bombay and Pune, my friends' houses. Even when I lived in Bangalore and Manipal, it wasn't much different. Maybe that sounds a little spoiled, or a little unambitious, but I was very blessed to be a home child.",
+        "And when I did cook, I'm a continental cook by nature. Pasta, pizza, Asian to an extent. Indian was never in my repertoire."
+      ]
+    },
+    {
+      "heading": "Then we moved to Ahmedabad",
+      "paragraphs": [
+        "My husband and I didn't live near family there. We had no friends, no people, no community. We had to build it for ourselves.",
+        "I wasn't working at the time, so I thought I'd put some time into starting a recipe page. I didn't truly start building it until three years later, but that's a story for a different day.",
+        "I wanted home-cooked food. So I decided to make my favourite meal of all time at that point: dal fry, rice and bhindi sabzi."
+      ]
+    },
+    {
+      "heading": "The day I learned to cook rice",
+      "pull": "I thought I was the best cook in the world that day.",
+      "pullAfter": 2,
+      "paragraphs": [
+        "The thing is, I had never truly cooked rice before. They said 1 cup rice, 2 cups water, cover it. And I was magically blown away. You take a cup of rice and two cups of water, leave it to cook, and it absorbs so perfectly that you get the most fluffy rice. That was life-changing for me.",
+        "Then I learned dal. Soak the dal, put it in the pressure cooker, make the tadka. I was mind-blown, because I got it all right. I had great blogs to follow.",
+        "Those six months in Ahmedabad are when I really got into making Indian food, a lot more Asian food, and connected with my true happiness, which is and always will be cooking.",
+        "So I hope this recipe helps you make the best dal fry. Because it truly is the best."
+      ]
+    }
+  ],
+  "more": [
+    {
+      "heading": "Which dal to use",
+      "paragraphs": [
+        "I make this with toor dal, which you may know as tuvar or arhar dal. You can also do half toor and half masoor: a quarter cup of each. Masoor cooks faster and makes the dal a little creamier."
+      ]
+    },
+    {
+      "heading": "How to make it a meal",
+      "bullets": [
+        "<strong>Dal rice.</strong> Steamed rice, a ladle of dal and a little ghee on top. My <a href=\"/recipes/lemon-coriander-rice\">lemon coriander rice</a> or a jeera rice works too.",
+        "<strong>A sabzi on the side.</strong> For me it's always bhindi. Try my <a href=\"/recipes/stuffed-bhindi\">stuffed bhindi</a> or <a href=\"/recipes/dahi-bhindi\">dahi bhindi</a>.",
+        "<strong>With roti or naan</strong> if it's not a rice day."
+      ]
+    }
+  ],
+  "ingredientGroups": [
+    { "name": "To pressure cook the dal", "items": ["½ cup toor dal (tuvar / arhar dal), or ¼ cup each of toor dal and masoor dal", "2 cups water", "A pinch of turmeric powder"] },
+    { "name": "For the fry", "items": ["1 tsp ghee, or oil if vegan", "1 tsp mustard seeds", "1 tsp cumin seeds", "1 pinch hing", "1 medium onion, finely chopped", "1½ tbsp ginger garlic paste", "2 green chillies, slit or chopped", "10 to 12 curry leaves", "½ tsp turmeric powder", "1 tsp red chilli powder", "3 tomatoes, finely chopped", "Salt, to taste"] },
+    { "name": "To finish", "items": ["½ tsp garam masala", "1 tsp kasuri methi", "½ to 1 tsp lemon juice (optional)", "A good handful of coriander leaves, chopped", "A little ghee or butter, to serve (optional)"] }
+  ],
+  "ingredients": [],
+  "method": [
+    ["Rinse and soak the dal.", "Rinse the dal in water three or four times. Soak it for 30 minutes, then drain all the water."],
+    ["Pressure cook.", "Put the dal in a pressure cooker with a pinch of turmeric and 2 cups of water. Cook on medium heat for 9 to 10 minutes, around 3 to 4 whistles depending on the dal, until it is completely soft. Let the pressure release."],
+    ["Mash.", "Mash the dal lightly with a whisk or the back of a spoon and keep it aside. It will look a little watery. That's what you want."],
+    ["Start the fry.", "Heat the ghee in another pan. Add the mustard seeds. When you hear them splutter, add the cumin seeds and the hing."],
+    ["Cook the onion.", "Add the onion and sauté, stirring often, until it is translucent or light brown."],
+    ["Add the ginger garlic paste.", "Sauté for a few seconds, until the raw smell is gone. Then add the green chillies and curry leaves and mix well."],
+    ["Add the spices.", "Add the turmeric and red chilli powder and give it a quick stir."],
+    ["Cook the tomatoes.", "Add the tomatoes and cook until they are soft and you can see the ghee coming out at the sides of the masala."],
+    ["Add the dal.", "Pour in the cooked, mashed dal with all its water and mix well. Add salt. I don't add any extra water here, because the dal brings its own and thickens as it cooks. Add a splash only if it looks too thick."],
+    ["Simmer.", "Let it simmer for 4 to 5 minutes, stirring now and then, until it is smooth and medium-thick."],
+    ["Finish.", "Add the garam masala. Crush the kasuri methi between your palms and add it. Simmer for one more minute, then switch off the heat. Stir in the coriander, and the lemon juice if you're using it."],
+    ["Serve.", "Serve hot with a little ghee or butter on top, with steamed rice, jeera rice, roti or naan."]
+  ],
+  "tips": [
+    ["Keep it thick.", "Dal fry is not a thin dal. It should be medium to thick. If you make it very thin, you dilute the flavour."],
+    ["Don't add water too early.", "The 2 cups from the pressure cooker are usually enough. Let it simmer first and add more only if you need it."],
+    ["Crush the kasuri methi.", "Rubbing it between your palms before it goes in makes all the difference."],
+    ["Vegan?", "Use oil in place of ghee, and skip the ghee on top."],
+    ["Whistles depend on the dal.", "Masoor cooks faster than toor, so a half-and-half mix may need fewer whistles."]
+  ]
+}
