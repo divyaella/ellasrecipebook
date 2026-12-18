@@ -57,6 +57,11 @@
       "source": "/stories/chicken-stroganoff",
       "destination": "/recipes/healthy-chicken-stroganoff",
       "permanent": true
+    },
+    {
+      "source": "/recipes/dal-fry-2023-03-18",
+      "destination": "/recipes/dal-fry",
+      "permanent": true
     }
   ]
 }

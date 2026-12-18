@@ -36,7 +36,7 @@
     {
       "heading": "I ate dal my whole life. I just never made it.",
       "paragraphs": [
-        "I have been eating dal most of my life. But I only learned to cook it when I moved to Ahmedabad.",
+        "I have been eating dal most of my life. But I only learned to cook it in 2021, when I moved to Ahmedabad.",
         "Until then I had always lived at home, or near my parents or my grandmother, so there was always a home-cooked meal. My parents' homes in Bombay and Pune, my friends' houses. Even when I lived in Bangalore and Manipal, it wasn't much different. Maybe that sounds a little spoiled, or a little unambitious, but I was very blessed to be a home child.",
         "And when I did cook, I'm a continental cook by nature. Pasta, pizza, Asian to an extent. Indian was never in my repertoire."
       ]
@@ -183,5 +183,6 @@
       "Making it vegan?",
       "Use oil in place of the ghee, and leave the ghee off the top."
     ]
-  ]
+  ],
+  "hero": "dal-fry-hero"
 }
