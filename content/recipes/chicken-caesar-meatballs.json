@@ -96,5 +96,46 @@
     "intro-truncated"
   ],
   "slug": "chicken-caesar-meatballs",
-  "views": 7582
+  "views": 7582,
+  "updated": "2026-12-18",
+  "ingredient_notes": [
+    {
+      "label": "Chicken mince",
+      "text": "Do not overmix it. Mixing just until combined keeps the meatballs tender and juicy."
+    },
+    {
+      "label": "Parmesan",
+      "text": "It goes in the meatballs (2 tbsp), in the dressing (20 g) and on top to finish."
+    },
+    {
+      "label": "Caesar dressing",
+      "text": "This is the Greek yogurt dressing you whisk up in the recipe, so there is no bottled dressing to buy."
+    },
+    {
+      "label": "Romaine",
+      "text": "300 g for 3 servings, which is 100 g of salad per person."
+    }
+  ],
+  "variations": [
+    "Add a little spice to the meatball mix if you want a kick."
+  ],
+  "storage": [
+    "The cooked meatballs keep well in the fridge for up to 3 days.",
+    "Keep the dressing in a separate container, and toss the salad just before serving so the romaine stays crisp.",
+    "Reheat the meatballs for a few minutes in the air fryer."
+  ],
+  "faq": [
+    {
+      "q": "Why are my meatballs tough?",
+      "a": "The mince was overmixed. Mix only until everything is combined."
+    },
+    {
+      "q": "Are they cooked through?",
+      "a": "Air fry at 180°C for 12 to 14 minutes, flipping once at 6 minutes. Bigger meatballs need the full 14 minutes, so shape them roughly the same size."
+    },
+    {
+      "q": "My dressing is too thick.",
+      "a": "Add water a little at a time until it is thin enough to pour over the salad."
+    }
+  ]
 }
