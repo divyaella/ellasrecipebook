@@ -1,5 +1,5 @@
 {
-"synced_at": "19 Dec 2026, 09:49 IST",
+"synced_at": "19 Dec 2026, 09:51 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -18252,9 +18252,9 @@
 "healthy-chicken-stroganoff": {
 "title": "Healthy Chicken Stroganoff",
 "serves": 4.0,
-"total": 631.5,
-"per_serve": 158.0,
-"for_two": 316.0,
+"total": 667.07,
+"per_serve": 167.0,
+"for_two": 334.0,
 "status": "Fully costed",
 "n_lines": 12,
 "costed": 12,
@@ -18264,13 +18264,13 @@
 {
 "group": null,
 "ingredient": "Chicken Breast Boneless",
-"amount": 450.0,
+"amount": 500.0,
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 320.14,
-"shown_as": "450 g Chicken Breast Boneless, cut into pieces, sizes as per your preference",
-"written": "450 grams chicken breast, cut into pieces, sizes as per your preference",
+"cost": 355.71,
+"shown_as": "500 g Chicken Breast Boneless, cut into pieces, sizes as per your preference",
+"written": "500 grams chicken breast, cut into pieces, sizes as per your preference",
 "product": "TWM Tender Boneless Chicken Breast Fillet · 350 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 350.0,

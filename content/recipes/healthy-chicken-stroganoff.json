@@ -9,8 +9,8 @@
   "episode": null,
   "intro": "",
   "macros": {
-    "kcal": 365,
-    "protein": 39,
+    "kcal": 380,
+    "protein": 42,
     "carbs": 37,
     "fat": 5
   },
@@ -20,7 +20,7 @@
     {
       "name": null,
       "items": [
-        "450 grams chicken breast, cut into pieces, sizes as per your preference",
+        "500 grams chicken breast, cut into pieces, sizes as per your preference",
         "1/2 tsp salt",
         "1 tsp black pepper",
         "1 tsp olive oil",
