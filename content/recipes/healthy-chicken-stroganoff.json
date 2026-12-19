@@ -9,12 +9,12 @@
   "episode": null,
   "intro": "",
   "macros": {
-    "kcal": 390,
-    "protein": 54,
-    "carbs": 13,
-    "fat": 13
+    "kcal": 365,
+    "protein": 39,
+    "carbs": 37,
+    "fat": 5
   },
-  "serves": 3,
+  "serves": 4,
   "time_minutes": 30,
   "ingredients": [
     {
@@ -32,7 +32,7 @@
         "1 cups vegetable OR chicken stock, use water if you dont have",
         "1 cup Greek yogurt (I use Milky Mist Skyr)",
         "150 grams pasta, any works here or you can serve with steamed rice",
-        "50 grams of uncooked pasta per serving"
+        "About 37 grams of uncooked pasta per serving"
       ]
     }
   ],
@@ -98,7 +98,7 @@
     },
     {
       "label": "Pasta",
-      "text": "50 g of uncooked pasta per serving. Rice works just as well."
+      "text": "About 37 g of uncooked pasta per serving (150 g for the pan). Rice works just as well."
     }
   ],
   "serve_with": [

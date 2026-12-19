@@ -3,16 +3,16 @@
   "recipe": "healthy-chicken-stroganoff",
   "title": "Chicken Stroganoff, and the Story Behind It",
   "seoTitle": "Healthy Chicken Stroganoff (and the 150-Year-Old Story Behind It)",
-  "description": "Creamy chicken stroganoff made with Greek yogurt instead of cream. About 305 calories and 42g protein a serve, one pan. Plus where stroganoff really comes from.",
+  "description": "Creamy chicken stroganoff made with Greek yogurt instead of cream. About 230 calories and 34g protein a serve before pasta, one pan. Plus where stroganoff really comes from.",
   "published": "2026-12-15",
-  "serves": 3,
+  "serves": 4,
   "macros": {
-    "kcal": 305,
-    "protein": 42,
-    "carbs": 14,
-    "fat": 8
+    "kcal": 230,
+    "protein": 34,
+    "carbs": 10,
+    "fat": 5
   },
-  "macroNote": "Before pasta. With 50g of regular pasta it is about 485 calories and 48g protein.",
+  "macroNote": "Before pasta. With about 37g of regular pasta each (150g for the pan), it is about 365 calories and 39g protein.",
   "sections": [
     {
       "heading": "Growing up between dal and spätzle",
