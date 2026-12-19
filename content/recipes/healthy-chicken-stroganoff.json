@@ -23,15 +23,16 @@
         "450 grams chicken breast, cut into pieces, sizes as per your preference",
         "1/2 tsp salt",
         "1 tsp black pepper",
-        "1 tsp garlic oil OR 1 tsp oil with 2 tsp minced garlic",
+        "1 tsp olive oil",
+        "2 tbsp minced garlic",
         "1 onion, finely sliced",
-        "1 packet button mushroom",
+        "200g button mushrooms",
         "2 tbsp WC Sauce",
         "1 tbsp dijon mustard OR 2 tbsp if using that generic mustard",
         "1 cups vegetable OR chicken stock, use water if you dont have",
-        "1 cup greek yogurt",
-        "160 grams pasta, any works here or you can serve with steamed rice",
-        "45 grams of uncooked pasta per serving"
+        "1 cup Greek yogurt (I use Milky Mist Skyr)",
+        "150 grams pasta, any works here or you can serve with steamed rice",
+        "50 grams of uncooked pasta per serving"
       ]
     }
   ],
@@ -97,7 +98,7 @@
     },
     {
       "label": "Pasta",
-      "text": "45 g of uncooked pasta per serving. Rice works just as well."
+      "text": "50 g of uncooked pasta per serving. Rice works just as well."
     }
   ],
   "serve_with": [

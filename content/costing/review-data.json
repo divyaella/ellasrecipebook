@@ -1,5 +1,5 @@
 {
-"synced_at": "18 Dec 2026, 15:00 IST",
+"synced_at": "19 Dec 2026, 09:46 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -3152,9 +3152,9 @@
 "basil-chicken-mince-pad-krapow": {
 "title": "Basil Chicken Mince | Pad Krapow",
 "serves": 3.0,
-"total": 422.33,
-"per_serve": 141.0,
-"for_two": 282.0,
+"total": 425.66,
+"per_serve": 142.0,
+"for_two": 284.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -3264,14 +3264,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced and cooked",
 "written": "200 grams button mushroom, sliced and cooked",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -3976,9 +3976,9 @@
 "bokchoy-soup": {
 "title": "Bokchoy Soup",
 "serves": 3.0,
-"total": 226.73,
+"total": 227.57,
 "per_serve": 76.0,
-"for_two": 151.0,
+"for_two": 152.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -4040,14 +4040,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 12.22,
+"cost": 13.06,
 "shown_as": "50 g Mushrooms, sliced",
 "written": "50 grams button mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -6636,9 +6636,9 @@
 "chicken-bolognese-with-fettuccine": {
 "title": "Chicken Bolognese with Fettuccine",
 "serves": 3.0,
-"total": 503.2,
-"per_serve": 168.0,
-"for_two": 335.0,
+"total": 506.53,
+"per_serve": 169.0,
+"for_two": 338.0,
 "status": "Fully costed",
 "n_lines": 18,
 "costed": 18,
@@ -6748,14 +6748,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "200 g button mushrooms",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -7288,9 +7288,9 @@
 "chicken-caesar-pasta-salad": {
 "title": "Chicken Caesar Pasta Salad",
 "serves": 2.0,
-"total": 676.93,
-"per_serve": 338.0,
-"for_two": 677.0,
+"total": 680.45,
+"per_serve": 340.0,
+"for_two": 680.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -7336,14 +7336,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 27.04,
+"cost": 30.56,
 "shown_as": "80 g Penne, uncooked",
 "written": "80 grams pasta, uncooked",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 },
 {
 "group": null,
@@ -8844,9 +8844,9 @@
 "chicken-steak-in-creamy-mushroom-sauce": {
 "title": "Chicken Steak in Creamy Mushroom Sauce",
 "serves": 3.0,
-"total": 507.99,
-"per_serve": 169.0,
-"for_two": 339.0,
+"total": 512.99,
+"per_serve": 171.0,
+"for_two": 342.0,
 "status": "Fully costed",
 "n_lines": 20,
 "costed": 20,
@@ -8972,14 +8972,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200g button mushrooms, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": "Creamy Mushroom Sauce",
@@ -8988,14 +8988,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 24.44,
+"cost": 26.11,
 "shown_as": "100 g Mushrooms, sliced - not necessary can use normal button also",
 "written": "100g cremini mushrooms, sliced - not necessary can use normal button also",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": "Creamy Mushroom Sauce",
@@ -10378,9 +10378,9 @@
 "chilli-oil-mushroom-nooodles": {
 "title": "Chilli Oil Mushroom Nooodles",
 "serves": 2.0,
-"total": 176.52,
-"per_serve": 88.0,
-"for_two": 177.0,
+"total": 179.85,
+"per_serve": 90.0,
+"for_two": 180.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
@@ -10458,14 +10458,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "200 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -11820,9 +11820,9 @@
 "cozy-chicken-lasagna": {
 "title": "Cozy Chicken Lasagna",
 "serves": 3.0,
-"total": 416.46,
-"per_serve": 139.0,
-"for_two": 278.0,
+"total": 419.79,
+"per_serve": 140.0,
+"for_two": 280.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
@@ -11852,14 +11852,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, chopped",
 "written": "200g button mushrooms, chopped",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -12136,9 +12136,9 @@
 "creamy-garlic-mushroom-pasta": {
 "title": "Creamy Garlic Mushroom Pasta",
 "serves": 2.0,
-"total": 533.14,
-"per_serve": 267.0,
-"for_two": 533.0,
+"total": 536.47,
+"per_serve": 268.0,
+"for_two": 536.0,
 "status": "Fully costed",
 "n_lines": 11,
 "costed": 11,
@@ -12168,14 +12168,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200g button mushrooms, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -12326,9 +12326,9 @@
 "creamy-mushroom-spinach-frittata": {
 "title": "Creamy Mushroom & Spinach Frittata",
 "serves": 2.0,
-"total": 135.97,
-"per_serve": 68.0,
-"for_two": 136.0,
+"total": 137.64,
+"per_serve": 69.0,
+"for_two": 138.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -12342,14 +12342,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 24.44,
+"cost": 26.11,
 "shown_as": "100 g Mushrooms",
 "written": "100 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -12548,9 +12548,9 @@
 "creamy-mushroom-eggs": {
 "title": "Creamy Mushroom Eggs",
 "serves": 2.0,
-"total": 162.12,
-"per_serve": 81.0,
-"for_two": 162.0,
+"total": 165.45,
+"per_serve": 83.0,
+"for_two": 165.0,
 "status": "Fully costed",
 "n_lines": 12,
 "costed": 12,
@@ -12564,14 +12564,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "200 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -12754,9 +12754,9 @@
 "creamy-mushroom-pasta": {
 "title": "Creamy Mushroom Pasta",
 "serves": 2.0,
-"total": 179.62,
-"per_serve": 90.0,
-"for_two": 180.0,
+"total": 187.35,
+"per_serve": 94.0,
+"for_two": 187.0,
 "status": "Fully costed",
 "n_lines": 11,
 "costed": 11,
@@ -12818,14 +12818,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams button mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -12930,14 +12930,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 33.8,
+"cost": 38.2,
 "shown_as": "100 g Penne",
 "written": "100 grams pasta of choice",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 }
 ]
 },
@@ -15132,9 +15132,9 @@
 "desi-mushroom-kheema-spread": {
 "title": "Desi Mushroom Kheema Spread",
 "serves": 5.0,
-"total": 210.67,
-"per_serve": 42.0,
-"for_two": 84.0,
+"total": 214.84,
+"per_serve": 43.0,
+"for_two": 86.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -15228,14 +15228,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 61.11,
+"cost": 65.28,
 "shown_as": "250 g Mushrooms",
 "written": "250 grams mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": "for the desi mushroom kheema,",
@@ -16020,9 +16020,9 @@
 "easy-chicken-red-thai-curry-meal-box": {
 "title": "Easy Chicken Red Thai Curry Meal Box",
 "serves": 3.0,
-"total": 625.57,
-"per_serve": 209.0,
-"for_two": 417.0,
+"total": 628.9,
+"per_serve": 210.0,
+"for_two": 419.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -16148,14 +16148,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams mushrooms, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -16242,9 +16242,9 @@
 "egg-fried-rice": {
 "title": "Egg Fried Rice",
 "serves": 2.0,
-"total": 147.0,
-"per_serve": 74.0,
-"for_two": 147.0,
+"total": 150.33,
+"per_serve": 75.0,
+"for_two": 150.0,
 "status": "Fully costed",
 "n_lines": 12,
 "costed": 12,
@@ -16338,14 +16338,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams button mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -16890,9 +16890,9 @@
 "five-chilli-oil-rice-noodles-vegetable-stir-fry": {
 "title": "Five Chilli Oil Rice Noodles & Vegetable Stir Fry",
 "serves": 3.0,
-"total": 137.98,
-"per_serve": 46.0,
-"for_two": 92.0,
+"total": 141.31,
+"per_serve": 47.0,
+"for_two": 94.0,
 "status": "Fully costed",
 "n_lines": 6,
 "costed": 6,
@@ -16938,14 +16938,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -18252,12 +18252,12 @@
 "healthy-chicken-stroganoff": {
 "title": "Healthy Chicken Stroganoff",
 "serves": 3.0,
-"total": 613.79,
-"per_serve": 205.0,
-"for_two": 409.0,
+"total": 631.5,
+"per_serve": 211.0,
+"for_two": 421.0,
 "status": "Fully costed",
-"n_lines": 11,
-"costed": 11,
+"n_lines": 12,
+"costed": 12,
 "need_price": 0,
 "no_amount": 0,
 "lines": [
@@ -18311,16 +18311,16 @@
 },
 {
 "group": null,
-"ingredient": "Garlic Infused Olive Oil",
+"ingredient": "Extra Virgin Olive Oil",
 "amount": 1.0,
 "unit": "tsp",
 "needed": "Yes",
 "status": "OK",
 "cost": 5.98,
-"shown_as": "1 tsp Garlic Infused Olive Oil",
-"written": "1 tsp garlic oil OR 1 tsp oil with 2 tsp minced garlic",
-"product": null,
-"priced": "Priced as EVOO (Del Monte 250 ml), Blinkit, 2 Dec 2026",
+"shown_as": "1 tsp Extra Virgin Olive Oil",
+"written": "1 tsp olive oil",
+"product": "Del Monte Extra Virgin Olive Oil · 250 ml",
+"priced": "Blinkit, 2 Dec 2026",
 "pack": 250.0,
 "pack_unit": "ml",
 "pack_price": 299.0
@@ -18344,18 +18344,18 @@
 {
 "group": null,
 "ingredient": "Mushrooms",
-"amount": 1.0,
-"unit": "packet",
+"amount": 200.0,
+"unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 44.0,
-"shown_as": "1 packet Mushrooms",
-"written": "1 packet button mushroom",
+"cost": 52.22,
+"shown_as": "200 g Mushrooms",
+"written": "200g button mushrooms",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -18407,60 +18407,60 @@
 },
 {
 "group": null,
-"ingredient": "Greek Yogurt",
+"ingredient": "Skyr (Plain)",
 "amount": 1.0,
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 116.46,
-"shown_as": "1 cup Greek Yogurt",
-"written": "1 cup greek yogurt",
-"product": "Milky Mist Plain Greek Yogurt · 225 g",
+"cost": 116.54,
+"shown_as": "1 cup Skyr (Plain)",
+"written": "1 cup Greek yogurt (Milky Mist Skyr)",
+"product": "Milky Mist SKYR High Protein Yogurt · 700 g",
 "priced": "Blinkit, 2 Dec 2026",
-"pack": 225.0,
+"pack": 700.0,
 "pack_unit": "g",
-"pack_price": 106.0
+"pack_price": 330.0
 },
 {
 "group": null,
 "ingredient": "Penne",
-"amount": 160.0,
+"amount": 150.0,
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 54.08,
-"shown_as": "160 g Penne, any works here or you can serve with steamed rice",
-"written": "160 grams pasta, any works here or you can serve with steamed rice",
+"cost": 57.3,
+"shown_as": "150 g Penne, any works here or you can serve with steamed rice",
+"written": "150 grams pasta, any works here or you can serve with steamed rice",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 },
 {
 "group": null,
-"ingredient": "Penne",
-"amount": 45.0,
-"unit": "g",
-"needed": "No",
+"ingredient": "Garlic",
+"amount": 2.0,
+"unit": "tbsp",
+"needed": "Yes",
 "status": "OK",
-"cost": 15.21,
-"shown_as": "45 g Penne",
-"written": "45 grams of uncooked pasta per serving",
-"product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
+"cost": 6.19,
+"shown_as": "2 tbsp Garlic, minced",
+"written": "2 tbsp minced garlic",
+"product": "Garlic (Lehsun) · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
-"pack": 500.0,
+"pack": 200.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 75.0
 }
 ]
 },
 "healthy-creamy-chicken-kheema-pav-high-protein": {
 "title": "Healthy Creamy Chicken Kheema Pav | High Protein",
 "serves": 3.0,
-"total": 507.19,
-"per_serve": 169.0,
-"for_two": 338.0,
+"total": 510.52,
+"per_serve": 170.0,
+"for_two": 340.0,
 "status": "Fully costed",
 "n_lines": 22,
 "costed": 22,
@@ -18490,14 +18490,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, finely chopped",
 "written": "200g mushrooms, finely chopped",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -18934,9 +18934,9 @@
 "high-protein-chilli-garlic-paneer-mushrooms": {
 "title": "High Protein Chilli Garlic Paneer & Mushrooms",
 "serves": 2.0,
-"total": 280.85,
-"per_serve": 140.0,
-"for_two": 281.0,
+"total": 284.18,
+"per_serve": 142.0,
+"for_two": 284.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -19030,14 +19030,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, quartered",
 "written": "200 grams button mushroom, quartered",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -21434,9 +21434,9 @@
 "korean-rice-noodles": {
 "title": "Korean Rice Noodles",
 "serves": 3.0,
-"total": 498.25,
-"per_serve": 166.0,
-"for_two": 332.0,
+"total": 501.58,
+"per_serve": 167.0,
+"for_two": 334.0,
 "status": "Fully costed",
 "n_lines": 12,
 "costed": 12,
@@ -21498,14 +21498,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "200 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -21942,9 +21942,9 @@
 "lazy-girl-pasta-salad": {
 "title": "Lazy Girl Pasta Salad",
 "serves": 3.0,
-"total": 356.5,
-"per_serve": 119.0,
-"for_two": 238.0,
+"total": 369.18,
+"per_serve": 123.0,
+"for_two": 246.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -21958,14 +21958,14 @@
 "unit": "cup",
 "needed": "Yes",
 "status": "OK",
-"cost": 97.34,
+"cost": 110.02,
 "shown_as": "2 cup Penne, cooked",
 "written": "2 cups dry pasta, cooked",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 },
 {
 "group": null,
@@ -22132,9 +22132,9 @@
 "leftover-pasta": {
 "title": "Leftover Pasta",
 "serves": 1.0,
-"total": 152.85,
-"per_serve": 153.0,
-"for_two": 306.0,
+"total": 153.95,
+"per_serve": 154.0,
+"for_two": 308.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -22148,14 +22148,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 8.45,
+"cost": 9.55,
 "shown_as": "25 g Penne, cooked",
 "written": "20-30 grams cooked pasta",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 },
 {
 "group": null,
@@ -22464,9 +22464,9 @@
 "loaded-instant-ramen": {
 "title": "Loaded Instant Ramen",
 "serves": 1.0,
-"total": 64.31,
-"per_serve": 64.0,
-"for_two": 129.0,
+"total": 65.98,
+"per_serve": 66.0,
+"for_two": 132.0,
 "status": "Fully costed",
 "n_lines": 7,
 "costed": 7,
@@ -22544,14 +22544,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 24.44,
+"cost": 26.11,
 "shown_as": "100 g Mushrooms, sliced",
 "written": "100 grams button mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -23410,9 +23410,9 @@
 "mexican-style-beans-paneer": {
 "title": "Mexican Style Beans + Paneer",
 "serves": 3.0,
-"total": 185.22,
-"per_serve": 62.0,
-"for_two": 123.0,
+"total": 188.55,
+"per_serve": 63.0,
+"for_two": 126.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -23490,14 +23490,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams mushrooms, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -24456,9 +24456,9 @@
 "mushroom-cheese-chilli-omlette": {
 "title": "Mushroom & Cheese Chilli Omlette",
 "serves": 1.0,
-"total": 60.69,
+"total": 61.35,
 "per_serve": 61.0,
-"for_two": 121.0,
+"for_two": 123.0,
 "status": "Fully costed",
 "n_lines": 7,
 "costed": 7,
@@ -24520,14 +24520,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 9.78,
+"cost": 10.44,
 "shown_as": "40 g Mushrooms",
 "written": "40 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -24582,9 +24582,9 @@
 "mushroom-spinach-omlette": {
 "title": "Mushroom & Spinach Omlette",
 "serves": 1.0,
-"total": 69.7,
+"total": 70.36,
 "per_serve": 70.0,
-"for_two": 139.0,
+"for_two": 141.0,
 "status": "Fully costed",
 "n_lines": 6,
 "costed": 6,
@@ -24630,14 +24630,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 9.78,
+"cost": 10.44,
 "shown_as": "40 g Mushrooms",
 "written": "40 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -25170,9 +25170,9 @@
 "no-oil-chicken-lettuce-cups": {
 "title": "No Oil Chicken Lettuce Cups",
 "serves": 2.0,
-"total": 467.03,
-"per_serve": 234.0,
-"for_two": 467.0,
+"total": 470.36,
+"per_serve": 235.0,
+"for_two": 470.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -25234,14 +25234,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "200 grams button mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -27552,9 +27552,9 @@
 "one-pan-chicken-lasagna": {
 "title": "One Pan Chicken Lasagna",
 "serves": 3.0,
-"total": 551.32,
-"per_serve": 184.0,
-"for_two": 368.0,
+"total": 554.65,
+"per_serve": 185.0,
+"for_two": 370.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -27664,14 +27664,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams button mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -30264,9 +30264,9 @@
 "pasta-bolognese": {
 "title": "Pasta Bolognese",
 "serves": 4.0,
-"total": 491.17,
-"per_serve": 123.0,
-"for_two": 246.0,
+"total": 501.54,
+"per_serve": 125.0,
+"for_two": 251.0,
 "status": "Fully costed",
 "n_lines": 17,
 "costed": 17,
@@ -30376,14 +30376,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "1 box / 200 grams buttom mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -30520,14 +30520,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 54.08,
+"cost": 61.12,
 "shown_as": "160 g Penne",
 "written": "160 grams pasta of choice",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 },
 {
 "group": null,
@@ -31104,9 +31104,9 @@
 "quick-easy-pasta": {
 "title": "Quick & Easy Pasta",
 "serves": 1.0,
-"total": 152.85,
-"per_serve": 153.0,
-"for_two": 306.0,
+"total": 153.95,
+"per_serve": 154.0,
+"for_two": 308.0,
 "status": "Fully costed",
 "n_lines": 8,
 "costed": 8,
@@ -31120,14 +31120,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 8.45,
+"cost": 9.55,
 "shown_as": "25 g Penne, cooked",
 "written": "20-30 grams cooked pasta",
 "product": "Borges Penne Rigate Durum Wheat Pasta · 500 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 500.0,
 "pack_unit": "g",
-"pack_price": 169.0
+"pack_price": 191.0
 },
 {
 "group": null,
@@ -31798,9 +31798,9 @@
 "spaghetti-bolognese": {
 "title": "Spaghetti Bolognese",
 "serves": 3.0,
-"total": 484.41,
-"per_serve": 161.0,
-"for_two": 323.0,
+"total": 487.74,
+"per_serve": 163.0,
+"for_two": 325.0,
 "status": "Fully costed",
 "n_lines": 17,
 "costed": 17,
@@ -31910,14 +31910,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms",
 "written": "1 box / 200 grams buttom mushroom",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -33096,9 +33096,9 @@
 "stuffed-chicken-with-garlicky-mushrooms-spinach": {
 "title": "Stuffed Chicken with Garlicky Mushrooms & Spinach",
 "serves": 3.0,
-"total": 536.68,
-"per_serve": 179.0,
-"for_two": 358.0,
+"total": 540.01,
+"per_serve": 180.0,
+"for_two": 360.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -33160,14 +33160,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, sliced",
 "written": "200 grams button mushroom, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -33396,9 +33396,9 @@
 "sweet-sour-paneer": {
 "title": "Sweet & Sour Paneer",
 "serves": 2.0,
-"total": 246.8,
-"per_serve": 123.0,
-"for_two": 247.0,
+"total": 248.47,
+"per_serve": 124.0,
+"for_two": 248.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -33476,14 +33476,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 24.44,
+"cost": 26.11,
 "shown_as": "100 g Mushrooms, sliced",
 "written": "100g mushrooms, sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": null,
@@ -33888,9 +33888,9 @@
 "thai-chicken-meatballs-with-red-curry-coconut-sauce": {
 "title": "Thai Chicken Meatballs with Red Curry Coconut Sauce",
 "serves": 3.0,
-"total": 607.03,
-"per_serve": 202.0,
-"for_two": 405.0,
+"total": 610.36,
+"per_serve": 203.0,
+"for_two": 407.0,
 "status": "Fully costed",
 "n_lines": 18,
 "costed": 18,
@@ -34128,14 +34128,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 48.89,
+"cost": 52.22,
 "shown_as": "200 g Mushrooms, thinly sliced",
 "written": "200 grams button mushroom, thinly sliced",
 "product": "Button Mushroom · 180 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 180.0,
 "pack_unit": "g",
-"pack_price": 44.0
+"pack_price": 47.0
 },
 {
 "group": "For the Thai Meatballs",
