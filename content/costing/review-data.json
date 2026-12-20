@@ -1,5 +1,5 @@
 {
-"synced_at": "19 Dec 2026, 09:57 IST",
+"synced_at": "20 Dec 2026, 20:36 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -10378,9 +10378,9 @@
 "chilli-oil-mushroom-nooodles": {
 "title": "Chilli Oil Mushroom Nooodles",
 "serves": 2.0,
-"total": 179.85,
-"per_serve": 90.0,
-"for_two": 180.0,
+"total": 242.85,
+"per_serve": 121.0,
+"for_two": 243.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
@@ -10522,14 +10522,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 71.25,
+"cost": 134.25,
 "shown_as": "150 g Paneer, you can replace with tofu or chicken macros as mentioned for both",
 "written": "150 grams paneer, you can replace with tofu or chicken ( if using chicken, add 100 grams per person for a great protein boost) macros as mentioned for both",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 }
 ]
 },
@@ -23076,9 +23076,9 @@
 "matar-paneer": {
 "title": "Matar Paneer",
 "serves": 4.0,
-"total": 195.39,
-"per_serve": 49.0,
-"for_two": 98.0,
+"total": 289.89,
+"per_serve": 72.0,
+"for_two": 145.0,
 "status": "Fully costed",
 "n_lines": 20,
 "costed": 20,
@@ -23348,14 +23348,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 106.88,
+"cost": 201.38,
 "shown_as": "225 g Paneer, cubed",
 "written": "200 - 250 grams paneer, cubed",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": "Masala Paste",
@@ -23410,9 +23410,9 @@
 "mexican-style-beans-paneer": {
 "title": "Mexican Style Beans + Paneer",
 "serves": 3.0,
-"total": 188.55,
-"per_serve": 63.0,
-"for_two": 126.0,
+"total": 251.55,
+"per_serve": 84.0,
+"for_two": 168.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -23522,14 +23522,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 71.25,
+"cost": 134.25,
 "shown_as": "150 g Paneer, small cubes / tofu can be used to make it vegan / shredded chicken for better protein macros",
 "written": "150 grams paneer, small cubes / tofu can be used to make it vegan / shredded chicken for better protein macros",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": "Powders",
@@ -26314,9 +26314,9 @@
 "no-oil-paneer-tikka-quinoa-salad": {
 "title": "No Oil Paneer Tikka Quinoa Salad",
 "serves": 3.0,
-"total": 254.82,
-"per_serve": 85.0,
-"for_two": 170.0,
+"total": 338.82,
+"per_serve": 113.0,
+"for_two": 226.0,
 "status": "Fully costed",
 "n_lines": 20,
 "costed": 20,
@@ -26330,14 +26330,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, can be subbed with paneer or chicken too",
 "written": "200 grams paneer, can be subbed with paneer or chicken too",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -26696,9 +26696,9 @@
 "no-oil-paneer-tikka-sliders": {
 "title": "No Oil Paneer Tikka Sliders",
 "serves": 2.0,
-"total": 178.81,
-"per_serve": 89.0,
-"for_two": 179.0,
+"total": 262.81,
+"per_serve": 131.0,
+"for_two": 263.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -26728,14 +26728,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, cut into 8 pieces",
 "written": "200 grams paneer, cut into 8 pieces",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -28948,9 +28948,9 @@
 "paneer-bhurji": {
 "title": "Paneer Bhurji",
 "serves": 3.0,
-"total": 114.78,
-"per_serve": 38.0,
-"for_two": 77.0,
+"total": 198.78,
+"per_serve": 66.0,
+"for_two": 133.0,
 "status": "Fully costed",
 "n_lines": 6,
 "costed": 6,
@@ -28964,14 +28964,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, grated",
 "written": "200 grams paneer, grated",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -29058,9 +29058,9 @@
 "paneer-paratha": {
 "title": "Paneer Paratha",
 "serves": 4.0,
-"total": 106.51,
-"per_serve": 27.0,
-"for_two": 53.0,
+"total": 190.51,
+"per_serve": 48.0,
+"for_two": 95.0,
 "status": "Fully costed",
 "n_lines": 5,
 "costed": 5,
@@ -29074,14 +29074,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, grated",
 "written": "200 grams low fat paneer, grated",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -29168,9 +29168,9 @@
 "paneer-roll": {
 "title": "Paneer Roll",
 "serves": 4.0,
-"total": 177.46,
-"per_serve": 44.0,
-"for_two": 89.0,
+"total": 261.46,
+"per_serve": 65.0,
+"for_two": 131.0,
 "status": "Fully costed",
 "n_lines": 18,
 "costed": 18,
@@ -29184,14 +29184,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, cubed",
 "written": "200 grams paneer, cubed",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -29470,9 +29470,9 @@
 "paneer-stir-fry": {
 "title": "Paneer Stir Fry",
 "serves": 2.0,
-"total": 129.48,
-"per_serve": 65.0,
-"for_two": 129.0,
+"total": 213.48,
+"per_serve": 107.0,
+"for_two": 213.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -29486,14 +29486,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, sliced",
 "written": "200 grams paneer, sliced",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -29708,9 +29708,9 @@
 "paneer-tikka-open-toastie": {
 "title": "Paneer Tikka Open Toastie",
 "serves": 4.0,
-"total": 231.48,
-"per_serve": 58.0,
-"for_two": 116.0,
+"total": 315.48,
+"per_serve": 79.0,
+"for_two": 158.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -29724,14 +29724,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, can be subbed with tofu or chicken too",
 "written": "200 grams paneer, can be subbed with tofu or chicken too",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -29962,9 +29962,9 @@
 "paneer-tikka-salad": {
 "title": "Paneer Tikka Salad",
 "serves": 1.0,
-"total": 180.83,
-"per_serve": 181.0,
-"for_two": 362.0,
+"total": 231.23,
+"per_serve": 231.0,
+"for_two": 462.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -29994,14 +29994,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 57.0,
+"cost": 107.4,
 "shown_as": "120 g Paneer, quantity as per your preference :)",
 "written": "120 grams paneer, quantity as per your preference :)",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -33396,9 +33396,9 @@
 "sweet-sour-paneer": {
 "title": "Sweet & Sour Paneer",
 "serves": 2.0,
-"total": 248.47,
-"per_serve": 124.0,
-"for_two": 248.0,
+"total": 332.47,
+"per_serve": 166.0,
+"for_two": 332.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -33415,11 +33415,11 @@
 "cost": 0.0,
 "shown_as": "Paneer & vegetables",
 "written": "Paneer & vegetables",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -33428,14 +33428,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer, cut into cubes",
 "written": "200g paneer, cut into cubes",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": null,
@@ -35724,9 +35724,9 @@
 "creamy-paneer-masala-without-cream": {
 "title": "Creamy Paneer Masala Without Cream",
 "serves": 2.0,
-"total": 220.78,
-"per_serve": 110.0,
-"for_two": 221.0,
+"total": 304.78,
+"per_serve": 152.0,
+"for_two": 305.0,
 "status": "Fully costed",
 "n_lines": 24,
 "costed": 24,
@@ -35740,14 +35740,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 95.0,
+"cost": 179.0,
 "shown_as": "200 g Paneer",
 "written": "200 g paneer",
-"product": "Amul Fresh Malai Paneer · 200 g",
+"product": "Pride of Cows Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 95.0
+"pack_price": 179.0
 },
 {
 "group": "Paneer",
