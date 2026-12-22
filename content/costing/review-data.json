@@ -1,5 +1,5 @@
 {
-"synced_at": "20 Dec 2026, 20:36 IST",
+"synced_at": "22 Dec 2026, 11:18 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -10378,9 +10378,9 @@
 "chilli-oil-mushroom-nooodles": {
 "title": "Chilli Oil Mushroom Nooodles",
 "serves": 2.0,
-"total": 242.85,
-"per_serve": 121.0,
-"for_two": 243.0,
+"total": 272.85,
+"per_serve": 136.0,
+"for_two": 273.0,
 "status": "Fully costed",
 "n_lines": 9,
 "costed": 9,
@@ -10522,14 +10522,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 134.25,
+"cost": 164.25,
 "shown_as": "150 g Paneer, you can replace with tofu or chicken macros as mentioned for both",
 "written": "150 grams paneer, you can replace with tofu or chicken ( if using chicken, add 100 grams per person for a great protein boost) macros as mentioned for both",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 }
 ]
 },
@@ -18934,9 +18934,9 @@
 "high-protein-chilli-garlic-paneer-mushrooms": {
 "title": "High Protein Chilli Garlic Paneer & Mushrooms",
 "serves": 2.0,
-"total": 284.18,
-"per_serve": 142.0,
-"for_two": 284.0,
+"total": 324.18,
+"per_serve": 162.0,
+"for_two": 324.0,
 "status": "Fully costed",
 "n_lines": 10,
 "costed": 10,
@@ -18998,14 +18998,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g High Protein Paneer",
 "written": "200 grams high protein paneer",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -23076,9 +23076,9 @@
 "matar-paneer": {
 "title": "Matar Paneer",
 "serves": 4.0,
-"total": 289.89,
-"per_serve": 72.0,
-"for_two": 145.0,
+"total": 334.89,
+"per_serve": 84.0,
+"for_two": 167.0,
 "status": "Fully costed",
 "n_lines": 20,
 "costed": 20,
@@ -23348,14 +23348,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 201.38,
+"cost": 246.38,
 "shown_as": "225 g Paneer, cubed",
 "written": "200 - 250 grams paneer, cubed",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": "Masala Paste",
@@ -23410,9 +23410,9 @@
 "mexican-style-beans-paneer": {
 "title": "Mexican Style Beans + Paneer",
 "serves": 3.0,
-"total": 251.55,
-"per_serve": 84.0,
-"for_two": 168.0,
+"total": 281.55,
+"per_serve": 94.0,
+"for_two": 188.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -23522,14 +23522,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 134.25,
+"cost": 164.25,
 "shown_as": "150 g Paneer, small cubes / tofu can be used to make it vegan / shredded chicken for better protein macros",
 "written": "150 grams paneer, small cubes / tofu can be used to make it vegan / shredded chicken for better protein macros",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": "Powders",
@@ -26314,9 +26314,9 @@
 "no-oil-paneer-tikka-quinoa-salad": {
 "title": "No Oil Paneer Tikka Quinoa Salad",
 "serves": 3.0,
-"total": 338.82,
-"per_serve": 113.0,
-"for_two": 226.0,
+"total": 378.82,
+"per_serve": 126.0,
+"for_two": 253.0,
 "status": "Fully costed",
 "n_lines": 20,
 "costed": 20,
@@ -26330,14 +26330,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, can be subbed with paneer or chicken too",
 "written": "200 grams paneer, can be subbed with paneer or chicken too",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -26696,9 +26696,9 @@
 "no-oil-paneer-tikka-sliders": {
 "title": "No Oil Paneer Tikka Sliders",
 "serves": 2.0,
-"total": 262.81,
-"per_serve": 131.0,
-"for_two": 263.0,
+"total": 302.81,
+"per_serve": 151.0,
+"for_two": 303.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -26728,14 +26728,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, cut into 8 pieces",
 "written": "200 grams paneer, cut into 8 pieces",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -28948,9 +28948,9 @@
 "paneer-bhurji": {
 "title": "Paneer Bhurji",
 "serves": 3.0,
-"total": 198.78,
-"per_serve": 66.0,
-"for_two": 133.0,
+"total": 238.78,
+"per_serve": 80.0,
+"for_two": 159.0,
 "status": "Fully costed",
 "n_lines": 6,
 "costed": 6,
@@ -28964,14 +28964,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, grated",
 "written": "200 grams paneer, grated",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -29058,9 +29058,9 @@
 "paneer-paratha": {
 "title": "Paneer Paratha",
 "serves": 4.0,
-"total": 190.51,
-"per_serve": 48.0,
-"for_two": 95.0,
+"total": 230.51,
+"per_serve": 58.0,
+"for_two": 115.0,
 "status": "Fully costed",
 "n_lines": 5,
 "costed": 5,
@@ -29074,14 +29074,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, grated",
 "written": "200 grams low fat paneer, grated",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -29168,9 +29168,9 @@
 "paneer-roll": {
 "title": "Paneer Roll",
 "serves": 4.0,
-"total": 261.46,
-"per_serve": 65.0,
-"for_two": 131.0,
+"total": 301.46,
+"per_serve": 75.0,
+"for_two": 151.0,
 "status": "Fully costed",
 "n_lines": 18,
 "costed": 18,
@@ -29184,14 +29184,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, cubed",
 "written": "200 grams paneer, cubed",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -29470,9 +29470,9 @@
 "paneer-stir-fry": {
 "title": "Paneer Stir Fry",
 "serves": 2.0,
-"total": 213.48,
-"per_serve": 107.0,
-"for_two": 213.0,
+"total": 253.48,
+"per_serve": 127.0,
+"for_two": 253.0,
 "status": "Fully costed",
 "n_lines": 13,
 "costed": 13,
@@ -29486,14 +29486,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, sliced",
 "written": "200 grams paneer, sliced",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -29708,9 +29708,9 @@
 "paneer-tikka-open-toastie": {
 "title": "Paneer Tikka Open Toastie",
 "serves": 4.0,
-"total": 315.48,
-"per_serve": 79.0,
-"for_two": 158.0,
+"total": 355.48,
+"per_serve": 89.0,
+"for_two": 178.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -29724,14 +29724,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, can be subbed with tofu or chicken too",
 "written": "200 grams paneer, can be subbed with tofu or chicken too",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -29962,9 +29962,9 @@
 "paneer-tikka-salad": {
 "title": "Paneer Tikka Salad",
 "serves": 1.0,
-"total": 231.23,
-"per_serve": 231.0,
-"for_two": 462.0,
+"total": 255.23,
+"per_serve": 255.0,
+"for_two": 510.0,
 "status": "Fully costed",
 "n_lines": 16,
 "costed": 16,
@@ -29994,14 +29994,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 107.4,
+"cost": 131.4,
 "shown_as": "120 g Paneer, quantity as per your preference :)",
 "written": "120 grams paneer, quantity as per your preference :)",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -33396,9 +33396,9 @@
 "sweet-sour-paneer": {
 "title": "Sweet & Sour Paneer",
 "serves": 2.0,
-"total": 332.47,
-"per_serve": 166.0,
-"for_two": 332.0,
+"total": 372.47,
+"per_serve": 186.0,
+"for_two": 372.0,
 "status": "Fully costed",
 "n_lines": 14,
 "costed": 14,
@@ -33415,11 +33415,11 @@
 "cost": 0.0,
 "shown_as": "Paneer & vegetables",
 "written": "Paneer & vegetables",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -33428,14 +33428,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer, cut into cubes",
 "written": "200g paneer, cut into cubes",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
@@ -35724,9 +35724,9 @@
 "creamy-paneer-masala-without-cream": {
 "title": "Creamy Paneer Masala Without Cream",
 "serves": 2.0,
-"total": 304.78,
-"per_serve": 152.0,
-"for_two": 305.0,
+"total": 344.78,
+"per_serve": 172.0,
+"for_two": 345.0,
 "status": "Fully costed",
 "n_lines": 24,
 "costed": 24,
@@ -35740,14 +35740,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 179.0,
+"cost": 219.0,
 "shown_as": "200 g Paneer",
 "written": "200 g paneer",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": "Paneer",
@@ -36944,9 +36944,9 @@
 "one-pot-paneer-chilli-noodles": {
 "title": "One-Pot Paneer Chilli Noodles",
 "serves": 4.0,
-"total": 552.23,
-"per_serve": 138.0,
-"for_two": 276.0,
+"total": 632.23,
+"per_serve": 158.0,
+"for_two": 316.0,
 "status": "Fully costed",
 "n_lines": 17,
 "costed": 17,
@@ -36960,14 +36960,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 358.0,
+"cost": 438.0,
 "shown_as": "400 g High Protein Paneer",
 "written": "400 g high-protein paneer, cubed",
-"product": "Pride of Cows Paneer · 200 g",
+"product": "Pride of Cows Low Fat High Protein Paneer · 200 g",
 "priced": "Blinkit, 2 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 179.0
+"pack_price": 219.0
 },
 {
 "group": null,
