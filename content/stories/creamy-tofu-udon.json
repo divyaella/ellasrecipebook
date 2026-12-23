@@ -1,0 +1,159 @@
+{
+  "slug": "creamy-tofu-udon",
+  "recipe": "creamy-tofu-udon",
+  "title": "Creamy Tofu Udon with Spicy Chicken Mince",
+  "seoTitle": "Creamy Tofu Udon (No Cream, High Protein)",
+  "description": "Creamy tofu udon with spicy chicken mince and bok choy. The sauce is just blended silken tofu, with no cream and no cooking. About 480 calories and 48g protein a bowl.",
+  "published": "2026-12-23",
+  "serves": 3,
+  "time": "20 min",
+  "totalTime": "PT20M",
+  "lede": "A creamy noodle bowl with no cream in it. The sauce is silken tofu, blended. That's the whole trick.",
+  "macros": {
+    "kcal": 480,
+    "protein": 48,
+    "carbs": 46,
+    "fat": 10
+  },
+  "macroNote": "For one bowl: 150g chicken mince, 50g dry udon, bok choy and a third of the tofu sauce. Chilli oil is not counted.",
+  "cost": {
+    "for_two": 580,
+    "per_serve": 290,
+    "total": 870,
+    "serves": 3,
+    "note": "About ₹290 a bowl, or ₹870 for all 3. The silken tofu and the chicken mince are most of it. Costed ingredient by ingredient at Gurgaon prices."
+  },
+  "sections": [
+    {
+      "heading": "What is creamy tofu udon?",
+      "paragraphs": [
+        "It's a bowl of thick udon noodles and bok choy, topped with a hot, spicy chicken mince, sitting in a creamy white sauce. And the sauce is not cream. It's not cheese either. It is one packet of silken tofu, blended until smooth.",
+        "I created this recipe myself, using pantry basics you can easily get in India: soy sauce, oyster sauce, vinegar, Schezwan sauce and green chilli sauce. Nothing you have to hunt for."
+      ]
+    },
+    {
+      "heading": "Why you'll love it",
+      "pull": "The sauce is one packet of silken tofu, blended. No cream, no cooking.",
+      "pullAfter": 1,
+      "paragraphs": [
+        "The sauce takes one minute and never touches the stove. The mince takes about five. The noodles and bok choy cook in the same pot. So the whole thing is on the table in about 20 minutes, and you get a creamy, spicy bowl with a lot of protein in it."
+      ]
+    }
+  ],
+  "goesIn": [
+    [
+      "Silken tofu",
+      "This is the creamy part. I use the Morinaga silken firm tofu in the blue packet and it works well. It has to be silken. Regular firm tofu won't blend smooth."
+    ],
+    [
+      "Chicken mince",
+      "450g for three bowls, so 150g each. It gets cooked hot and fast until it is dry."
+    ],
+    [
+      "Schezwan sauce and green chilli sauce",
+      "This is where the spice comes from, and the dish needs it. I use MasterChow Schezwan sauce."
+    ],
+    [
+      "Soy sauce, oyster sauce and vinegar",
+      "The savoury, tangy base for the mince. Normal white vinegar is fine."
+    ],
+    [
+      "Udon",
+      "50g of dry noodles per bowl. Flat noodles work too."
+    ],
+    [
+      "Bok choy",
+      "Three or four pieces per bowl, dipped in the noodle water for 30 to 40 seconds so it stays green and crunchy."
+    ],
+    [
+      "Vegetable stock powder",
+      "Optional. It gives the tofu sauce a little more flavour."
+    ]
+  ],
+  "ingredientGroups": [
+    {
+      "name": "For the chicken mince",
+      "items": [
+        "1 tsp sesame oil",
+        "1 tbsp minced garlic",
+        "450 g chicken mince",
+        "2 tbsp soy sauce",
+        "1 tbsp oyster sauce",
+        "1 tbsp vinegar",
+        "1 tbsp Schezwan sauce (I use MasterChow), or any red chilli sauce",
+        "1 tbsp green chilli sauce",
+        "Lots of spring onion greens, chopped"
+      ]
+    },
+    {
+      "name": "For the creamy tofu sauce",
+      "items": [
+        "300 g silken tofu, 1 packet (I use Morinaga silken firm, the blue pack)",
+        "1 tbsp vegetable stock powder (optional)",
+        "¼ cup water",
+        "A pinch of salt (optional)"
+      ]
+    },
+    {
+      "name": "For the bowls",
+      "items": [
+        "150 g udon or flat noodles (dry weight)",
+        "9 to 12 pieces bok choy, 3 to 4 per bowl",
+        "Chilli oil, for extra kick (optional)"
+      ]
+    }
+  ],
+  "ingredients": [],
+  "method": [
+    [
+      "Blend the sauce.",
+      "Put the silken tofu, stock powder and water in a blender, with a pinch of salt if you like. Blend until it is completely smooth and pourable. That's it. There is no cooking and no warming."
+    ],
+    [
+      "Boil the noodles.",
+      "Cook the udon in boiling water as the packet says. In the last 30 to 40 seconds, drop the bok choy into the same water. Drain both."
+    ],
+    [
+      "Start the mince.",
+      "Heat the sesame oil in a pan on high heat. Add the garlic, give it a few seconds, then add the chicken mince. Keep breaking it up with your spoon so there are no big lumps."
+    ],
+    [
+      "Sauce it.",
+      "Add the soy sauce, oyster sauce, vinegar, Schezwan sauce and green chilli sauce. Mix well."
+    ],
+    [
+      "Cook it dry.",
+      "Keep it on high heat for about 5 minutes, stirring, until the liquid is gone and you have a dry, glossy mince. Stir in the spring onion greens."
+    ],
+    [
+      "Build the bowls.",
+      "Divide the noodles between 3 bowls. Pour the tofu sauce over, then add the hot mince and the bok choy."
+    ],
+    [
+      "Finish.",
+      "Top with chilli oil if you want extra kick. Mix it all up and eat."
+    ]
+  ],
+  "tips": [
+    [
+      "Don't warm the sauce.",
+      "The noodles and the mince are hot, and that is enough. The sauce goes on straight from the blender."
+    ],
+    [
+      "Dry mince is the goal.",
+      "If it is still wet, keep it on high heat a little longer. A dry mince against the creamy sauce is the whole point."
+    ],
+    [
+      "Blend ahead if you need to.",
+      "I have blended the sauce earlier and served it later, and it didn't split."
+    ],
+    [
+      "Go easy on salt.",
+      "The soy, oyster and Schezwan sauces are already salty, so taste first."
+    ],
+    [
+      "No udon?",
+      "Flat noodles work just as well."
+    ]
+  ]
+}
