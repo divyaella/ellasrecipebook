@@ -1,0 +1,127 @@
+{
+  "id": "creamy-tofu-udon",
+  "slug": "creamy-tofu-udon",
+  "source_url": "https://www.instagram.com/ellasrecipebook_/",
+  "posted": "2026-12-23",
+  "likes": 0,
+  "comments": 0,
+  "title": "Creamy Tofu Udon",
+  "series": null,
+  "episode": null,
+  "intro": "Saucy chicken mince, soft udon and bok choy, all tossed in a silky sauce that is just blended tofu. No cream, no cheese, and it tastes like a bowl you would order out. It is spicy, creamy and on the table in about 20 minutes.",
+  "macros": {
+    "kcal": 435,
+    "protein": 46,
+    "carbs": 45,
+    "fat": 6
+  },
+  "serves": 3,
+  "time_minutes": 20,
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "ingredients": [
+    {
+      "name": "Chicken mince",
+      "items": [
+        "450 grams chicken mince",
+        "1 tbsp minced garlic",
+        "2 tbsp soy sauce",
+        "1 tbsp oyster sauce",
+        "1 tbsp vinegar",
+        "1 tbsp chilli sauce or red schezwan sauce, for heat",
+        "1 tbsp green chilli sauce",
+        "Lots of spring onion greens, chopped"
+      ]
+    },
+    {
+      "name": "Creamy tofu sauce",
+      "items": [
+        "300 grams creamy (silken) tofu, 1 packet",
+        "1 tbsp vegetable stock powder, optional",
+        "1/4 cup water"
+      ]
+    },
+    {
+      "name": "To serve",
+      "items": [
+        "150 grams udon noodles",
+        "Bok choy",
+        "Chilli oil, optional, for extra kick"
+      ]
+    }
+  ],
+  "method": [
+    "Blend the tofu, stock powder and water until completely smooth. This is your creamy sauce. Set it aside.",
+    "Heat a pan and add the garlic, then the chicken mince. Keep breaking it up as it cooks so there are no big lumps.",
+    "Mix the soy sauce, oyster sauce, vinegar, chilli sauce and green chilli sauce in a small bowl.",
+    "When the mince is almost cooked, pour in the sauce mix and cook on high heat until it coats the mince and the liquid dries up.",
+    "Stir in lots of spring onion greens and take it off the heat.",
+    "Boil the udon as per the packet. Drop the bok choy into the same water for the last 30 to 40 seconds only, then drain everything.",
+    "To serve, add the udon, mince and bok choy to a bowl, pour the creamy tofu sauce over the top and mix.",
+    "Top with chilli oil if you want extra kick."
+  ],
+  "tips": [
+    "Use soft, creamy (silken) tofu for the sauce. Firm tofu will turn grainy.",
+    "Do not cook the bok choy for more than 40 seconds, so it stays bright green and crunchy.",
+    "The sauces are salty already, so taste before you add any salt."
+  ],
+  "ingredient_notes": [
+    {
+      "label": "Creamy tofu",
+      "text": "Soft, silken tofu that blends into a smooth sauce. It gives you the creaminess of a cream sauce with extra protein."
+    },
+    {
+      "label": "Chilli sauce",
+      "text": "Any red chilli sauce or red schezwan sauce works. Use more if you like it spicy."
+    },
+    {
+      "label": "Udon",
+      "text": "Any thick noodle works if you cannot find udon."
+    }
+  ],
+  "serve_with": [
+    "It is a full meal in one bowl. Add a simple cucumber salad on the side if you like."
+  ],
+  "storage": [
+    "Fridge: keep the mince and the tofu sauce separately for up to 2 days.",
+    "Cook the noodles fresh, warm the mince, then pour over the sauce."
+  ],
+  "faq": [
+    {
+      "q": "Can I make it vegetarian?",
+      "a": "Yes. Swap the chicken mince for crumbled firm tofu or paneer, and use a vegetarian oyster sauce."
+    },
+    {
+      "q": "Does it taste like tofu?",
+      "a": "Not really. Blended with the stock powder, it tastes mild and creamy, and the spicy mince carries the flavour."
+    }
+  ],
+  "keywords": [
+    "creamy tofu udon",
+    "tofu sauce noodles",
+    "chicken mince udon",
+    "high protein noodles",
+    "no cream pasta sauce",
+    "easy dinner",
+    "bok choy noodles"
+  ],
+  "hashtags": [
+    "ellasrecipebook",
+    "udon",
+    "tofu",
+    "highprotein",
+    "noodles"
+  ],
+  "tags": [
+    "chicken",
+    "high-protein",
+    "noodles",
+    "under-500-kcal"
+  ],
+  "needs_review": [
+    "Macros are estimated per serve (3 serves): check against the tofu and udon packs you used",
+    "Add the Instagram link and a cover photo once the reel is posted"
+  ],
+  "caption": "",
+  "updated": "2026-12-23"
+}
