@@ -23,18 +23,18 @@
   "totalTime": "PT4H",
   "lede": "A thick double chocolate cookie with a piece of milk chocolate hidden inside. Break it open warm and the middle runs out.",
   "macros": {
-    "kcal": 435,
-    "protein": 6,
-    "carbs": 57,
-    "fat": 23
+    "kcal": 380,
+    "protein": 5,
+    "carbs": 47,
+    "fat": 21
   },
   "macroNote": "For one cookie, out of 12. Ice cream or anything you serve it over is not counted.",
   "cost": {
-    "for_two": 151,
-    "per_serve": 76,
-    "total": 906,
+    "for_two": 127,
+    "per_serve": 64,
+    "total": 764,
     "serves": 12,
-    "note": "About ₹76 a cookie, or ₹906 for all 12. Most of that is chocolate: the milk chocolate in the middle and the chocolate chips. Costed ingredient by ingredient at Gurgaon prices."
+    "note": "About ₹64 a cookie, or ₹764 for all 12. Almost half of that is the milk chocolate in the middle. Costed ingredient by ingredient at Gurgaon prices."
   },
   "sections": [
     {
@@ -85,12 +85,12 @@
       "Folded through the dough, so there is chocolate in every bite and not only in the middle."
     ],
     [
-      "White sugar and brown sugar",
+      "Caster sugar and brown sugar",
       "I use both. Brown sugar keeps the cookie soft and chewy."
     ],
     [
       "Butter and egg",
-      "Both at room temperature, so they mix into a smooth dough."
+      "Both at room temperature, so they mix into a smooth dough. If you don't eat egg, 40 grams of dahi works in its place."
     ],
     [
       "Milk",
@@ -119,17 +119,17 @@
     {
       "name": "For the cookie dough",
       "items": [
-        "113 g butter, soft, at room temperature",
-        "100 g white sugar",
-        "100 g brown sugar",
-        "1 egg, at room temperature",
+        "120 g butter, soft, at room temperature",
+        "80 g caster sugar",
+        "80 g brown sugar",
+        "1 egg, at room temperature (or 40 g dahi, to make it without egg)",
         "1 tsp vanilla",
-        "125 g maida",
-        "55 g cocoa powder, unsweetened",
+        "130 g maida",
+        "50 g cocoa powder, unsweetened",
         "1 tsp baking soda",
         "A pinch of salt",
-        "1 tbsp milk",
-        "225 g dark chocolate chips"
+        "15 ml milk (1 tbsp)",
+        "100 g chocolate chips"
       ]
     },
     {
@@ -143,11 +143,11 @@
   "method": [
     [
       "Cream the butter and sugar.",
-      "Beat the soft butter with the white sugar and brown sugar for 2 to 3 minutes, until it looks pale and fluffy."
+      "Beat the soft butter with the caster sugar and brown sugar for 2 to 3 minutes, until it looks pale and fluffy."
     ],
     [
       "Add the egg and vanilla.",
-      "Mix them in until everything is smooth. Scrape down the sides of the bowl."
+      "If you don't eat egg, use 40 g of dahi instead. Mix them in until everything is smooth. Scrape down the sides of the bowl."
     ],
     [
       "Add the dry ingredients.",
@@ -167,7 +167,7 @@
     ],
     [
       "Wrap it.",
-      "Divide the dough into 12 equal portions, about 65 g each. Flatten one in your palm, place a piece of milk chocolate in the middle, and fold the dough up and around it. Close it completely so no chocolate is peeking out, then roll it into a ball."
+      "Divide the dough into 12 equal portions, about 50 g each. Flatten one in your palm, place a piece of milk chocolate in the middle, and fold the dough up and around it. Close it completely so no chocolate is peeking out, then roll it into a ball."
     ],
     [
       "Back in the fridge.",

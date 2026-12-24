@@ -9,10 +9,10 @@
  "episode": null,
  "intro": "A thick double chocolate cookie with 30 g of milk chocolate hidden in the middle, so it runs out when you break it open warm.",
  "macros": {
-  "kcal": 435,
-  "protein": 6,
-  "carbs": 57,
-  "fat": 23
+  "kcal": 380,
+  "protein": 5,
+  "carbs": 47,
+  "fat": 21
  },
  "serves": 12,
  "time_minutes": 240,
@@ -20,17 +20,17 @@
   {
    "name": "For the cookie dough",
    "items": [
-    "113 g butter, soft, at room temperature",
-    "100 g white sugar",
-    "100 g brown sugar",
-    "1 egg, at room temperature",
+    "120 g butter, soft, at room temperature",
+    "80 g caster sugar",
+    "80 g brown sugar",
+    "1 egg, at room temperature (or 40 g dahi, to make it without egg)",
     "1 tsp vanilla",
-    "125 g maida",
-    "55 g cocoa powder, unsweetened",
+    "130 g maida",
+    "50 g cocoa powder, unsweetened",
     "1 tsp baking soda",
     "A pinch of salt",
-    "1 tbsp milk",
-    "225 g dark chocolate chips"
+    "15 ml milk (1 tbsp)",
+    "100 g chocolate chips"
    ]
   },
   {
@@ -41,13 +41,13 @@
   }
  ],
  "method": [
-  "Cream the butter and sugar. Beat the soft butter with the white sugar and brown sugar for 2 to 3 minutes, until it looks pale and fluffy.",
-  "Add the egg and vanilla. Mix them in until everything is smooth. Scrape down the sides of the bowl.",
+  "Cream the butter and sugar. Beat the soft butter with the caster sugar and brown sugar for 2 to 3 minutes, until it looks pale and fluffy.",
+  "Add the egg and vanilla. If you don't eat egg, use 40 g of dahi instead. Mix them in until everything is smooth. Scrape down the sides of the bowl.",
   "Add the dry ingredients. Sift in the maida, cocoa powder, baking soda and salt. Mix on low until you can't see any dry flour. The dough will be thick and sticky. That is how it should be.",
   "Milk and chocolate chips. Mix in the milk, then fold in the chocolate chips.",
   "Chill the dough. Cover the bowl and put it in the fridge until the dough is firm enough to roll in your hands, about 3 hours. Don't skip this. Warm dough is too sticky to wrap around anything.",
   "Cut the chocolate. While the dough chills, cut the milk chocolate into 12 pieces of 30 g each.",
-  "Wrap it. Divide the dough into 12 equal portions, about 65 g each. Flatten one in your palm, place a piece of milk chocolate in the middle, and fold the dough up and around it. Close it completely so no chocolate is peeking out, then roll it into a ball.",
+  "Wrap it. Divide the dough into 12 equal portions, about 50 g each. Flatten one in your palm, place a piece of milk chocolate in the middle, and fold the dough up and around it. Close it completely so no chocolate is peeking out, then roll it into a ball.",
   "Back in the fridge. Put the wrapped cookie dough balls in the fridge for 30 minutes. Meanwhile, preheat the oven to 180°C and line a baking tray.",
   "Bake. Place the dough balls on the tray with space between them, because they will spread. Bake at 180°C for around 10 minutes. You want the sides to be a little hard while the middle still looks soft.",
   "Leave them alone for 5 minutes. Let the cookies cool on the tray for 5 minutes. They are too soft to move when they come out, and this is when they set.",
