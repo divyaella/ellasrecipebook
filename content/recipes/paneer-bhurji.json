@@ -9,10 +9,10 @@
   "episode": null,
   "intro": "",
   "macros": {
-    "kcal": 272,
-    "protein": 12,
-    "carbs": 15,
-    "fat": 17
+    "kcal": 220,
+    "protein": 24,
+    "carbs": 13,
+    "fat": 8
   },
   "serves": 3,
   "time_minutes": 15,
@@ -20,7 +20,7 @@
     {
       "name": null,
       "items": [
-        "300 grams paneer, crumbled",
+        "300 grams high protein paneer, crumbled (I use Pride of Cows)",
         "1 tsp oil / ghee",
         "1/2 tsp jeera",
         "2 onions, finely chopped",
