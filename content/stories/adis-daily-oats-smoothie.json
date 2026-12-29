@@ -68,12 +68,25 @@
   ],
   "more": [
     {
+      "heading": "Make it the night before",
+      "paragraphs": [
+        "If mornings are rushed, blend it at night. Pour it into a jar with a lid and keep it in the fridge. By morning the oats and chia have soaked it up and it is thick, almost like a pudding you can drink or eat with a spoon.",
+        "It keeps well for a day or two in a sealed jar. Leave the chopped strawberries out and add them fresh when you are ready to have it."
+      ],
+      "bullets": [
+        "<strong>Too thick in the morning?</strong> Stir in a splash of milk or water till it is how you like it.",
+        "<strong>Want it warm on a cold day?</strong> Pour it into a microwave-safe mug and heat it for about a minute, stirring once."
+      ]
+    },
+    {
       "heading": "Ways to change it up",
       "bullets": [
         "<strong>Swap the fruit.</strong> Mango, blueberries or a handful of mixed berries all work in place of the strawberries.",
-        "<strong>Add peanut butter.</strong> A tablespoon makes it richer and more filling. It adds about 100 calories.",
-        "<strong>Make it chocolate.</strong> Add a teaspoon of cocoa powder with the banana.",
-        "<strong>Add whey.</strong> Half a scoop of vanilla whey takes it past 35 g of protein."
+        "<strong>Make it chocolate.</strong> Blend in a tablespoon of cocoa powder. Chocolate and banana is a classic for a reason.",
+        "<strong>Make it a coffee smoothie.</strong> Swap a quarter of the milk for cold coffee or a shot of espresso, and add a spoon of cocoa if you like it mocha.",
+        "<strong>Peanut butter and strawberry.</strong> Add a tablespoon or two of peanut butter. It tastes like a PB and jam sandwich and adds about 100 calories a tablespoon.",
+        "<strong>Carrot cake.</strong> Blend in a small grated carrot and a pinch of cinnamon, and top with a few chopped walnuts.",
+        "<strong>Add protein powder.</strong> Half to one scoop takes it past 35 g of protein. Add a little extra milk, since the powder thickens it."
       ]
     }
   ],
@@ -120,6 +133,18 @@
     [
       "Don't need lactose free?",
       "Any milk works: regular toned milk, almond or oat milk. The numbers change a little."
+    ],
+    [
+      "Use rolled oats.",
+      "Quick oats go gluey, and steel cut oats don't blend smooth. Plain rolled oats give the best texture."
+    ],
+    [
+      "Smoothie feels grainy?",
+      "Blend it for longer, or let the oats sit in the milk for 10 minutes before you blend."
+    ],
+    [
+      "Too thin?",
+      "Add another teaspoon of chia and let it rest for a few minutes, or blend in a little more skyr."
     ]
   ]
 }
