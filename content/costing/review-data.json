@@ -1,5 +1,5 @@
 {
-"synced_at": "29 Dec 2026, 19:09 IST",
+"synced_at": "29 Dec 2026, 19:34 IST",
 "recipes": {
 "nextlevel-chocolate-protein-pancakes": {
 "title": "#NextLevel Chocolate Protein Pancakes",
@@ -19154,9 +19154,9 @@
 "hot-chocolate-oatmeal": {
 "title": "Hot Chocolate Oatmeal",
 "serves": 1.0,
-"total": 126.97,
-"per_serve": 127.0,
-"for_two": 254.0,
+"total": 111.97,
+"per_serve": 112.0,
+"for_two": 224.0,
 "status": "Fully costed",
 "n_lines": 12,
 "costed": 12,
@@ -19314,14 +19314,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 58.5,
+"cost": 43.5,
 "shown_as": "50 g Strawberries",
 "written": "strawberries",
 "product": null,
-"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
+"priced": "Delishh fresh Strawberry 200 g, Blinkit, 29 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 234.0
+"pack_price": 174.0
 },
 {
 "group": null,
@@ -32940,9 +32940,9 @@
 "strawberry-chia-pudding": {
 "title": "Strawberry Chia Pudding",
 "serves": 2.0,
-"total": 277.71,
-"per_serve": 139.0,
-"for_two": 278.0,
+"total": 217.71,
+"per_serve": 109.0,
+"for_two": 218.0,
 "status": "Fully costed",
 "n_lines": 5,
 "costed": 5,
@@ -33020,14 +33020,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 234.0,
+"cost": 174.0,
 "shown_as": "200 g Strawberries",
 "written": "200 grams strawberries",
 "product": null,
-"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
+"priced": "Delishh fresh Strawberry 200 g, Blinkit, 29 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 234.0
+"pack_price": 174.0
 }
 ]
 },
@@ -37010,9 +37010,9 @@
 "viral-london-strawberries-and-chocolate": {
 "title": "Viral London Strawberries and Chocolate",
 "serves": 2.0,
-"total": 338.06,
-"per_serve": 169.0,
-"for_two": 338.0,
+"total": 278.06,
+"per_serve": 139.0,
+"for_two": 278.0,
 "status": "Fully costed",
 "n_lines": 3,
 "costed": 3,
@@ -37026,14 +37026,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 234.0,
+"cost": 174.0,
 "shown_as": "200 g Strawberries",
 "written": "200 g fresh strawberries",
 "product": null,
-"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
+"priced": "Delishh fresh Strawberry 200 g, Blinkit, 29 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 234.0
+"pack_price": 174.0
 },
 {
 "group": null,
@@ -37994,9 +37994,9 @@
 "adis-daily-oats-smoothie": {
 "title": "Adi's Daily Oats Smoothie",
 "serves": 1.0,
-"total": 176.37,
-"per_serve": 176.0,
-"for_two": 353.0,
+"total": 155.37,
+"per_serve": 155.0,
+"for_two": 311.0,
 "status": "Fully costed",
 "n_lines": 7,
 "costed": 7,
@@ -38090,14 +38090,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 58.5,
+"cost": 43.5,
 "shown_as": "50 g Strawberries, for blending",
 "written": "50 g strawberries, for blending",
 "product": null,
-"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
+"priced": "Delishh fresh Strawberry 200 g, Blinkit, 29 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 234.0
+"pack_price": 174.0
 },
 {
 "group": null,
@@ -38106,14 +38106,14 @@
 "unit": "g",
 "needed": "Yes",
 "status": "OK",
-"cost": 23.4,
+"cost": 17.4,
 "shown_as": "20 g Strawberries, chopped",
 "written": "20 g strawberries, chopped, to mix in at the end",
 "product": null,
-"priced": "Pluckk Frozen Strawberry 200 g, Ella's screenshot, 2 Dec 2026",
+"priced": "Delishh fresh Strawberry 200 g, Blinkit, 29 Dec 2026",
 "pack": 200.0,
 "pack_unit": "g",
-"pack_price": 234.0
+"pack_price": 174.0
 }
 ]
 },
