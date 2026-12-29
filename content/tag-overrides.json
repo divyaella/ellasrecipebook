@@ -1,16 +1,75 @@
 {
- "chettinad-pepper-chicken-15-minute": [
-  "chicken",
-  "high-protein",
-  "meal-prep",
-  "under-20-min",
-  "under-500-kcal"
- ],
- "nextlevel-chocolate-protein-pancakes": [
-  "eggetarian",
-  "eggs",
-  "high-protein",
-  "meal-prep",
-  "under-500-kcal"
- ]
+  "chettinad-pepper-chicken-15-minute": [
+    "chicken",
+    "high-protein",
+    "meal-prep",
+    "under-20-min",
+    "under-500-kcal"
+  ],
+  "nextlevel-chocolate-protein-pancakes": [
+    "eggetarian",
+    "eggs",
+    "high-protein",
+    "meal-prep",
+    "under-500-kcal"
+  ],
+  "viral-molten-chocolate-cookie": [
+    "dessert",
+    "eggetarian",
+    "eggs",
+    "under-500-kcal"
+  ],
+  "brown-butter-chocolate-chip-cookies": [
+    "dessert",
+    "eggetarian",
+    "eggs",
+    "under-500-kcal"
+  ],
+  "double-chocolate-cookies": [
+    "dessert",
+    "eggetarian",
+    "eggs",
+    "under-500-kcal"
+  ],
+  "chocolate-souffle": [
+    "dessert",
+    "eggetarian",
+    "eggs",
+    "under-500-kcal"
+  ],
+  "chocolate-souffle-2023-01-17": [
+    "dessert",
+    "eggetarian",
+    "eggs"
+  ],
+  "small-batch-brownies-only-6-ingredients": [
+    "dessert",
+    "eggetarian",
+    "eggs",
+    "meal-prep"
+  ],
+  "small-batch-brownies-only-6-ingredients-2023-05-11": [
+    "dessert",
+    "eggetarian",
+    "eggs",
+    "meal-prep"
+  ],
+  "strawberry-galette": [
+    "dessert",
+    "vegetarian"
+  ],
+  "triple-chocolate-muffins-2022-12-12": [
+    "breakfast",
+    "dessert",
+    "eggetarian",
+    "eggs"
+  ],
+  "look-at-that-marshmallow-pull-worked-on-a-super-easy-s-mores-cookies-f": [
+    "dessert",
+    "vegetarian"
+  ],
+  "nothing-like-a-warm-fresh-out-of-the-oven-chocolate-souffle-to-warm-yo": [
+    "dessert",
+    "vegetarian"
+  ]
 }
