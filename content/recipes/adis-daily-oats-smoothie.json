@@ -1,0 +1,66 @@
+{
+  "id": "adis-daily-oats-smoothie",
+  "source_url": "https://www.instagram.com/ellasrecipebook_/",
+  "posted": "2026-12-29",
+  "likes": 0,
+  "comments": 0,
+  "title": "Adi's Daily Oats Smoothie",
+  "series": null,
+  "episode": null,
+  "intro": "The strawberry, banana and oats smoothie my husband Adi has every single morning. 25 g of protein and 13 g of fibre in one glass.",
+  "macros": {
+    "kcal": 520,
+    "protein": 25,
+    "carbs": 80,
+    "fat": 13
+  },
+  "serves": 1,
+  "time_minutes": 5,
+  "ingredients": [
+    {
+      "name": null,
+      "items": [
+        "40 g rolled oats",
+        "1 tbsp chia seeds",
+        "1 whole banana",
+        "150 ml milk (I use Amul lactose free)",
+        "100 g high protein Greek yogurt (I use Milky Mist skyr)",
+        "50 g strawberries, for blending",
+        "20 g strawberries, chopped, to mix in at the end"
+      ]
+    }
+  ],
+  "method": [
+    "Blend. Put the oats, chia seeds, banana, milk, yogurt and 50 g of strawberries in the blender. Blend till completely smooth.",
+    "Let it sit for 2 to 3 minutes. The oats and chia soak up some of the milk and thicken it. If you like it thinner, add a splash more milk and blend again.",
+    "Add the chopped strawberries. Pour it into a glass or jar and mix in the 20 g of chopped strawberries, so you get bits of fruit in every sip."
+  ],
+  "tips": [
+    "Use a ripe banana. It is the only sweetener in here. The riper it is, the sweeter the smoothie, with no sugar or honey needed.",
+    "Want it colder? Use a frozen banana or frozen strawberries. It comes out thick and cold without watering it down with ice.",
+    "Making it the night before? Blend it and keep it in the fridge in a closed jar. It thickens overnight, so stir in a little milk in the morning.",
+    "Want more protein? Use 150 g of skyr instead of 100 g. That takes it to about 30 g of protein.",
+    "Don't need lactose free? Any milk works: regular toned milk, almond or oat milk. The numbers change a little."
+  ],
+  "keywords": [
+    "oats smoothie",
+    "breakfast smoothie",
+    "high fibre breakfast",
+    "strawberry banana smoothie",
+    "high protein smoothie",
+    "lactose free"
+  ],
+  "hashtags": [],
+  "caption": "",
+  "tags": [
+    "breakfast",
+    "vegetarian",
+    "high-protein",
+    "under-20-min"
+  ],
+  "needs_review": [],
+  "slug": "adis-daily-oats-smoothie",
+  "views": 0,
+  "prep_minutes": 5,
+  "cook_minutes": 0
+}

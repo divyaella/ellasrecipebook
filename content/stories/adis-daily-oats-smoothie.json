@@ -1,0 +1,125 @@
+{
+  "slug": "adis-daily-oats-smoothie",
+  "recipe": "adis-daily-oats-smoothie",
+  "title": "Adi's Daily Oats Smoothie: 25g Protein and 13g Fibre in One Glass",
+  "hero": "adis-daily-oats-smoothie-hero",
+  "seoTitle": "Oats Smoothie with Strawberry and Banana (25g Protein, 13g Fibre)",
+  "description": "The oats smoothie Adi drinks every morning: oats, chia, banana, strawberries, skyr and lactose free milk. 520 calories, 25g protein and 13g fibre, ready in 5 minutes.",
+  "published": "2026-12-29",
+  "serves": 1,
+  "times": [
+    [
+      "Prep",
+      "5 min"
+    ]
+  ],
+  "totalTime": "PT5M",
+  "lede": "Oats, chia, banana and strawberries, blended with skyr and milk. One glass, five minutes, and it keeps him full till lunch.",
+  "macros": {
+    "kcal": 520,
+    "protein": 25,
+    "carbs": 80,
+    "fat": 13
+  },
+  "macroNote": "For the whole glass. It also has about 13 g of fibre. Worked out with Amul lactose free milk and Milky Mist skyr.",
+  "sections": [
+    {
+      "heading": "Why Adi has this every morning",
+      "paragraphs": [
+        "My husband Adi is not a breakfast person. He wants something he can make in five minutes, drink on the way out, and not think about food again till lunch. This smoothie is what he landed on, and he has had it almost every day since.",
+        "It is basically a bowl of oats you can drink. Oats, chia, a banana and strawberries, blended with high protein skyr and milk. No sugar, no honey. The banana does all the sweetening."
+      ]
+    },
+    {
+      "heading": "Does a smoothie really have 13 g of fibre?",
+      "pull": "Blending doesn't take the fibre out. Juicing does.",
+      "pullAfter": 1,
+      "paragraphs": [
+        "Yes. When you juice fruit, the pulp gets thrown away, and that is where the fibre is. In a smoothie, everything you put in the jar ends up in your glass.",
+        "Most of it comes from the oats and chia, about 4 g each, then the banana and strawberries. That is roughly a third of the fibre you need in a day, before you have even left the house. The 25 g of protein comes mostly from the skyr, with a little from the milk and oats."
+      ]
+    }
+  ],
+  "goesIn": [
+    [
+      "Rolled oats",
+      "40 grams. They go in raw, straight into the blender. They thicken the smoothie and bring most of the fibre."
+    ],
+    [
+      "Chia seeds",
+      "One tablespoon. They swell up as the smoothie sits, which makes it thicker and more filling."
+    ],
+    [
+      "Banana",
+      "One whole banana, the riper the better. It is the only sweetener."
+    ],
+    [
+      "Strawberries",
+      "50 grams blended in for colour and flavour, and 20 grams chopped and stirred in at the end for bite."
+    ],
+    [
+      "Skyr",
+      "100 grams of high protein Greek yogurt. Adi uses Milky Mist skyr. This is where most of the protein comes from."
+    ],
+    [
+      "Milk",
+      "150 ml. We use Amul lactose free, but any milk works."
+    ]
+  ],
+  "more": [
+    {
+      "heading": "Ways to change it up",
+      "bullets": [
+        "<strong>Swap the fruit.</strong> Mango, blueberries or a handful of mixed berries all work in place of the strawberries.",
+        "<strong>Add peanut butter.</strong> A tablespoon makes it richer and more filling. It adds about 100 calories.",
+        "<strong>Make it chocolate.</strong> Add a teaspoon of cocoa powder with the banana.",
+        "<strong>Add whey.</strong> Half a scoop of vanilla whey takes it past 35 g of protein."
+      ]
+    }
+  ],
+  "ingredients": [
+    "40 g rolled oats",
+    "1 tbsp chia seeds",
+    "1 whole banana",
+    "150 ml milk (I use Amul lactose free)",
+    "100 g high protein Greek yogurt (I use Milky Mist skyr)",
+    "50 g strawberries, for blending",
+    "20 g strawberries, chopped, to mix in at the end"
+  ],
+  "method": [
+    [
+      "Blend.",
+      "Put the oats, chia seeds, banana, milk, yogurt and 50 g of strawberries in the blender. Blend till completely smooth."
+    ],
+    [
+      "Let it sit for 2 to 3 minutes.",
+      "The oats and chia soak up some of the milk and thicken it. If you like it thinner, add a splash more milk and blend again."
+    ],
+    [
+      "Add the chopped strawberries.",
+      "Pour it into a glass or jar and mix in the 20 g of chopped strawberries, so you get bits of fruit in every sip."
+    ]
+  ],
+  "tips": [
+    [
+      "Use a ripe banana.",
+      "It is the only sweetener in here. The riper it is, the sweeter the smoothie, with no sugar or honey needed."
+    ],
+    [
+      "Want it colder?",
+      "Use a frozen banana or frozen strawberries. It comes out thick and cold without watering it down with ice."
+    ],
+    [
+      "Making it the night before?",
+      "Blend it and keep it in the fridge in a closed jar. It thickens overnight, so stir in a little milk in the morning."
+    ],
+    [
+      "Want more protein?",
+      "Use 150 g of skyr instead of 100 g. That takes it to about 30 g of protein."
+    ],
+    [
+      "Don't need lactose free?",
+      "Any milk works: regular toned milk, almond or oat milk. The numbers change a little."
+    ]
+  ]
+}
