@@ -115,6 +115,7 @@ const ld = {
             {sec.after && <p class="after">{sec.after}</p>}
           </section>
         ))}
+        <p class="reel-cta no-print"><a href={r.source_url} rel="noopener">Watch the reel on Instagram →</a></p>
       </div>
 
       <div id="recipe" class="recipe-top">
@@ -157,6 +158,7 @@ const ld = {
           <div class="tips">
             <h3>Tips and swaps</h3>
             <ul>{s.tips.map(([k, v]) => <li><strong>{k}</strong> {v}</li>)}</ul>
+            <p class="reel-cta no-print"><a href={r.source_url} rel="noopener">Watch the reel on Instagram →</a></p>
           </div>
           <RecipeExtras r={r} />
           <p class="signoff">You're welcome.</p>
@@ -231,6 +233,8 @@ const ld = {
   .method ol { padding-left: 0; list-style: none; counter-reset: step; display: flex; flex-direction: column; gap: 20px; }
   .method ol li { counter-increment: step; display: flex; gap: 18px; font-size: 17px; line-height: 1.6; max-width: 66ch; }
   .method ol li::before { content: counter(step); font-family: var(--hand); font-weight: 700; font-size: 34px; line-height: 1; color: var(--berry); min-width: 28px; flex: 0 0 auto; margin-top: 2px; }
+  .reel-cta { margin-top: 14px; font-weight: 600; }
+  .reel-cta a { color: var(--berry); text-decoration: underline; text-underline-offset: 3px; }
   .tips { background: var(--honey); padding: 22px 24px; max-width: 66ch; }
   .tips ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; }
   .signoff { font-family: var(--hand); font-weight: 700; font-size: 36px; line-height: 1; color: var(--berry); }

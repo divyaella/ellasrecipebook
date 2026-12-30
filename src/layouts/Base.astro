@@ -115,6 +115,22 @@ const url = canonical ?? new URL(cleanPath, Astro.site).toString();
   </div>
 </footer>
 
+<button type="button" id="toTop" class="to-top no-print" aria-label="Back to top" hidden>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg>
+</button>
+<script is:inline>
+  (function () {
+    var b = document.getElementById('toTop'); if (!b) return;
+    var on = false;
+    function upd() { var show = window.scrollY > 700; if (show !== on) { on = show; b.hidden = !show; } }
+    window.addEventListener('scroll', upd, { passive: true }); upd();
+    b.addEventListener('click', function () {
+      var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: rm ? 'auto' : 'smooth' });
+    });
+  })();
+</script>
+
 <style>
   .site-head { border-bottom: 1px solid var(--line); background: var(--cream); }
   .top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; min-height: 80px; padding-top: 10px; padding-bottom: 10px; }
@@ -149,6 +165,10 @@ const url = canonical ?? new URL(cleanPath, Astro.site).toString();
   .site-foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
   .site-foot nav a { padding: 8px 0; color: var(--muted); }
   .site-foot nav a:hover { color: var(--berry); }
+  .to-top { position: fixed; right: 16px; bottom: 20px; z-index: 50; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 999px; border: 0; background: var(--berry); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.25); cursor: pointer; }
+  .to-top[hidden] { display: none; }
+  .to-top:hover { filter: brightness(1.08); }
+  .to-top:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 </style>
 </body>
 </html>
