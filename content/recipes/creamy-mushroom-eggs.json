@@ -63,5 +63,50 @@
   ],
   "needs_review": [],
   "slug": "creamy-mushroom-eggs",
-  "views": 673462
+  "views": 673462,
+  "updated": "2026-12-30",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "ingredient_notes": [
+    {
+      "label": "Mushrooms",
+      "text": "Let them brown in the dry pan before adding anything else. Browning gives the dish its deep flavour."
+    },
+    {
+      "label": "Cream",
+      "text": "A small amount goes a long way. Add a splash of milk if the sauce gets too thick before the eggs go in."
+    },
+    {
+      "label": "Eggs",
+      "text": "Cover the pan so the whites set on top while the yolks stay runny."
+    }
+  ],
+  "serve_with": [
+    "Toasted sourdough or bread",
+    "Hot parathas",
+    "A small green salad"
+  ],
+  "variations": [
+    "Add spinach with the mushrooms.",
+    "Leave out the cheese for a lighter version.",
+    "Use more green chilli or chilli flakes for heat."
+  ],
+  "storage": [
+    "Best eaten straight away. Eggs turn rubbery when reheated.",
+    "The mushroom cream base keeps in the fridge for 1 day. Warm it and cook fresh eggs on top."
+  ],
+  "faq": [
+    {
+      "q": "How do I get runny yolks in creamy mushroom eggs?",
+      "a": "Crack the eggs onto the sauce, cover the pan, and cook just until the whites are set. Take it off the heat while the yolks still wobble."
+    },
+    {
+      "q": "Can I make creamy mushroom eggs without cream?",
+      "a": "You can use milk or a spoon of curd, but the sauce will be less rich."
+    },
+    {
+      "q": "How many calories is it?",
+      "a": "Each serving is about 320 kcal with 18 g protein."
+    }
+  ]
 }

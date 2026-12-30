@@ -32,9 +32,12 @@
     }
   ],
   "method": [
-    "Add butter to the pan along with garlic and stir",
-    "Add in the chopped spinach with minced green chilli and cook till the spinach is wilted",
-    "Add in salt + pepper"
+    "Add the butter to the pan along with the garlic and stir.",
+    "Add the chopped spinach with the green chilli and cook until the spinach is wilted.",
+    "Add salt and pepper.",
+    "Add the cream and combine.",
+    "Crack in the 2 eggs, cover and cook until the whites are set and the yolks are still gooey.",
+    "Enjoy as is or on sourdough."
   ],
   "tips": [],
   "keywords": [
@@ -64,5 +67,47 @@
   ],
   "needs_review": [],
   "slug": "creamy-spinach-eggs",
-  "views": 211856
+  "views": 211856,
+  "updated": "2026-12-30",
+  "prep_minutes": 3,
+  "cook_minutes": 7,
+  "ingredient_notes": [
+    {
+      "label": "Garlic",
+      "text": "Six cloves, minced. It is what gives this its flavour."
+    },
+    {
+      "label": "Cream",
+      "text": "Shake the pack before using. A tablespoon is enough for 150 g of spinach."
+    },
+    {
+      "label": "Spinach",
+      "text": "It cooks down a lot, so 150 g is fine for one serving."
+    }
+  ],
+  "serve_with": [
+    "Sourdough toast",
+    "Hot parathas"
+  ],
+  "variations": [
+    "Add chilli flakes and a little cheese for extra flavour.",
+    "Use paneer cubes instead of eggs."
+  ],
+  "storage": [
+    "Best eaten straight away. Spinach and eggs do not reheat well."
+  ],
+  "faq": [
+    {
+      "q": "How many calories are creamy spinach eggs?",
+      "a": "About 269 kcal with 19 g protein for one serving."
+    },
+    {
+      "q": "How do I keep the yolks gooey?",
+      "a": "Cover the pan and take it off the heat as soon as the whites are set."
+    },
+    {
+      "q": "Can I use frozen spinach?",
+      "a": "Yes. Thaw it and squeeze out all the water before it goes in the pan."
+    }
+  ]
 }

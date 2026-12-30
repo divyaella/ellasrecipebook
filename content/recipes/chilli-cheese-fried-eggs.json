@@ -30,19 +30,18 @@
     }
   ],
   "method": [
-    "I dont use salt here as cheese does have salt but if you need it, feel free to add :)",
     "Add chilli oil to the pan and the sesame seeds, allow it to get hot",
     "Add the eggs to the pan",
     "Allow to cook a little but not all the way as you want runny yolks",
     "Add the chopped chilli and grated cheese",
     "Top with some black pepper",
-    "Enjoy with bread or as is :)"
+    "Enjoy with bread or as is :)",
+    "No salt is needed here, as the cheese is already salty. Add a little if you want it."
   ],
   "tips": [
-    "CHEEESE: ive used @kodaicheese ‘s gouda here and it gives great flavour.. a nice sharp cheese works well for this recipe (adds that umami) but if you dont have it please go ahead and use regular cheese cubes!",
-    "Micro grater: i got this from ikea recently and its amazing, helps a little bit of cheese look like alot making it easier to portion control!",
-    "Dont have chilli oil? use butter or oil for the pan, this is needed for greasing but tbh if you have a great non stick pan, you wont need any fat :)",
-    ""
+    "Cheese: a sharp cheese like gouda adds umami, but regular cheese cubes work too.",
+    "A micro grater makes a little cheese look like a lot, which makes portion control easier.",
+    "No chilli oil? Use butter or oil to grease the pan. With a good non-stick pan you may not need any fat."
   ],
   "keywords": [],
   "hashtags": [
@@ -70,5 +69,49 @@
   ],
   "needs_review": [],
   "slug": "chilli-cheese-fried-eggs",
-  "views": 590144
+  "views": 590144,
+  "updated": "2026-12-30",
+  "prep_minutes": 2,
+  "cook_minutes": 5,
+  "ingredient_notes": [
+    {
+      "label": "Chilli oil",
+      "text": "It flavours the eggs as they fry. Butter or any oil works if you do not have it."
+    },
+    {
+      "label": "Sesame seeds",
+      "text": "They toast in the hot oil and add crunch."
+    },
+    {
+      "label": "Cheese",
+      "text": "Grate it so it melts quickly over the eggs."
+    }
+  ],
+  "serve_with": [
+    "Whole wheat toast (about 440 kcal with 2 slices)",
+    "Sourdough",
+    "Eaten as is for a low-carb breakfast"
+  ],
+  "variations": [
+    "Add spring onion or coriander on top.",
+    "Add a spoon of salsa or hot sauce.",
+    "Use two cheese types for a stronger flavour."
+  ],
+  "storage": [
+    "Best eaten straight away."
+  ],
+  "faq": [
+    {
+      "q": "How do I keep the yolks runny?",
+      "a": "Cook the eggs only a little, until the whites are just set, then add the chilli and cheese off a lower heat."
+    },
+    {
+      "q": "Is this a high-protein breakfast?",
+      "a": "Yes. It has about 18 g protein and 255 kcal without bread."
+    },
+    {
+      "q": "Do I need to add salt?",
+      "a": "Usually not, because the cheese is salty. Taste and add a little if you want."
+    }
+  ]
 }

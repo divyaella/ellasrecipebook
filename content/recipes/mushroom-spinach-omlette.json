@@ -73,5 +73,48 @@
   ],
   "needs_review": [],
   "slug": "mushroom-spinach-omlette",
-  "views": 214346
+  "views": 214346,
+  "updated": "2026-12-30",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Spinach",
+      "text": "Baby spinach wilts fast and cooks down a lot, so 50 g looks like plenty."
+    },
+    {
+      "label": "Mushrooms",
+      "text": "Cook them until the moisture is gone so the omelette does not turn soggy."
+    },
+    {
+      "label": "Cheese",
+      "text": "Gouda or any cheese you like."
+    }
+  ],
+  "serve_with": [
+    "Sourdough toast",
+    "A small side salad"
+  ],
+  "variations": [
+    "Use feta in place of gouda.",
+    "Add chilli flakes for heat.",
+    "Add onion with the mushrooms."
+  ],
+  "storage": [
+    "Best eaten straight away. Keep the filling in the fridge for up to a day and cook a fresh omelette."
+  ],
+  "faq": [
+    {
+      "q": "How do I stop my mushroom omelette from going soggy?",
+      "a": "Cook the mushrooms and spinach first until the water has cooked off, and set them aside before filling."
+    },
+    {
+      "q": "How many calories is it?",
+      "a": "About 257 kcal with 19 g protein."
+    },
+    {
+      "q": "Can I use frozen spinach?",
+      "a": "Yes, but squeeze out all the water first."
+    }
+  ]
 }

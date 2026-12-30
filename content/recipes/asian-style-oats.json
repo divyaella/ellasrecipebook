@@ -68,5 +68,49 @@
   ],
   "needs_review": [],
   "slug": "asian-style-oats",
-  "views": 169901
+  "views": 169901,
+  "updated": "2026-12-30",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Oats",
+      "text": "Use plain rolled oats, not instant flavoured ones."
+    },
+    {
+      "label": "Stock",
+      "text": "Vegetable or chicken stock gives the best flavour. If you use plain water, add salt and pepper."
+    },
+    {
+      "label": "Soy and vinegar",
+      "text": "They bring the salty, sharp base that makes this a savoury bowl."
+    }
+  ],
+  "serve_with": [
+    "A fried egg on top",
+    "A sprinkle of spring onion or sesame seeds"
+  ],
+  "variations": [
+    "Scramble the egg into the oats for a creamy texture.",
+    "Add mushrooms or greens with the onion.",
+    "Add more chilli oil for heat."
+  ],
+  "storage": [
+    "Best eaten fresh, as oats thicken as they sit.",
+    "Leftovers keep for 1 day in the fridge. Add a splash of water when reheating."
+  ],
+  "faq": [
+    {
+      "q": "Can you eat oats savoury?",
+      "a": "Yes. Cooking oats in stock with soy sauce, garlic and ginger makes a savoury, congee-style bowl."
+    },
+    {
+      "q": "How many calories is it?",
+      "a": "About 379 kcal with 14 g protein, without the egg."
+    },
+    {
+      "q": "Do I have to use stock?",
+      "a": "No. Water works if you add salt and pepper."
+    }
+  ]
 }

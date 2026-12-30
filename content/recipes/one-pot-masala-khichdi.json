@@ -86,5 +86,50 @@
   ],
   "needs_review": [],
   "slug": "one-pot-masala-khichdi",
-  "views": 134987
+  "views": 134987,
+  "updated": "2026-12-30",
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "ingredient_notes": [
+    {
+      "label": "Rice and dal",
+      "text": "Rinse until the water runs clear and soak for 30 minutes. Soaking helps them cook evenly and quickly."
+    },
+    {
+      "label": "Dal",
+      "text": "Toor or masoor dal both work. Masoor cooks down softer."
+    },
+    {
+      "label": "Water",
+      "text": "500 to 600 ml should completely submerge the rice and dal."
+    }
+  ],
+  "serve_with": [
+    "Dahi or raita",
+    "A papad",
+    "A spoon of ghee on top"
+  ],
+  "variations": [
+    "Add chopped vegetables such as carrot, peas or beans with the tomatoes.",
+    "Add extra chilli for a spicier khichdi.",
+    "Leave out the tomatoes for a plainer version."
+  ],
+  "storage": [
+    "Keeps in the fridge for up to 3 days.",
+    "Add a splash of water when reheating, as it thickens as it cools."
+  ],
+  "faq": [
+    {
+      "q": "Can I make khichdi without a pressure cooker?",
+      "a": "Yes. Cook it covered in a heavy pot with a little extra water, for about 25 to 30 minutes, until soft."
+    },
+    {
+      "q": "Why add water to the masalas?",
+      "a": "The masalas can get dry and burn, so a few tablespoons of water keep them from catching."
+    },
+    {
+      "q": "How many calories is it?",
+      "a": "About 273 kcal with 11 g protein and 3 g fat per serving."
+    }
+  ]
 }

@@ -59,5 +59,48 @@
   ],
   "needs_review": [],
   "slug": "maggi-noodle-soup-with-frozen-momos",
-  "views": 618231
+  "views": 618231,
+  "updated": "2026-12-30",
+  "prep_minutes": 2,
+  "cook_minutes": 8,
+  "ingredient_notes": [
+    {
+      "label": "Extra water",
+      "text": "One extra cup of water on top of the usual amount is what gives this its soupy texture."
+    },
+    {
+      "label": "Extra masala",
+      "text": "Half an extra Maggi masala packet makes the broth stronger to carry the momos."
+    },
+    {
+      "label": "Frozen momos",
+      "text": "Microwave them for 30 to 40 seconds first so they are slightly thawed and warm up quickly in the broth."
+    }
+  ],
+  "serve_with": [
+    "A squeeze of lime",
+    "Chilli oil or the momo chutney"
+  ],
+  "variations": [
+    "Add 4 chicken meatballs for about 25 g more protein.",
+    "Add chicken or paneer to raise the protein.",
+    "Swap the noodles for whole wheat hakka noodles and use only the tastemaker."
+  ],
+  "storage": [
+    "Best eaten straight away, as the noodles absorb the broth and go soft."
+  ],
+  "faq": [
+    {
+      "q": "Can I use frozen momos in Maggi soup?",
+      "a": "Yes. Microwave them briefly to thaw, then add them to the boiling Maggi so they absorb the flavour."
+    },
+    {
+      "q": "How do I make Maggi soupy?",
+      "a": "Add one extra cup of water to the usual amount and an extra half packet of masala."
+    },
+    {
+      "q": "How many calories is this?",
+      "a": "About 460 kcal with 14 g protein for one serving."
+    }
+  ]
 }

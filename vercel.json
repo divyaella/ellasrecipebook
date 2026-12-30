@@ -62,6 +62,16 @@
       "source": "/recipes/dal-fry-2023-03-18",
       "destination": "/recipes/dal-fry",
       "permanent": true
+    },
+    {
+      "source": "/recipes/quick-easy-pasta",
+      "destination": "/recipes/leftover-pasta",
+      "permanent": true
+    },
+    {
+      "source": "/recipes/asian-fried-eggs",
+      "destination": "/recipes/asian-inspired-fried-eggs",
+      "permanent": true
     }
   ]
 }

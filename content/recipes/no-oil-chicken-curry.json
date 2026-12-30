@@ -96,5 +96,50 @@
   ],
   "needs_review": [],
   "slug": "no-oil-chicken-curry",
-  "views": 1483080
+  "views": 1483080,
+  "updated": "2026-12-30",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "ingredient_notes": [
+    {
+      "label": "Pressure cooker base",
+      "text": "Onions, tomatoes, garlic, chillies, cashews and whole spices are cooked together and blended. This replaces the oil-fried masala base, and the cashews give the gravy body."
+    },
+    {
+      "label": "Hung curd",
+      "text": "Thick curd that has been strained of whey. Greek yogurt works the same. Thick yogurt helps the chicken stay moist in a non-stick pan with no oil."
+    },
+    {
+      "label": "Paneer option",
+      "text": "Use 400 g paneer in place of 450 g chicken breast for a vegetarian version."
+    }
+  ],
+  "serve_with": [
+    "Steamed basmati rice",
+    "Hot rotis",
+    "A cucumber and onion salad"
+  ],
+  "variations": [
+    "Use paneer instead of chicken.",
+    "Add an extra green chilli for more heat.",
+    "Leave out the cream for an even lighter curry."
+  ],
+  "storage": [
+    "Keeps in the fridge for up to 3 days in an airtight container.",
+    "The curry base freezes well on its own for up to 2 months. Add freshly cooked chicken when you reheat it."
+  ],
+  "faq": [
+    {
+      "q": "How do you make chicken curry without oil?",
+      "a": "The gravy base is cooked in a pressure cooker with no oil and then blended. The marinated chicken is cooked in a non-stick pan, where the yogurt in the marinade stops it sticking."
+    },
+    {
+      "q": "Is this curry high protein?",
+      "a": "Yes. Each serving is about 507 kcal with 47 g protein, using chicken breast."
+    },
+    {
+      "q": "How long should I marinate the chicken?",
+      "a": "Marinate for 1 to 2 hours in the fridge while the gravy base cooks."
+    }
+  ]
 }

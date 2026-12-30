@@ -18,7 +18,7 @@
   "time_minutes": null,
   "ingredients": [
     {
-      "name": "Tikka Marinade",
+      "name": "Tikka marinade",
       "items": [
         "120 grams paneer, quantity as per your preference :)",
         "2 tbsp thick curd",
@@ -29,38 +29,36 @@
         "1 tsp jeera powder",
         "Salt to taste",
         "1 tbsp ginger garlic paste"
-      ],
-      "note": "marinate paneer for 30 minutes"
+      ]
     },
     {
       "name": "Salad",
       "items": [
-        "1 Cucumber, peel and remove seeds",
+        "Leafy greens, iceberg or romaine or a mix of both",
+        "1 cucumber, peeled and deseeded",
+        "1 onion, pickled with vinegar, a little monkfruit and chaat masala",
         "Red bell pepper, optional, sliced",
-        "Tomato - remove seeds inside part mushy, optional, sliced"
+        "Tomato, seeds removed, optional, sliced"
       ]
     },
     {
       "name": "Dressing",
       "items": [
         "3 tbsp Greek yogurt",
-        "Handful of coriander"
-      ],
-      "note": "combine in the mixer"
-    },
-    {
-      "name": "Salt",
-      "items": [
+        "Handful of coriander",
+        "Salt",
         "Pepper",
-        "1 tsp Chaat masala"
+        "Squeeze of lime, optional",
+        "1 tsp chaat masala"
       ]
     }
   ],
   "method": [
-    "Leafy greens - you can use iceburg or romaine OR a mix of both",
-    "1 onions, pickled with vinegar and a little monkfruit + chaat masala",
-    "Squeeze of lime, optional",
-    "Detailed recipe on my new blog - link in the bio :)"
+    "Mix the paneer with all the marinade ingredients and marinate for 30 minutes.",
+    "Pickle the sliced onion in vinegar with a little monkfruit and chaat masala.",
+    "Cook the marinated paneer on a hot non-stick pan, or in an air fryer, until it is lightly charred on the edges.",
+    "Blend the dressing ingredients in a mixer until smooth.",
+    "Assemble the leafy greens, cucumber, pickled onion, bell pepper and tomato. Top with the paneer and drizzle over the dressing."
   ],
   "tips": [],
   "keywords": [],
@@ -85,5 +83,48 @@
   ],
   "needs_review": [],
   "slug": "paneer-tikka-salad",
-  "views": 569576
+  "views": 569576,
+  "updated": "2026-12-30",
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Paneer",
+      "text": "120 g makes one serving. Use more or less as you like."
+    },
+    {
+      "label": "Pickled onion",
+      "text": "It adds sharpness that cuts through the creamy dressing."
+    },
+    {
+      "label": "Greens",
+      "text": "Iceberg gives crunch and romaine is softer. A mix of both works well."
+    }
+  ],
+  "serve_with": [
+    "Meal prep: keep the paneer, salad and dressing in separate boxes",
+    "A roti on the side"
+  ],
+  "variations": [
+    "Add chickpeas for more fibre and protein.",
+    "Use tofu in place of paneer.",
+    "Add roasted peppers instead of fresh."
+  ],
+  "storage": [
+    "Keep the dressing, paneer and salad in separate containers in the fridge for up to 2 days, and assemble when ready to eat."
+  ],
+  "faq": [
+    {
+      "q": "Is paneer tikka salad good for meal prep?",
+      "a": "Yes. Store the paneer, salad and dressing separately so the greens stay crisp."
+    },
+    {
+      "q": "How many calories is it?",
+      "a": "One serving is about 580 kcal with 31 g protein."
+    },
+    {
+      "q": "Can I make it without an air fryer?",
+      "a": "Yes. A hot non-stick pan works well."
+    }
+  ]
 }

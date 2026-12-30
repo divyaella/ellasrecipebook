@@ -20,8 +20,12 @@
     {
       "name": "Spices",
       "items": [
-        "6 garlic cloves | 3 cardamom pods, green| 2 whole peppercorn | 3 cloves |6 kashmiri red chilli, dried",
-        "1/2 tsp cinnamon powder ( optional )"
+        "6 garlic cloves",
+        "3 green cardamom pods",
+        "2 whole peppercorns",
+        "3 cloves",
+        "6 dried kashmiri red chillies",
+        "1/2 tsp cinnamon powder, optional"
       ]
     },
     {
@@ -54,11 +58,19 @@
     }
   ],
   "method": [
-    "To the pan, add in the butter and melt",
-    "Add in the whole spices, mentioned above and saute them till they start turning colour",
-    "Add in your onion then and saute till translucent."
+    "Mix the marinade ingredients with the chicken or paneer and marinate. Cook it tandoori style, in an air fryer, oven or non-stick pan, while the gravy cooks.",
+    "Melt the butter in a pan.",
+    "Add the whole spices and saute until they start turning colour.",
+    "Add the onion and saute until translucent.",
+    "Add the tomatoes and cashews, cover, and cook for 10 to 15 minutes until the tomatoes are super soft. Add a little water if it is dry.",
+    "Let the mix cool slightly and blend until smooth. Add 1/2 to 1 cup of water after blending to thin the gravy. This gives a thinner gravy, so larger portions with fewer calories.",
+    "Return the blended mix to the stove and heat it. Add the red chilli powder, ketchup, salt and 1/4 cup warm water and mix. Cook for another 10 to 15 minutes until the gravy turns a slightly darker colour.",
+    "Add the cooked tandoori chicken or paneer to the gravy.",
+    "Top with the kasuri methi, stir it in and switch off the heat."
   ],
-  "tips": [],
+  "tips": [
+    "The gravy freezes well on its own, without the chicken or paneer, for up to 2 months."
+  ],
   "keywords": [
     "clean eating",
     "meal prep",
@@ -80,5 +92,50 @@
   ],
   "needs_review": [],
   "slug": "butter-chicken",
-  "views": 100895
+  "views": 100895,
+  "updated": "2026-12-30",
+  "prep_minutes": 20,
+  "cook_minutes": 45,
+  "ingredient_notes": [
+    {
+      "label": "Thin gravy",
+      "text": "Adding water after blending makes a thinner gravy and bigger portions for fewer calories."
+    },
+    {
+      "label": "Cashews",
+      "text": "They blend into the tomatoes and make the gravy creamy without cream."
+    },
+    {
+      "label": "Chicken or paneer",
+      "text": "Use 450 g chicken breast or 350 g paneer, marinated and cooked tandoori style."
+    }
+  ],
+  "serve_with": [
+    "Steamed basmati rice",
+    "Hot rotis or naan",
+    "Pickled onions and a squeeze of lime"
+  ],
+  "variations": [
+    "Use paneer in place of chicken.",
+    "Add a spoon of cream at the end for a richer gravy.",
+    "Use boneless thighs for a juicier result."
+  ],
+  "storage": [
+    "Keeps in the fridge for up to 3 days.",
+    "The gravy freezes well on its own, without the chicken or paneer, for up to 2 months."
+  ],
+  "faq": [
+    {
+      "q": "Can I freeze butter chicken gravy?",
+      "a": "Yes. Freeze the gravy on its own, without the chicken or paneer, for up to 2 months."
+    },
+    {
+      "q": "How do I make butter chicken lighter?",
+      "a": "Blend the gravy with cashews instead of cream and thin it with water after blending."
+    },
+    {
+      "q": "Is this butter chicken high protein?",
+      "a": "Yes. Each serving is about 377 kcal with 42 g protein."
+    }
+  ]
 }
