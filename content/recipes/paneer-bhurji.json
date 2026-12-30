@@ -79,5 +79,55 @@
   "needs_review": [],
   "slug": "paneer-bhurji",
   "views": 44075,
-  "updated": "2026-12-28"
+  "updated": "2026-12-30",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Paneer",
+      "text": "High-protein paneer is firmer and stays in distinct crumbs. Regular paneer works too, but it is softer and crumbles finer, so cook it for even less time."
+    },
+    {
+      "label": "Aamchur",
+      "text": "Dried raw mango powder. It adds a light sourness at the end. A squeeze of lemon juice does the same job if you have no aamchur."
+    },
+    {
+      "label": "Tomatoes",
+      "text": "Cook them until they go mushy before the paneer goes in. They carry the masala, and it is what keeps the bhurji moist rather than dry."
+    }
+  ],
+  "serve_with": [
+    "Toasted bread or pav",
+    "Hot rotis or parathas",
+    "A quick onion, cucumber and lemon salad",
+    "Rolled into a wrap with a little chutney"
+  ],
+  "variations": [
+    "Add a handful of chopped capsicum or green peas with the tomatoes.",
+    "Make it more spicy with an extra green chilli, or skip the green chillies for a mild version.",
+    "Use ghee instead of oil for a richer, more dhaba-style taste."
+  ],
+  "storage": [
+    "Keeps in an airtight container in the fridge for up to 2 days.",
+    "Reheat in a pan on low heat with a splash of water so the paneer stays soft.",
+    "Not ideal for freezing, as paneer turns grainy once thawed."
+  ],
+  "faq": [
+    {
+      "q": "Why did my paneer bhurji turn rubbery?",
+      "a": "It was cooked too long after the paneer went in. Cook it for just 2 to 3 minutes, until it is mixed in and hot, then turn off the heat. It keeps cooking in the pan."
+    },
+    {
+      "q": "Can I make paneer bhurji with regular paneer?",
+      "a": "Yes. Crumble it with your hands for soft, uneven bits. Regular paneer is softer than high-protein paneer, so go lightly on the cooking time."
+    },
+    {
+      "q": "Why is my bhurji dry?",
+      "a": "The tomatoes were not cooked down enough. Cook them until soft and mushy, 3 to 4 minutes, and add a splash of water before the paneer if the masala looks dry."
+    },
+    {
+      "q": "How many does this serve?",
+      "a": "It serves 3 as a breakfast or light dinner with roti or toast, at about 220 kcal and 24 g protein a serving."
+    }
+  ]
 }

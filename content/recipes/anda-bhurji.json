@@ -25,13 +25,18 @@
         "1 tsp ginger garlic paste, optional",
         "1/2 onion, finely chopped",
         "1 tomato, finely chopped",
-        "coriander"
+        "coriander",
+        "1 - 2 green chillies, finely chopped (adjust as per spice level)",
+        "Spices: red chilli powder + coriander powder + haldi + garam masala + salt"
       ]
     }
   ],
   "method": [
-    "1 - 2 green chillies, finely chopped ( adjust as per spice level )",
-    "Spices: red chilli powder + coriander powder + haldi + garam masala + salt"
+    "Whisk the eggs with the milk and a pinch of salt until fully combined.",
+    "Heat the oil or butter in a pan on medium heat. Add the onion and green chillies and cook for 2 to 3 minutes until the onion is soft. Add the ginger garlic paste, if using, and cook for 30 seconds.",
+    "Add the red chilli powder, coriander powder and haldi and stir for a few seconds. Add the tomato and a pinch of salt and cook until soft and mushy.",
+    "Lower the heat and pour in the eggs. Let them sit for 10 seconds, then fold and stir gently until they are softly scrambled.",
+    "Switch off the heat while the eggs still look slightly wet. Stir in the garam masala and coriander."
   ],
   "tips": [
     "Always switch off the heat when the Bhurji is almost done, the latent heat will cook the eggs the remaining bit without over cooking them :)"
@@ -85,5 +90,46 @@
   ],
   "needs_review": [],
   "slug": "anda-bhurji",
-  "views": 41149
+  "views": 41149,
+  "updated": "2026-12-30",
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredient_notes": [
+    {
+      "label": "Milk",
+      "text": "A tablespoon of milk whisked into the eggs makes the bhurji softer and creamier."
+    },
+    {
+      "label": "Tomato",
+      "text": "Cook it down until mushy before the eggs go in, so the masala coats the eggs instead of making them watery."
+    }
+  ],
+  "serve_with": [
+    "Buttered toast or pav",
+    "Hot rotis or parathas",
+    "A cup of chai or iced coffee"
+  ],
+  "variations": [
+    "Add chopped capsicum or spinach with the onion.",
+    "Top with grated cheese for a cheesy bhurji.",
+    "Add a spoon of chilli oil at the end for more heat."
+  ],
+  "storage": [
+    "Best eaten straight away, as eggs turn rubbery when reheated.",
+    "If you have leftovers, keep them in the fridge for up to a day and warm them gently in a pan."
+  ],
+  "faq": [
+    {
+      "q": "How do I stop anda bhurji from getting rubbery?",
+      "a": "Switch off the heat while the eggs still look slightly wet. The heat left in the pan finishes cooking them without overdoing it."
+    },
+    {
+      "q": "Can I make anda bhurji without onion or tomato?",
+      "a": "You can, but the onion and tomato give the masala its body. Without them it is closer to spiced scrambled eggs."
+    },
+    {
+      "q": "How many eggs per person?",
+      "a": "This recipe uses 5 eggs for 2 servings, at about 259 kcal and 18 g protein a serving."
+    }
+  ]
 }

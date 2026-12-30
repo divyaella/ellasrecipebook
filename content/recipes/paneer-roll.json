@@ -18,7 +18,7 @@
   "time_minutes": 30,
   "ingredients": [
     {
-      "name": null,
+      "name": "For the filling",
       "items": [
         "200 grams paneer, cubed",
         "1 tsp ghee + 1 tsp jeera",
@@ -33,7 +33,18 @@
         "1 tsp garam masala",
         "salt + pepper to taste",
         "handful of fresh coriander",
-        "4 rotis, super thin, i use 80 grams flour for the 4 rotis",
+        "Chaat masala, to finish"
+      ]
+    },
+    {
+      "name": "For the rotis",
+      "items": [
+        "4 rotis, super thin, i use 80 grams flour for the 4 rotis"
+      ]
+    },
+    {
+      "name": "For the quick pickled onions",
+      "items": [
         "1 onion, thinly sliced",
         "1/2 cup white vinegar",
         "sprinkle of salt"
@@ -41,13 +52,15 @@
     }
   ],
   "method": [
-    "In a pan, add your jeera, onion and ginger garlic paste and cook till onions are translucent",
-    "Add in the masalas as mentioned above and tomatoes with a splash of water, allow to cook for 5 minutes ( essential to cook the masalas properly) then add in the capsicum and paneer. allow to cook for a few minutes together and take off the heat",
-    "Cook your phuka the normal way you would",
-    "Add the paneer mix, pickled onions and loads of chaat masala",
-    "Enjoy :)"
+    "Pickle the onions: toss the thinly sliced onion with the vinegar and a sprinkle of salt and set aside while you cook.",
+    "In a pan, heat the ghee and add the jeera, the sliced onion, the green chilli and the ginger garlic paste. Cook until the onions are translucent.",
+    "Add the masalas and the tomato with a splash of water and cook for 5 minutes. Cooking the masalas properly is essential. Then add the capsicum and paneer, cook for a few minutes together and take off the heat.",
+    "Make the 4 thin rotis (phulkas) the way you normally would.",
+    "Fill each roti with the paneer mix and the pickled onions, and add loads of chaat masala. Roll and enjoy."
   ],
-  "tips": [],
+  "tips": [
+    "Cook the masalas for the full 5 minutes with a splash of water. That is what stops the filling tasting raw."
+  ],
   "keywords": [],
   "hashtags": [
     "paneerroll",
@@ -72,5 +85,50 @@
   ],
   "needs_review": [],
   "slug": "paneer-roll",
-  "views": 25006
+  "views": 25006,
+  "updated": "2026-12-30",
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "ingredient_notes": [
+    {
+      "label": "Rotis",
+      "text": "Keep them super thin. This recipe uses 80 g of flour for the 4 rotis, which keeps each roll light."
+    },
+    {
+      "label": "Pickled onions",
+      "text": "Thin slices in white vinegar and a little salt give the roll its sharp, tangy bite against the spiced paneer."
+    },
+    {
+      "label": "Chaat masala",
+      "text": "Add it generously at the end. It lifts the whole roll."
+    }
+  ],
+  "serve_with": [
+    "Mint or coriander chutney",
+    "A small cucumber and tomato salad",
+    "Masala chai"
+  ],
+  "variations": [
+    "Swap the rotis for whole wheat tortillas or wraps.",
+    "Add a spoon of hung curd or mint chutney inside for a creamier roll.",
+    "Use tofu in place of paneer for a vegan version."
+  ],
+  "storage": [
+    "Keep the filling in the fridge for up to 2 days.",
+    "Assemble the rolls just before eating, as they go soft and soggy if they sit."
+  ],
+  "faq": [
+    {
+      "q": "How do I make paneer rolls ahead for lunchboxes?",
+      "a": "Cook the filling and pickle the onions the night before. Make fresh rotis and assemble in the morning, then wrap in foil."
+    },
+    {
+      "q": "Is this paneer roll healthy?",
+      "a": "Each roll is about 380 kcal with 16 g protein, using thin rotis made from 80 g of flour for all 4."
+    },
+    {
+      "q": "What can I use instead of white vinegar for the pickled onions?",
+      "a": "Lemon juice works, though the onions will be a little less sharp."
+    }
+  ]
 }

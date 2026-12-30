@@ -93,5 +93,51 @@
   ],
   "needs_review": [],
   "slug": "chicken-curry",
-  "views": 18349
+  "views": 18349,
+  "updated": "2026-12-30",
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "ingredient_notes": [
+    {
+      "label": "Chicken",
+      "text": "Curry-cut chicken on the bone gives the most flavour. Boneless thighs also work and stay more tender than breast."
+    },
+    {
+      "label": "Dahi",
+      "text": "Whisk it until smooth before marinating so it coats the chicken evenly and does not split in the pan."
+    },
+    {
+      "label": "Kasuri methi",
+      "text": "Crush it between your palms as it goes in. It adds a restaurant-style finish."
+    }
+  ],
+  "serve_with": [
+    "Steamed basmati rice",
+    "Hot rotis",
+    "A simple onion and cucumber salad"
+  ],
+  "variations": [
+    "Add a cup of water at the end for a thinner, more curry-style gravy.",
+    "Add a diced potato with the chicken to make it go further.",
+    "Use a bit more green chilli for extra heat."
+  ],
+  "storage": [
+    "Keeps in the fridge for up to 3 days in an airtight container.",
+    "It tastes better the next day. Reheat on the stove with a splash of water.",
+    "Freezes well for up to 2 months. Thaw it overnight in the fridge."
+  ],
+  "faq": [
+    {
+      "q": "How long should I marinate the chicken?",
+      "a": "Marinate it until you are ready to cook, for up to 12 hours in the fridge."
+    },
+    {
+      "q": "Why is my chicken curry gravy thick?",
+      "a": "This recipe is thick by design. Add a cup of water towards the end and adjust to the consistency you like."
+    },
+    {
+      "q": "Is this chicken curry healthy?",
+      "a": "Each serving is about 323 kcal with 36 g protein. It uses dahi and a small amount of ghee, so it is lower in fat than a typical restaurant curry."
+    }
+  ]
 }
