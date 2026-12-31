@@ -4,7 +4,7 @@
  "title": "Asian Fried Eggs: Crispy Eggs in a Spicy Soy Sauce, Ready in 10 Minutes",
  "hero": "asian-inspired-fried-eggs-hero",
  "seoTitle": "Asian Fried Eggs Recipe (Spicy Soy Garlic Eggs on Rice, 10 Minutes)",
- "description": "Crispy fried eggs with garlic and onion in a spicy soy, chilli and vinegar sauce, served on rice. Ready in 10 minutes, about 280 calories and 15g protein before the rice.",
+ "description": "Crispy fried eggs with garlic and onion in a spicy soy, chilli and vinegar sauce, served on rice. Ready in 10 minutes, about 455 calories and 19g protein with 50g rice.",
  "published": "2026-12-31",
  "serves": 1,
  "times": [
@@ -20,12 +20,12 @@
  "totalTime": "PT10M",
  "lede": "Crispy-edged eggs, soft onions and garlic, in a sticky, spicy soy sauce. Pour it all over hot rice and dinner is done in 10 minutes.",
  "macros": {
-  "kcal": 280,
-  "protein": 15,
-  "carbs": 24,
+  "kcal": 455,
+  "protein": 19,
+  "carbs": 63,
   "fat": 13
  },
- "macroNote": "For the eggs and sauce, without the rice. 100 g of cooked rice adds about 130 calories.",
+ "macroNote": "For one serving, including 50 g of rice (uncooked weight). The eggs and sauce on their own are about 280 calories and 15 g protein.",
  "sections": [
   {
    "heading": "My go-to when there's nothing in the fridge",
@@ -125,7 +125,7 @@
    "items": [
     "Spring onions, sliced",
     "A few drops of sesame oil",
-    "Steamed rice, to serve"
+    "50 g rice (uncooked), steamed, to serve"
    ]
   }
  ],
@@ -141,7 +141,7 @@
   "½ tbsp oyster sauce",
   "Spring onions, sliced",
   "A few drops of sesame oil",
-  "Steamed rice, to serve"
+  "50 g rice (uncooked), steamed, to serve"
  ],
  "method": [
   [

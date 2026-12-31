@@ -9,9 +9,9 @@
  "episode": null,
  "intro": "Crispy-edged eggs, soft onions and garlic, in a sticky, spicy soy sauce. Pour it all over hot rice and dinner is done in 10 minutes.",
  "macros": {
-  "kcal": 280,
-  "protein": 15,
-  "carbs": 24,
+  "kcal": 455,
+  "protein": 19,
+  "carbs": 63,
   "fat": 13
  },
  "serves": 1,
@@ -41,7 +41,7 @@
    "items": [
     "Spring onions, sliced",
     "A few drops of sesame oil",
-    "Steamed rice, to serve"
+    "50 g rice (uncooked), steamed, to serve"
    ]
   }
  ],
