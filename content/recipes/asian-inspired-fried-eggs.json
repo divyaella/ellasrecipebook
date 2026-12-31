@@ -1,75 +1,103 @@
 {
-  "id": "CypX8_Yy6l3",
-  "source_url": "https://www.instagram.com/ellasrecipebook_/reel/CypX8_Yy6l3/",
-  "posted": "2023-10-20",
-  "likes": 2540,
-  "comments": 19,
-  "title": "Asian Inspired Fried Eggs",
-  "series": null,
-  "episode": null,
-  "intro": "",
-  "macros": {
-    "kcal": 249,
-    "protein": 15,
-    "carbs": 11,
-    "fat": 14
+ "id": "CypX8_Yy6l3",
+ "source_url": "https://www.instagram.com/ellasrecipebook_/reel/CypX8_Yy6l3/",
+ "posted": "2023-10-20",
+ "likes": 2540,
+ "comments": 19,
+ "title": "Asian Fried Eggs",
+ "series": null,
+ "episode": null,
+ "intro": "Crispy-edged eggs, soft onions and garlic, in a sticky, spicy soy sauce. Pour it all over hot rice and dinner is done in 10 minutes.",
+ "macros": {
+  "kcal": 280,
+  "protein": 15,
+  "carbs": 24,
+  "fat": 13
+ },
+ "serves": 1,
+ "time_minutes": 10,
+ "ingredients": [
+  {
+   "name": "Eggs",
+   "items": [
+    "1 spray of oil",
+    "1 tbsp minced garlic",
+    "1 onion, sliced",
+    "2 eggs"
+   ]
   },
-  "serves": 1,
-  "time_minutes": 15,
-  "ingredients": [
-    {
-      "name": null,
-      "items": [
-        "2 egg",
-        "1/2 tsp chilli oil",
-        "1-2 spring onion, sliced, use whites in the first part and greens to garnish - i used 1/2 regular onion too because i wanted to :D",
-        "1 chilli, thinly sliced",
-        "3 cloves garlic, minced",
-        "1 tsp chilli vinegar, i used chings, normal works great too",
-        "1 tbsp soy sauce, i prefer light but dark works well too and lends a stronger flavour so choose which you prefer",
-        "1 tsp gochugara OR chilli flakes",
-        "2 tbsp water",
-        "1 sachet monkfruit OR honey",
-        "sesame seeds, for ganish"
-      ]
-    }
-  ],
-  "method": [
-    "Whisk together the sauces",
-    "Add chilli oil to your frying pan and cook off the onion, garlic and chilli. Crack in the egg and cook the egg on high while you crisp the edges.",
-    "Pour in your soy + vinegar + monkfruit sauce and cook for a min until the whites are set and the yolk is still gooey.",
-    "Serve with steamed rice and a sprinkle of white sesame seeds",
-    "As always, if you have any questions about the recipe or how to execute it, leave a comment and i will respond to help you out <3"
-  ],
-  "tips": [],
-  "keywords": [
-    "high protein",
-    "breakfast ideas",
-    "15 minute meals",
-    "easy recipe",
-    "egg recipe",
-    "egg breakfast",
-    "under 300 calorie meal",
-    "asian inspired",
-    "leftover rice"
-  ],
-  "hashtags": [
-    "breakfastrecipe",
-    "eggs",
-    "eggandrice",
-    "eggrecipe",
-    "mayakeggs",
-    "highproteinbreakfasts"
-  ],
-  "caption": "Asian Inspired Fried Eggs\nhigh protein | 15 minute meal | fried eggs | not so lazy breakfast \n\nNutrition: \nC: 11 | F: 14 | P: 15\nCalories: 249 per serve ( without rice ) \nServes 1 hungry adults, can be split into 2 portions as well\n\nIngredients\n2 egg\n1/2 tsp chilli oil\n1-2 spring onion, sliced, use whites in the first part and greens to garnish - i used 1/2 regular onion too because i wanted to :D \n1 chilli, thinly sliced\n3 cloves garlic, minced\n1 tsp chilli vinegar, i used chings, normal works great too\n1 tbsp soy sauce, i prefer light but dark works well too and lends a stronger flavour so choose which you prefer \n1 tsp gochugara OR chilli flakes\n2 tbsp water\n1 sachet monkfruit OR honey \nsesame seeds, for ganish\n\nMethod\nWhisk together the sauces\nAdd chilli oil to your frying pan and cook off the onion, garlic and chilli. Crack in the egg and cook the egg on high while you crisp the edges. \npour in your soy + vinegar + monkfruit sauce and cook for a min until the whites are set and the yolk is still gooey. \n\nserve with steamed rice and a sprinkle of white sesame seeds\n\nAs always, if you have any questions about the recipe or how to execute it, leave a comment and i will respond to help you out <3 \n\n#breakfastrecipe #eggs #eggandrice #eggrecipe #mayakeggs #highproteinbreakfasts \n\n( high protein , breakfast ideas , 15 minute meals , easy recipe , egg recipe , egg breakfast , under 300 calorie meal, asian inspired, leftover rice )",
-  "tags": [
-    "breakfast",
-    "eggetarian",
-    "eggs",
-    "under-20-min",
-    "under-500-kcal"
-  ],
-  "needs_review": [],
-  "slug": "asian-inspired-fried-eggs",
-  "views": 108825
+  {
+   "name": "Sauce",
+   "items": [
+    "1 tbsp soy sauce",
+    "1 tbsp red chilli sauce",
+    "1 tbsp green chilli sauce",
+    "1 tbsp vinegar",
+    "½ tbsp oyster sauce"
+   ]
+  },
+  {
+   "name": "To finish",
+   "items": [
+    "Spring onions, sliced",
+    "A few drops of sesame oil",
+    "Steamed rice, to serve"
+   ]
+  }
+ ],
+ "method": [
+  "Stir the soy sauce, red chilli sauce, green chilli sauce, vinegar and oyster sauce together in a small bowl. Keep it next to the stove, because it goes in fast.",
+  "Spray a non-stick pan with oil and put it on medium heat. Add the garlic and sliced onion and cook for 2 to 3 minutes, till the onion is soft and just starting to turn golden.",
+  "Push the onions to the sides of the pan and crack the eggs into the middle.",
+  "Turn the heat up and fry till the whites are set and the edges are brown and crispy. Keep the yolks runny.",
+  "Pour the sauce around the eggs, not on the yolks. Let it bubble for 30 seconds to a minute so it thickens and coats the onions.",
+  "Turn off the heat. Top with spring onions and a few drops of sesame oil, then slide everything, sauce and all, over a bowl of hot rice."
+ ],
+ "tips": [
+  "Get the pan hot before the eggs go in. That is what gives you the crispy, lacy edges.",
+  "Pour the sauce around the eggs. If it goes straight on the yolks, they cook through and you lose the runny middle.",
+  "Sesame oil goes in last. Just a few drops, off the heat. Cooking it takes away the smell that makes the dish.",
+  "Use leftover rice. Day-old rice warmed up works perfectly here, and it soaks up the sauce well.",
+  "Want more protein? Fry 3 eggs instead of 2. The sauce is enough for both."
+ ],
+ "keywords": [
+  "asian fried eggs",
+  "soy garlic eggs",
+  "fried eggs on rice",
+  "egg rice bowl",
+  "spicy egg recipe",
+  "10 minute dinner",
+  "easy egg recipes",
+  "high protein dinner"
+ ],
+ "hashtags": [
+  "breakfastrecipe",
+  "eggs",
+  "eggandrice",
+  "eggrecipe",
+  "mayakeggs",
+  "highproteinbreakfasts"
+ ],
+ "caption": "Asian Inspired Fried Eggs\nhigh protein | 15 minute meal | fried eggs | not so lazy breakfast \n\nNutrition: \nC: 11 | F: 14 | P: 15\nCalories: 249 per serve ( without rice ) \nServes 1 hungry adults, can be split into 2 portions as well\n\nIngredients\n2 egg\n1/2 tsp chilli oil\n1-2 spring onion, sliced, use whites in the first part and greens to garnish - i used 1/2 regular onion too because i wanted to :D \n1 chilli, thinly sliced\n3 cloves garlic, minced\n1 tsp chilli vinegar, i used chings, normal works great too\n1 tbsp soy sauce, i prefer light but dark works well too and lends a stronger flavour so choose which you prefer \n1 tsp gochugara OR chilli flakes\n2 tbsp water\n1 sachet monkfruit OR honey \nsesame seeds, for ganish\n\nMethod\nWhisk together the sauces\nAdd chilli oil to your frying pan and cook off the onion, garlic and chilli. Crack in the egg and cook the egg on high while you crisp the edges. \npour in your soy + vinegar + monkfruit sauce and cook for a min until the whites are set and the yolk is still gooey. \n\nserve with steamed rice and a sprinkle of white sesame seeds\n\nAs always, if you have any questions about the recipe or how to execute it, leave a comment and i will respond to help you out <3 \n\n#breakfastrecipe #eggs #eggandrice #eggrecipe #mayakeggs #highproteinbreakfasts \n\n( high protein , breakfast ideas , 15 minute meals , easy recipe , egg recipe , egg breakfast , under 300 calorie meal, asian inspired, leftover rice )",
+ "tags": [
+  "breakfast",
+  "eggetarian",
+  "eggs",
+  "under-20-min",
+  "under-500-kcal"
+ ],
+ "needs_review": [],
+ "slug": "asian-inspired-fried-eggs",
+ "views": 108825,
+ "prep_minutes": 3,
+ "cook_minutes": 7,
+ "serve_with": [
+  "Steamed rice",
+  "Veg fried rice",
+  "Boiled noodles"
+ ],
+ "storage": [
+  "Best eaten straight away, while the yolks are runny. It only takes 10 minutes to make fresh."
+ ],
+ "updated": "2026-12-31"
 }
